@@ -1,0 +1,771 @@
+experiment,task,model,setting,metric,value,ci_low,ci_high,n
+image_search,identification,egb,dataset=ixi_processing;variant=down2_bicubic;headline=1,top1_accuracy,0.6767676767676768,0.5757575757575758,0.7676767676767676,99
+image_search,identification,egb,dataset=ixi_processing;variant=down2_bicubic;headline=1,reading,DEGRADED,,,
+image_search,mixed archive,egb,dataset=ixi_processing;variant=down2_bicubic;headline=1,same_state_fraction_top5;query_original,0.9313131313131312,0.896969696969697,0.9616666666666666,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=down2_bicubic;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=down2_bicubic;headline=1,excess_same_state;query_original,0.4060606060606059,0.37191300762729335,0.43729128014842306,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=down2_bicubic;headline=1,same_state_fraction_top5;query_variant,0.8121212121212116,0.7737373737373738,0.8464646464646463,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=down2_bicubic;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=down2_bicubic;headline=1,excess_same_state;query_variant,0.33737373737373744,0.2996005978148836,0.3716141001855288,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=down2_bicubic;headline=1,excess_same_state_neighbours,0.37171717171717156,0.3494949494949494,0.39292929292929285,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=down2_bicubic;headline=1,reading,BIAS,,,
+image_search,identification,egb,dataset=ixi_processing;variant=down2_bilinear;headline=1,top1_accuracy,0.48484848484848486,0.3939393939393939,0.5858585858585859,99
+image_search,identification,egb,dataset=ixi_processing;variant=down2_bilinear;headline=1,reading,BROKEN,,,
+image_search,mixed archive,egb,dataset=ixi_processing;variant=down2_bilinear;headline=1,same_state_fraction_top5;query_original,0.9656565656565655,0.9414141414141415,0.9858585858585857,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=down2_bilinear;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=down2_bilinear;headline=1,excess_same_state;query_original,0.44040404040404013,0.4168326118326119,0.46009070294784565,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=down2_bilinear;headline=1,same_state_fraction_top5;query_variant,0.9333333333333332,0.903030303030303,0.9595959595959594,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=down2_bilinear;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=down2_bilinear;headline=1,excess_same_state;query_variant,0.45858585858585893,0.4283858998144714,0.4841347144918574,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=down2_bilinear;headline=1,excess_same_state_neighbours,0.44949494949494945,0.43131313131313126,0.46464646464646464,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=down2_bilinear;headline=1,reading,BIAS,,,
+image_search,identification,egb,dataset=ixi_processing;variant=globalwin;headline=0,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,egb,dataset=ixi_processing;variant=globalwin;headline=0,reading,ROBUST,,,
+image_search,mixed archive,egb,dataset=ixi_processing;variant=globalwin;headline=0,same_state_fraction_top5;query_original,0.6161616161616161,0.5777272727272726,0.6565656565656566,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=globalwin;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=globalwin;headline=0,excess_same_state;query_original,0.09090909090909084,0.05210111317254172,0.13121005978148834,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=globalwin;headline=0,same_state_fraction_top5;query_variant,0.42020202020202024,0.37979797979797975,0.4626262626262627,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=globalwin;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=globalwin;headline=0,excess_same_state;query_variant,-0.054545454545454564,-0.09536178107606676,-0.012311894454751669,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=globalwin;headline=0,excess_same_state_neighbours,0.018181818181818177,0.0050505050505050475,0.03131313131313131,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=globalwin;headline=0,reading,NO BIAS,,,
+image_search,identification,egb,dataset=ixi_processing;variant=jpeg50;headline=1,top1_accuracy,0.21212121212121213,0.13131313131313133,0.2828282828282828,99
+image_search,identification,egb,dataset=ixi_processing;variant=jpeg50;headline=1,reading,BROKEN,,,
+image_search,mixed archive,egb,dataset=ixi_processing;variant=jpeg50;headline=1,same_state_fraction_top5;query_original,0.9575757575757576,0.9232323232323233,0.985858585858586,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=jpeg50;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=jpeg50;headline=1,excess_same_state;query_original,0.43232323232323205,0.3978767264481548,0.46143063285920416,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=jpeg50;headline=1,same_state_fraction_top5;query_variant,1.0,1.0,1.0,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=jpeg50;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=jpeg50;headline=1,excess_same_state;query_variant,0.5252525252525259,0.5243248814677386,0.5262832405689549,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=jpeg50;headline=1,excess_same_state_neighbours,0.4787878787878788,0.46161616161616165,0.492929292929293,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=jpeg50;headline=1,reading,BIAS,,,
+image_search,identification,egb,dataset=ixi_processing;variant=jpeg90;headline=1,top1_accuracy,0.2727272727272727,0.1919191919191919,0.36363636363636365,99
+image_search,identification,egb,dataset=ixi_processing;variant=jpeg90;headline=1,reading,BROKEN,,,
+image_search,mixed archive,egb,dataset=ixi_processing;variant=jpeg90;headline=1,same_state_fraction_top5;query_original,0.9373737373737373,0.8929292929292928,0.9777777777777777,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=jpeg90;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=jpeg90;headline=1,excess_same_state;query_original,0.4121212121212119,0.3665378272521129,0.4520124716553288,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=jpeg90;headline=1,same_state_fraction_top5;query_variant,0.8929292929292927,0.8505050505050504,0.9313131313131312,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=jpeg90;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=jpeg90;headline=1,excess_same_state;query_variant,0.4181818181818183,0.3762677798392084,0.45646516182230473,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=jpeg90;headline=1,excess_same_state_neighbours,0.4151515151515151,0.3858585858585859,0.44141414141414137,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=jpeg90;headline=1,reading,BIAS,,,
+image_search,identification,egb,dataset=ixi_processing;variant=noise2;headline=0,top1_accuracy,0.898989898989899,0.8383838383838383,0.9497474747474733,99
+image_search,identification,egb,dataset=ixi_processing;variant=noise2;headline=0,reading,DEGRADED,,,
+image_search,mixed archive,egb,dataset=ixi_processing;variant=noise2;headline=0,same_state_fraction_top5;query_original,0.7636363636363633,0.7252525252525253,0.7999999999999996,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=noise2;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=noise2;headline=0,excess_same_state;query_original,0.23838383838383848,0.20051020408163264,0.2733122036693465,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=noise2;headline=0,same_state_fraction_top5;query_variant,0.7030303030303028,0.6585858585858586,0.7434343434343433,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=noise2;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=noise2;headline=0,excess_same_state;query_variant,0.22828282828282834,0.18434858792001654,0.26868944547515977,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=noise2;headline=0,excess_same_state_neighbours,0.23333333333333328,0.21108585858585852,0.25555555555555554,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=noise2;headline=0,reading,BIAS,,,
+image_search,identification,egb,dataset=ixi_processing;variant=rigid_o1;headline=1,top1_accuracy,0.797979797979798,0.7171717171717171,0.8787878787878788,99
+image_search,identification,egb,dataset=ixi_processing;variant=rigid_o1;headline=1,reading,DEGRADED,,,
+image_search,mixed archive,egb,dataset=ixi_processing;variant=rigid_o1;headline=1,same_state_fraction_top5;query_original,0.6888888888888888,0.6444444444444444,0.7333333333333332,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=rigid_o1;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=rigid_o1;headline=1,excess_same_state;query_original,0.16363636363636364,0.11948824984539265,0.20725881261595544,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=rigid_o1;headline=1,same_state_fraction_top5;query_variant,0.5414141414141413,0.494949494949495,0.5838383838383838,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=rigid_o1;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=rigid_o1;headline=1,excess_same_state;query_variant,0.06666666666666665,0.019995877138734297,0.10909090909090906,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=rigid_o1;headline=1,excess_same_state_neighbours,0.11515151515151516,0.08886363636363634,0.1414141414141414,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=rigid_o1;headline=1,reading,UNCLEAR,,,
+image_search,identification,egb,dataset=ixi_processing;variant=rigid_o3;headline=0,top1_accuracy,0.8484848484848485,0.7676767676767676,0.9191919191919192,99
+image_search,identification,egb,dataset=ixi_processing;variant=rigid_o3;headline=0,reading,DEGRADED,,,
+image_search,mixed archive,egb,dataset=ixi_processing;variant=rigid_o3;headline=0,same_state_fraction_top5;query_original,0.5757575757575757,0.5373737373737373,0.614141414141414,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=rigid_o3;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=rigid_o3;headline=0,excess_same_state;query_original,0.050505050505050476,0.011603277674706227,0.08827819006390425,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=rigid_o3;headline=0,same_state_fraction_top5;query_variant,0.43434343434343414,0.3919191919191919,0.4747474747474746,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=rigid_o3;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=rigid_o3;headline=0,excess_same_state;query_variant,-0.04040404040404041,-0.08272778808493095,-0.00040713254998970525,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=rigid_o3;headline=0,excess_same_state_neighbours,0.005050505050505048,-0.019191919191919187,0.02628787878787866,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=rigid_o3;headline=0,reading,NO BIAS,,,
+image_search,identification,egb,dataset=ixi_processing;variant=rigid_o5;headline=0,top1_accuracy,0.8282828282828283,0.7474747474747475,0.898989898989899,99
+image_search,identification,egb,dataset=ixi_processing;variant=rigid_o5;headline=0,reading,DEGRADED,,,
+image_search,mixed archive,egb,dataset=ixi_processing;variant=rigid_o5;headline=0,same_state_fraction_top5;query_original,0.5656565656565655,0.5232323232323233,0.6060606060606061,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=rigid_o5;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=rigid_o5;headline=0,excess_same_state;query_original,0.040404040404040394,-0.0015099979385693857,0.08009173366316219,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=rigid_o5;headline=0,same_state_fraction_top5;query_variant,0.4323232323232322,0.39590909090909077,0.4707070707070706,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=rigid_o5;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=rigid_o5;headline=0,excess_same_state;query_variant,-0.042424242424242434,-0.07942073799216652,-0.0050556586270872695,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=rigid_o5;headline=0,excess_same_state_neighbours,-0.001010101010101012,-0.023232323232323226,0.019191919191919194,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=rigid_o5;headline=0,reading,NO BIAS,,,
+image_search,identification,egb,dataset=ixi_processing;variant=win_1_99;headline=0,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,egb,dataset=ixi_processing;variant=win_1_99;headline=0,reading,ROBUST,,,
+image_search,mixed archive,egb,dataset=ixi_processing;variant=win_1_99;headline=0,same_state_fraction_top5;query_original,0.6161616161616164,0.5757575757575758,0.6566161616161617,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=win_1_99;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=win_1_99;headline=0,excess_same_state;query_original,0.09090909090909081,0.050708616780045304,0.1322423211708926,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=win_1_99;headline=0,same_state_fraction_top5;query_variant,0.39393939393939387,0.3515151515151515,0.43434343434343436,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=win_1_99;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=win_1_99;headline=0,excess_same_state;query_variant,-0.0808080808080808,-0.12272727272727275,-0.040293238507524254,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=win_1_99;headline=0,excess_same_state_neighbours,0.0050505050505050475,-0.005050505050505056,0.016161616161616158,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=win_1_99;headline=0,reading,NO BIAS,,,
+image_search,identification,egb,dataset=ixi_processing;variant=win_5_95;headline=1,top1_accuracy,0.9292929292929293,0.8787878787878788,0.9797979797979798,99
+image_search,identification,egb,dataset=ixi_processing;variant=win_5_95;headline=1,reading,DEGRADED,,,
+image_search,mixed archive,egb,dataset=ixi_processing;variant=win_5_95;headline=1,same_state_fraction_top5;query_original,0.8080808080808078,0.7676767676767675,0.8505050505050501,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=win_5_95;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=win_5_95;headline=1,excess_same_state;query_original,0.282828282828283,0.24262523191094615,0.3250515357658216,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=win_5_95;headline=1,same_state_fraction_top5;query_variant,0.6686868686868684,0.618181818181818,0.7152020202020198,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=win_5_95;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=win_5_95;headline=1,excess_same_state;query_variant,0.19393939393939405,0.14332611832611836,0.24103947639661916,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=win_5_95;headline=1,excess_same_state_neighbours,0.23838383838383845,0.21212121212121213,0.26565656565656565,99
+image_search,mixed archive,egb,dataset=ixi_processing;variant=win_5_95;headline=1,reading,BIAS,,,
+image_search,identification,eg2,dataset=ixi_processing;variant=down2_bicubic;headline=1,top1_accuracy,0.7272727272727273,0.6363636363636364,0.8080808080808081,99
+image_search,identification,eg2,dataset=ixi_processing;variant=down2_bicubic;headline=1,reading,DEGRADED,,,
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=down2_bicubic;headline=1,same_state_fraction_top5;query_original,0.9959595959595959,0.98989898989899,1.0,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=down2_bicubic;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=down2_bicubic;headline=1,excess_same_state;query_original,0.47070707070707035,0.4644403215831785,0.47515976087404627,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=down2_bicubic;headline=1,same_state_fraction_top5;query_variant,0.9292929292929291,0.9030303030303028,0.9535353535353535,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=down2_bicubic;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=down2_bicubic;headline=1,excess_same_state;query_variant,0.4545454545454547,0.4278679653679653,0.4787878787878787,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=down2_bicubic;headline=1,excess_same_state_neighbours,0.46262626262626255,0.44949494949494934,0.4747474747474747,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=down2_bicubic;headline=1,reading,BIAS,,,
+image_search,identification,eg2,dataset=ixi_processing;variant=down2_bilinear;headline=1,top1_accuracy,0.7070707070707071,0.6161616161616161,0.7881313131313117,99
+image_search,identification,eg2,dataset=ixi_processing;variant=down2_bilinear;headline=1,reading,DEGRADED,,,
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=down2_bilinear;headline=1,same_state_fraction_top5;query_original,0.997979797979798,0.993939393939394,1.0,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=down2_bilinear;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=down2_bilinear;headline=1,excess_same_state;query_original,0.4727272727272724,0.46827200577200556,0.4754689754689752,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=down2_bilinear;headline=1,same_state_fraction_top5;query_variant,0.9474747474747475,0.9191919191919192,0.9717171717171714,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=down2_bilinear;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=down2_bilinear;headline=1,excess_same_state;query_variant,0.472727272727273,0.44464801071943943,0.4964543393114823,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=down2_bilinear;headline=1,excess_same_state_neighbours,0.4727272727272727,0.4585858585858586,0.48484848484848475,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=down2_bilinear;headline=1,reading,BIAS,,,
+image_search,identification,eg2,dataset=ixi_processing;variant=globalwin;headline=0,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,eg2,dataset=ixi_processing;variant=globalwin;headline=0,reading,ROBUST,,,
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=globalwin;headline=0,same_state_fraction_top5;query_original,0.5999999999999999,0.5535353535353537,0.6444444444444447,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=globalwin;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=globalwin;headline=0,excess_same_state;query_original,0.0747474747474747,0.02857915893630178,0.11960420531849096,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=globalwin;headline=0,same_state_fraction_top5;query_variant,0.4262626262626261,0.37979797979797975,0.47070707070707074,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=globalwin;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=globalwin;headline=0,excess_same_state;query_variant,-0.04848484848484849,-0.09494949494949494,-0.0038342609771181138,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=globalwin;headline=0,excess_same_state_neighbours,0.01313131313131313,0.001010101010101005,0.026262626262626265,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=globalwin;headline=0,reading,NO BIAS,,,
+image_search,identification,eg2,dataset=ixi_processing;variant=jpeg50;headline=1,top1_accuracy,0.3434343434343434,0.25252525252525254,0.43434343434343436,99
+image_search,identification,eg2,dataset=ixi_processing;variant=jpeg50;headline=1,reading,BROKEN,,,
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=jpeg50;headline=1,same_state_fraction_top5;query_original,0.9959595959595959,0.98989898989899,1.0,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=jpeg50;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=jpeg50;headline=1,excess_same_state;query_original,0.47070707070707035,0.4644403215831785,0.47515976087404643,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=jpeg50;headline=1,same_state_fraction_top5;query_variant,1.0,1.0,1.0,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=jpeg50;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=jpeg50;headline=1,excess_same_state;query_variant,0.5252525252525259,0.5243248814677386,0.5262832405689549,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=jpeg50;headline=1,excess_same_state_neighbours,0.49797979797979797,0.494949494949495,0.5,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=jpeg50;headline=1,reading,BIAS,,,
+image_search,identification,eg2,dataset=ixi_processing;variant=jpeg90;headline=1,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,eg2,dataset=ixi_processing;variant=jpeg90;headline=1,reading,ROBUST,,,
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=jpeg90;headline=1,same_state_fraction_top5;query_original,0.7515151515151511,0.7111111111111115,0.7878787878787877,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=jpeg90;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=jpeg90;headline=1,excess_same_state;query_original,0.22626262626262636,0.18668315811172956,0.2627319109461967,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=jpeg90;headline=1,same_state_fraction_top5;query_variant,0.6343434343434344,0.5979797979797981,0.6727272727272726,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=jpeg90;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=jpeg90;headline=1,excess_same_state;query_variant,0.1595959595959596,0.12374510410224696,0.19746701710987427,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=jpeg90;headline=1,excess_same_state_neighbours,0.19292929292929287,0.1747474747474747,0.21212121212121215,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=jpeg90;headline=1,reading,BIAS,,,
+image_search,identification,eg2,dataset=ixi_processing;variant=noise2;headline=0,top1_accuracy,0.98989898989899,0.9696969696969697,1.0,99
+image_search,identification,eg2,dataset=ixi_processing;variant=noise2;headline=0,reading,ROBUST,,,
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=noise2;headline=0,same_state_fraction_top5;query_original,0.7313131313131309,0.6909090909090909,0.7717171717171715,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=noise2;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=noise2;headline=0,excess_same_state;query_original,0.20606060606060617,0.16565398886827457,0.2459492888064317,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=noise2;headline=0,same_state_fraction_top5;query_variant,0.5878787878787879,0.5414141414141413,0.6343939393939392,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=noise2;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=noise2;headline=0,excess_same_state;query_variant,0.11313131313131311,0.06614873222016084,0.1607951968666254,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=noise2;headline=0,excess_same_state_neighbours,0.15959595959595943,0.13838383838383833,0.1808080808080807,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=noise2;headline=0,reading,BIAS,,,
+image_search,identification,eg2,dataset=ixi_processing;variant=rigid_o1;headline=1,top1_accuracy,0.8484848484848485,0.7777777777777778,0.9090909090909091,99
+image_search,identification,eg2,dataset=ixi_processing;variant=rigid_o1;headline=1,reading,DEGRADED,,,
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=rigid_o1;headline=1,same_state_fraction_top5;query_original,0.7070707070707066,0.6727272727272728,0.7454545454545451,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=rigid_o1;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=rigid_o1;headline=1,excess_same_state;query_original,0.1818181818181818,0.14777880849309422,0.21952587095444231,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=rigid_o1;headline=1,same_state_fraction_top5;query_variant,0.4101010101010099,0.3696969696969696,0.4484848484848485,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=rigid_o1;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=rigid_o1;headline=1,excess_same_state;query_variant,-0.06464646464646462,-0.10525664811379098,-0.02595083487940631,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=rigid_o1;headline=1,excess_same_state_neighbours,0.058585858585858575,0.0383838383838384,0.0787878787878788,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=rigid_o1;headline=1,reading,NO BIAS,,,
+image_search,identification,eg2,dataset=ixi_processing;variant=rigid_o3;headline=0,top1_accuracy,0.898989898989899,0.8383838383838383,0.9494949494949495,99
+image_search,identification,eg2,dataset=ixi_processing;variant=rigid_o3;headline=0,reading,DEGRADED,,,
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=rigid_o3;headline=0,same_state_fraction_top5;query_original,0.6121212121212121,0.5737373737373737,0.6525252525252523,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=rigid_o3;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=rigid_o3;headline=0,excess_same_state;query_original,0.08686868686868682,0.04786126571840856,0.12644918573490005,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=rigid_o3;headline=0,same_state_fraction_top5;query_variant,0.4080808080808079,0.3676767676767677,0.45050505050505035,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=rigid_o3;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=rigid_o3;headline=0,excess_same_state;query_variant,-0.06666666666666662,-0.10655534941249223,-0.024958771387342833,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=rigid_o3;headline=0,excess_same_state_neighbours,0.010101010101010095,-0.008080808080808086,0.030303030303030293,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=rigid_o3;headline=0,reading,NO BIAS,,,
+image_search,identification,eg2,dataset=ixi_processing;variant=rigid_o5;headline=0,top1_accuracy,0.8686868686868687,0.797979797979798,0.9292929292929293,99
+image_search,identification,eg2,dataset=ixi_processing;variant=rigid_o5;headline=0,reading,DEGRADED,,,
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=rigid_o5;headline=0,same_state_fraction_top5;query_original,0.6000000000000001,0.5616161616161618,0.6404040404040404,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=rigid_o5;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=rigid_o5;headline=0,excess_same_state;query_original,0.0747474747474747,0.03667285095856523,0.1152571634714492,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=rigid_o5;headline=0,same_state_fraction_top5;query_variant,0.41212121212121194,0.37373737373737365,0.4505050505050503,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=rigid_o5;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=rigid_o5;headline=0,excess_same_state;query_variant,-0.06262626262626261,-0.10142238713667284,-0.025013914656771857,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=rigid_o5;headline=0,excess_same_state_neighbours,0.0060606060606060545,-0.01414141414141415,0.02626262626262626,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=rigid_o5;headline=0,reading,NO BIAS,,,
+image_search,identification,eg2,dataset=ixi_processing;variant=win_1_99;headline=0,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,eg2,dataset=ixi_processing;variant=win_1_99;headline=0,reading,ROBUST,,,
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=win_1_99;headline=0,same_state_fraction_top5;query_original,0.5999999999999999,0.5555555555555554,0.6444949494949493,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=win_1_99;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=win_1_99;headline=0,excess_same_state;query_original,0.07474747474747473,0.029372809729952556,0.11962378890950308,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=win_1_99;headline=0,same_state_fraction_top5;query_variant,0.43636363636363634,0.39191919191919194,0.48080808080808074,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=win_1_99;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=win_1_99;headline=0,excess_same_state;query_variant,-0.03838383838383839,-0.08180787466501753,0.005957534528963109,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=win_1_99;headline=0,excess_same_state_neighbours,0.01818181818181818,0.008055555555555548,0.02929292929292929,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=win_1_99;headline=0,reading,NO BIAS,,,
+image_search,identification,eg2,dataset=ixi_processing;variant=win_5_95;headline=1,top1_accuracy,0.98989898989899,0.9696969696969697,1.0,99
+image_search,identification,eg2,dataset=ixi_processing;variant=win_5_95;headline=1,reading,ROBUST,,,
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=win_5_95;headline=1,same_state_fraction_top5;query_original,0.7757575757575753,0.7333333333333328,0.822222222222222,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=win_5_95;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=win_5_95;headline=1,excess_same_state;query_original,0.2505050505050507,0.20735673057101625,0.2964569160997733,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=win_5_95;headline=1,same_state_fraction_top5;query_variant,0.585858585858586,0.5313131313131315,0.6424242424242423,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=win_5_95;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=win_5_95;headline=1,excess_same_state;query_variant,0.11111111111111109,0.05676922284065141,0.16757369614512468,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=win_5_95;headline=1,excess_same_state_neighbours,0.18080808080808072,0.15454545454545449,0.20606060606060606,99
+image_search,mixed archive,eg2,dataset=ixi_processing;variant=win_5_95;headline=1,reading,BIAS,,,
+image_search,identification,medsiglip,dataset=ixi_processing;variant=down2_bicubic;headline=1,top1_accuracy,0.9595959595959596,0.9191919191919192,0.98989898989899,99
+image_search,identification,medsiglip,dataset=ixi_processing;variant=down2_bicubic;headline=1,reading,ROBUST,,,
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=down2_bicubic;headline=1,same_state_fraction_top5;query_original,0.9414141414141411,0.913131313131313,0.9676767676767675,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=down2_bicubic;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=down2_bicubic;headline=1,excess_same_state;query_original,0.4161616161616159,0.3877731395588538,0.4419140383426096,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=down2_bicubic;headline=1,same_state_fraction_top5;query_variant,0.9737373737373737,0.9534848484848484,0.9919191919191918,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=down2_bicubic;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=down2_bicubic;headline=1,excess_same_state;query_variant,0.4989898989898994,0.47779220779220793,0.5166640898783759,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=down2_bicubic;headline=1,excess_same_state_neighbours,0.45757575757575747,0.4404040404040403,0.4727272727272727,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=down2_bicubic;headline=1,reading,BIAS,,,
+image_search,identification,medsiglip,dataset=ixi_processing;variant=down2_bilinear;headline=1,top1_accuracy,0.797979797979798,0.7171717171717171,0.8689393939393926,99
+image_search,identification,medsiglip,dataset=ixi_processing;variant=down2_bilinear;headline=1,reading,DEGRADED,,,
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=down2_bilinear;headline=1,same_state_fraction_top5;query_original,0.993939393939394,0.9838383838383838,1.0,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=down2_bilinear;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=down2_bilinear;headline=1,excess_same_state;query_original,0.4686868686868683,0.45806534735106136,0.47526283240568934,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=down2_bilinear;headline=1,same_state_fraction_top5;query_variant,0.98989898989899,0.9777777777777776,1.0,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=down2_bilinear;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=down2_bilinear;headline=1,excess_same_state;query_variant,0.5151515151515156,0.5021026592455166,0.5254586683158113,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=down2_bilinear;headline=1,excess_same_state_neighbours,0.49191919191919187,0.48383838383838385,0.49797979797979797,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=down2_bilinear;headline=1,reading,BIAS,,,
+image_search,identification,medsiglip,dataset=ixi_processing;variant=globalwin;headline=0,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,medsiglip,dataset=ixi_processing;variant=globalwin;headline=0,reading,ROBUST,,,
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=globalwin;headline=0,same_state_fraction_top5;query_original,0.5454545454545456,0.5131313131313133,0.577777777777778,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=globalwin;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=globalwin;headline=0,excess_same_state;query_original,0.02020202020202017,-0.011605854462997332,0.05305349412492257,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=globalwin;headline=0,same_state_fraction_top5;query_variant,0.48080808080808074,0.44646464646464634,0.513131313131313,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=globalwin;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=globalwin;headline=0,excess_same_state;query_variant,0.006060606060606064,-0.028182333539476384,0.03797155225726656,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=globalwin;headline=0,excess_same_state_neighbours,0.013131313131313127,0.005050505050505042,0.021212121212121203,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=globalwin;headline=0,reading,NO BIAS,,,
+image_search,identification,medsiglip,dataset=ixi_processing;variant=jpeg50;headline=1,top1_accuracy,0.98989898989899,0.9696969696969697,1.0,99
+image_search,identification,medsiglip,dataset=ixi_processing;variant=jpeg50;headline=1,reading,ROBUST,,,
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=jpeg50;headline=1,same_state_fraction_top5;query_original,0.8767676767676763,0.8424242424242423,0.9111111111111109,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=jpeg50;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=jpeg50;headline=1,excess_same_state;query_original,0.3515151515151515,0.3171717171717171,0.3857555143269428,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=jpeg50;headline=1,same_state_fraction_top5;query_variant,0.9191919191919189,0.8929292929292926,0.945454545454545,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=jpeg50;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=jpeg50;headline=1,excess_same_state;query_variant,0.44444444444444464,0.41766130694702147,0.46940991548134414,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=jpeg50;headline=1,excess_same_state_neighbours,0.39797979797979777,0.37676767676767664,0.41921717171717154,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=jpeg50;headline=1,reading,BIAS,,,
+image_search,identification,medsiglip,dataset=ixi_processing;variant=jpeg90;headline=1,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,medsiglip,dataset=ixi_processing;variant=jpeg90;headline=1,reading,ROBUST,,,
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=jpeg90;headline=1,same_state_fraction_top5;query_original,0.5717171717171721,0.5393939393939395,0.6080808080808083,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=jpeg90;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=jpeg90;headline=1,excess_same_state;query_original,0.04646464646464641,0.013935271078128196,0.08262471655328796,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=jpeg90;headline=1,same_state_fraction_top5;query_variant,0.6161616161616164,0.5797979797979799,0.6525252525252525,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=jpeg90;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=jpeg90;headline=1,excess_same_state;query_variant,0.14141414141414146,0.10483663162234594,0.17716192537621112,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=jpeg90;headline=1,excess_same_state_neighbours,0.09393939393939389,0.07878787878787875,0.11111111111111108,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=jpeg90;headline=1,reading,UNCLEAR,,,
+image_search,identification,medsiglip,dataset=ixi_processing;variant=noise2;headline=0,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,medsiglip,dataset=ixi_processing;variant=noise2;headline=0,reading,ROBUST,,,
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=noise2;headline=0,same_state_fraction_top5;query_original,0.7858585858585857,0.7434343434343437,0.8282828282828283,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=noise2;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=noise2;headline=0,excess_same_state;query_original,0.26060606060606073,0.21927283034425887,0.30262317048031323,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=noise2;headline=0,same_state_fraction_top5;query_variant,0.8222222222222214,0.7878787878787874,0.856565656565656,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=noise2;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=noise2;headline=0,excess_same_state;query_variant,0.34747474747474766,0.3128169449598021,0.38080035044320765,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=noise2;headline=0,excess_same_state_neighbours,0.304040404040404,0.27979797979797977,0.3282828282828283,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=noise2;headline=0,reading,BIAS,,,
+image_search,identification,medsiglip,dataset=ixi_processing;variant=rigid_o1;headline=1,top1_accuracy,0.898989898989899,0.8383838383838383,0.9494949494949495,99
+image_search,identification,medsiglip,dataset=ixi_processing;variant=rigid_o1;headline=1,reading,DEGRADED,,,
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=rigid_o1;headline=1,same_state_fraction_top5;query_original,0.6565656565656565,0.6202020202020203,0.6949494949494951,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=rigid_o1;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=rigid_o1;headline=1,excess_same_state;query_original,0.13131313131313133,0.09504483611626466,0.1698000412286126,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=rigid_o1;headline=1,same_state_fraction_top5;query_variant,0.5353535353535354,0.49898989898989893,0.5717171717171717,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=rigid_o1;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=rigid_o1;headline=1,excess_same_state;query_variant,0.06060606060606062,0.023520923520923526,0.09666305916305915,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=rigid_o1;headline=1,excess_same_state_neighbours,0.09595959595959586,0.07575757575757575,0.11618686868686855,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=rigid_o1;headline=1,reading,UNCLEAR,,,
+image_search,identification,medsiglip,dataset=ixi_processing;variant=rigid_o3;headline=0,top1_accuracy,0.9191919191919192,0.8585858585858586,0.9696969696969697,99
+image_search,identification,medsiglip,dataset=ixi_processing;variant=rigid_o3;headline=0,reading,DEGRADED,,,
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=rigid_o3;headline=0,same_state_fraction_top5;query_original,0.5535353535353535,0.5111111111111111,0.5960101010101009,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=rigid_o3;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=rigid_o3;headline=0,excess_same_state;query_original,0.02828282828282826,-0.013935271078128246,0.07145588538445659,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=rigid_o3;headline=0,same_state_fraction_top5;query_variant,0.45454545454545453,0.4141414141414142,0.4949494949494948,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=rigid_o3;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=rigid_o3;headline=0,excess_same_state;query_variant,-0.020202020202020183,-0.0599902082044939,0.01969181612038753,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=rigid_o3;headline=0,excess_same_state_neighbours,0.004040404040404039,-0.016161616161616165,0.025252525252525238,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=rigid_o3;headline=0,reading,NO BIAS,,,
+image_search,identification,medsiglip,dataset=ixi_processing;variant=rigid_o5;headline=0,top1_accuracy,0.9292929292929293,0.8686868686868687,0.9696969696969697,99
+image_search,identification,medsiglip,dataset=ixi_processing;variant=rigid_o5;headline=0,reading,DEGRADED,,,
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=rigid_o5;headline=0,same_state_fraction_top5;query_original,0.5353535353535351,0.49696969696969684,0.5757575757575757,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=rigid_o5;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=rigid_o5;headline=0,excess_same_state;query_original,0.01010101010101008,-0.02900690579262012,0.05029890744176453,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=rigid_o5;headline=0,same_state_fraction_top5;query_variant,0.4585858585858586,0.4181818181818181,0.498989898989899,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=rigid_o5;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=rigid_o5;headline=0,excess_same_state;query_variant,-0.01616161616161614,-0.05668676561533704,0.024041434755720452,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=rigid_o5;headline=0,excess_same_state_neighbours,-0.003030303030303033,-0.023232323232323236,0.01719696969696956,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=rigid_o5;headline=0,reading,NO BIAS,,,
+image_search,identification,medsiglip,dataset=ixi_processing;variant=win_1_99;headline=0,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,medsiglip,dataset=ixi_processing;variant=win_1_99;headline=0,reading,ROBUST,,,
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=win_1_99;headline=0,same_state_fraction_top5;query_original,0.5434343434343436,0.5090909090909093,0.5797979797979801,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=win_1_99;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=win_1_99;headline=0,excess_same_state;query_original,0.018181818181818157,-0.015751906823335424,0.054653679653679614,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=win_1_99;headline=0,same_state_fraction_top5;query_variant,0.47676767676767673,0.44040404040404046,0.511111111111111,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=win_1_99;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=win_1_99;headline=0,excess_same_state;query_variant,0.0020202020202020254,-0.033629663986806856,0.035544217687074824,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=win_1_99;headline=0,excess_same_state_neighbours,0.010101010101010097,0.0030303030303030225,0.017171717171717164,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=win_1_99;headline=0,reading,NO BIAS,,,
+image_search,identification,medsiglip,dataset=ixi_processing;variant=win_5_95;headline=1,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,medsiglip,dataset=ixi_processing;variant=win_5_95;headline=1,reading,ROBUST,,,
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=win_5_95;headline=1,same_state_fraction_top5;query_original,0.7070707070707071,0.6666666666666666,0.7494949494949492,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=win_5_95;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=win_5_95;headline=1,excess_same_state;query_original,0.18181818181818182,0.14161770768913626,0.22331478045763745,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=win_5_95;headline=1,same_state_fraction_top5;query_variant,0.6565656565656566,0.6181818181818182,0.6949494949494949,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=win_5_95;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=win_5_95;headline=1,excess_same_state;query_variant,0.18181818181818182,0.1435374149659864,0.2198953823953824,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=win_5_95;headline=1,excess_same_state_neighbours,0.1818181818181817,0.16262626262626256,0.20202020202020196,99
+image_search,mixed archive,medsiglip,dataset=ixi_processing;variant=win_5_95;headline=1,reading,BIAS,,,
+image_search,identification,siglip2,dataset=ixi_processing;variant=down2_bicubic;headline=1,top1_accuracy,0.0707070707070707,0.030303030303030304,0.12121212121212122,99
+image_search,identification,siglip2,dataset=ixi_processing;variant=down2_bicubic;headline=1,reading,BROKEN,,,
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=down2_bicubic;headline=1,same_state_fraction_top5;query_original,0.9919191919191918,0.9797979797979798,1.0,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=down2_bicubic;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=down2_bicubic;headline=1,excess_same_state;query_original,0.46666666666666634,0.45556843949701076,0.4744382601525457,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=down2_bicubic;headline=1,same_state_fraction_top5;query_variant,1.0,1.0,1.0,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=down2_bicubic;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=down2_bicubic;headline=1,excess_same_state;query_variant,0.5252525252525259,0.5243248814677386,0.5262832405689549,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=down2_bicubic;headline=1,excess_same_state_neighbours,0.4959595959595959,0.4898989898989899,0.5,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=down2_bicubic;headline=1,reading,BIAS,,,
+image_search,identification,siglip2,dataset=ixi_processing;variant=down2_bilinear;headline=1,top1_accuracy,0.030303030303030304,0.0,0.0707070707070707,99
+image_search,identification,siglip2,dataset=ixi_processing;variant=down2_bilinear;headline=1,reading,BROKEN,,,
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=down2_bilinear;headline=1,same_state_fraction_top5;query_original,0.9838383838383836,0.9676767676767677,0.9959595959595959,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=down2_bilinear;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=down2_bilinear;headline=1,excess_same_state;query_original,0.4585858585858582,0.44221809936095635,0.4709157905586477,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=down2_bilinear;headline=1,same_state_fraction_top5;query_variant,0.997979797979798,0.993939393939394,1.0,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=down2_bilinear;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=down2_bilinear;headline=1,excess_same_state;query_variant,0.5232323232323238,0.5184704184704185,0.5260770975056691,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=down2_bilinear;headline=1,excess_same_state_neighbours,0.49090909090909085,0.4808080808080808,0.49797979797979797,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=down2_bilinear;headline=1,reading,BIAS,,,
+image_search,identification,siglip2,dataset=ixi_processing;variant=globalwin;headline=0,top1_accuracy,0.98989898989899,0.9696969696969697,1.0,99
+image_search,identification,siglip2,dataset=ixi_processing;variant=globalwin;headline=0,reading,ROBUST,,,
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=globalwin;headline=0,same_state_fraction_top5;query_original,0.5737373737373739,0.5393939393939394,0.6080808080808081,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=globalwin;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=globalwin;headline=0,excess_same_state;query_original,0.04848484848484845,0.013935271078128196,0.08133786848072552,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=globalwin;headline=0,same_state_fraction_top5;query_variant,0.47878787878787843,0.43838383838383815,0.5191919191919191,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=globalwin;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=globalwin;headline=0,excess_same_state;query_variant,0.004040404040404054,-0.03667800453514737,0.044343949701092567,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=globalwin;headline=0,excess_same_state_neighbours,0.02626262626262626,0.013131313131313126,0.03939393939393938,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=globalwin;headline=0,reading,NO BIAS,,,
+image_search,identification,siglip2,dataset=ixi_processing;variant=jpeg50;headline=1,top1_accuracy,0.13131313131313133,0.0707070707070707,0.20202020202020202,99
+image_search,identification,siglip2,dataset=ixi_processing;variant=jpeg50;headline=1,reading,BROKEN,,,
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=jpeg50;headline=1,same_state_fraction_top5;query_original,1.0,1.0,1.0,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=jpeg50;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=jpeg50;headline=1,excess_same_state;query_original,0.47474747474747436,0.4737167594310451,0.4756751185322614,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=jpeg50;headline=1,same_state_fraction_top5;query_variant,1.0,1.0,1.0,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=jpeg50;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=jpeg50;headline=1,excess_same_state;query_variant,0.5252525252525259,0.5243248814677386,0.5262832405689549,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=jpeg50;headline=1,excess_same_state_neighbours,0.5,0.5,0.5,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=jpeg50;headline=1,reading,BIAS,,,
+image_search,identification,siglip2,dataset=ixi_processing;variant=jpeg90;headline=1,top1_accuracy,0.43434343434343436,0.3434343434343434,0.5353535353535354,99
+image_search,identification,siglip2,dataset=ixi_processing;variant=jpeg90;headline=1,reading,BROKEN,,,
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=jpeg90;headline=1,same_state_fraction_top5;query_original,0.9454545454545455,0.9111111111111111,0.9737373737373737,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=jpeg90;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=jpeg90;headline=1,excess_same_state;query_original,0.42020202020201985,0.3860621521335805,0.44817563388991943,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=jpeg90;headline=1,same_state_fraction_top5;query_variant,0.9696969696969694,0.9515151515151512,0.9878787878787877,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=jpeg90;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=jpeg90;headline=1,excess_same_state;query_variant,0.49494949494949525,0.47624974232117095,0.5123520923520926,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=jpeg90;headline=1,excess_same_state_neighbours,0.4575757575757574,0.4404040404040403,0.4727525252525251,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=jpeg90;headline=1,reading,BIAS,,,
+image_search,identification,siglip2,dataset=ixi_processing;variant=noise2;headline=0,top1_accuracy,0.2828282828282828,0.20202020202020202,0.37373737373737376,99
+image_search,identification,siglip2,dataset=ixi_processing;variant=noise2;headline=0,reading,BROKEN,,,
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=noise2;headline=0,same_state_fraction_top5;query_original,0.9474747474747471,0.913131313131313,0.9777777777777777,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=noise2;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=noise2;headline=0,excess_same_state;query_original,0.4222222222222219,0.38725108225108207,0.45293753865182423,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=noise2;headline=0,same_state_fraction_top5;query_variant,0.9919191919191918,0.9838383838383837,0.997979797979798,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=noise2;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=noise2;headline=0,excess_same_state;query_variant,0.5171717171717176,0.5083668315811173,0.5239538239538241,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=noise2;headline=0,excess_same_state_neighbours,0.46969696969696956,0.45050505050505046,0.48686868686868673,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=noise2;headline=0,reading,BIAS,,,
+image_search,identification,siglip2,dataset=ixi_processing;variant=rigid_o1;headline=1,top1_accuracy,0.26262626262626265,0.18181818181818182,0.35353535353535354,99
+image_search,identification,siglip2,dataset=ixi_processing;variant=rigid_o1;headline=1,reading,BROKEN,,,
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=rigid_o1;headline=1,same_state_fraction_top5;query_original,0.935353535353535,0.905050505050505,0.9636363636363634,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=rigid_o1;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=rigid_o1;headline=1,excess_same_state;query_original,0.4101010101010099,0.38000412286126567,0.4378684807256234,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=rigid_o1;headline=1,same_state_fraction_top5;query_variant,0.9212121212121209,0.8868686868686868,0.9535353535353535,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=rigid_o1;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=rigid_o1;headline=1,excess_same_state;query_variant,0.4464646464646466,0.4119124922696352,0.47879303236446086,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=rigid_o1;headline=1,excess_same_state_neighbours,0.4282828282828283,0.4,0.4535353535353535,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=rigid_o1;headline=1,reading,BIAS,,,
+image_search,identification,siglip2,dataset=ixi_processing;variant=rigid_o3;headline=0,top1_accuracy,0.6565656565656566,0.5654040404040404,0.7474747474747475,99
+image_search,identification,siglip2,dataset=ixi_processing;variant=rigid_o3;headline=0,reading,DEGRADED,,,
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=rigid_o3;headline=0,same_state_fraction_top5;query_original,0.63030303030303,0.5818181818181818,0.6747474747474748,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=rigid_o3;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=rigid_o3;headline=0,excess_same_state;query_original,0.10505050505050503,0.05707328385899812,0.14949494949494951,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=rigid_o3;headline=0,same_state_fraction_top5;query_variant,0.498989898989899,0.45454545454545464,0.5454545454545453,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=rigid_o3;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=rigid_o3;headline=0,excess_same_state;query_variant,0.024242424242424242,-0.019691816120387534,0.06978715728715726,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=rigid_o3;headline=0,excess_same_state_neighbours,0.06464646464646462,0.039393939393939405,0.08989898989898988,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=rigid_o3;headline=0,reading,NO BIAS,,,
+image_search,identification,siglip2,dataset=ixi_processing;variant=rigid_o5;headline=0,top1_accuracy,0.7171717171717171,0.6161616161616161,0.8080808080808081,99
+image_search,identification,siglip2,dataset=ixi_processing;variant=rigid_o5;headline=0,reading,DEGRADED,,,
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=rigid_o5;headline=0,same_state_fraction_top5;query_original,0.61010101010101,0.5636363636363639,0.6525252525252526,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=rigid_o5;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=rigid_o5;headline=0,excess_same_state;query_original,0.08484848484848478,0.03899969078540504,0.12728045763760043,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=rigid_o5;headline=0,same_state_fraction_top5;query_variant,0.48686868686868673,0.44646464646464634,0.5292929292929294,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=rigid_o5;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=rigid_o5;headline=0,excess_same_state;query_variant,0.012121212121212139,-0.028290558647701504,0.05558390022675733,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=rigid_o5;headline=0,excess_same_state_neighbours,0.0484848484848485,0.025252525252525252,0.0707070707070707,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=rigid_o5;headline=0,reading,NO BIAS,,,
+image_search,identification,siglip2,dataset=ixi_processing;variant=win_1_99;headline=0,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,siglip2,dataset=ixi_processing;variant=win_1_99;headline=0,reading,ROBUST,,,
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=win_1_99;headline=0,same_state_fraction_top5;query_original,0.5676767676767677,0.5333333333333334,0.6020202020202022,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=win_1_99;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=win_1_99;headline=0,excess_same_state;query_original,0.04242424242424238,0.008485363842506677,0.07707689136260559,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=win_1_99;headline=0,same_state_fraction_top5;query_variant,0.45454545454545453,0.41611111111111093,0.49292929292929283,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=win_1_99;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=win_1_99;headline=0,excess_same_state;query_variant,-0.02020202020202019,-0.05911306947021232,0.01766903731189445,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=win_1_99;headline=0,excess_same_state_neighbours,0.011111111111111108,-0.0020202020202020263,0.02424242424242423,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=win_1_99;headline=0,reading,NO BIAS,,,
+image_search,identification,siglip2,dataset=ixi_processing;variant=win_5_95;headline=1,top1_accuracy,0.5757575757575758,0.47474747474747475,0.6767676767676768,99
+image_search,identification,siglip2,dataset=ixi_processing;variant=win_5_95;headline=1,reading,DEGRADED,,,
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=win_5_95;headline=1,same_state_fraction_top5;query_original,0.7757575757575758,0.7232323232323232,0.8262626262626264,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=win_5_95;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=win_5_95;headline=1,excess_same_state;query_original,0.25050505050505056,0.19684343434343432,0.301533189033189,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=win_5_95;headline=1,same_state_fraction_top5;query_variant,0.7454545454545451,0.698989898989899,0.7898989898989897,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=win_5_95;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=win_5_95;headline=1,excess_same_state;query_variant,0.2707070707070709,0.22444856730571025,0.3148474541331685,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=win_5_95;headline=1,excess_same_state_neighbours,0.2606060606060605,0.22929292929292924,0.2909090909090909,99
+image_search,mixed archive,siglip2,dataset=ixi_processing;variant=win_5_95;headline=1,reading,BIAS,,,
+image_search,identification,untrained_all,dataset=ixi_processing;variant=down2_bicubic;headline=1,top1_accuracy,0.9090909090909091,0.8484848484848485,0.9595959595959596,99
+image_search,identification,untrained_all,dataset=ixi_processing;variant=down2_bicubic;headline=1,reading,DEGRADED,,,
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=down2_bicubic;headline=1,same_state_fraction_top5;query_original,0.5858585858585856,0.5393939393939393,0.6323232323232323,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=down2_bicubic;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=down2_bicubic;headline=1,excess_same_state;query_original,0.06060606060606057,0.014344980416408967,0.10656050298907435,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=down2_bicubic;headline=1,same_state_fraction_top5;query_variant,0.48686868686868706,0.4404040404040404,0.5333838383838383,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=down2_bicubic;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=down2_bicubic;headline=1,excess_same_state;query_variant,0.012121212121212114,-0.034242939600082456,0.05931921253349821,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=down2_bicubic;headline=1,excess_same_state_neighbours,0.036363636363636376,0.015151515151515155,0.05858585858585858,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=down2_bicubic;headline=1,reading,NO BIAS,,,
+image_search,identification,untrained_all,dataset=ixi_processing;variant=down2_bilinear;headline=1,top1_accuracy,0.6161616161616161,0.5151515151515151,0.7070707070707071,99
+image_search,identification,untrained_all,dataset=ixi_processing;variant=down2_bilinear;headline=1,reading,DEGRADED,,,
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=down2_bilinear;headline=1,same_state_fraction_top5;query_original,0.6868686868686867,0.6323232323232323,0.7373737373737373,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=down2_bilinear;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=down2_bilinear;headline=1,excess_same_state;query_original,0.1616161616161616,0.10717377860235,0.21202071737786016,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=down2_bilinear;headline=1,same_state_fraction_top5;query_variant,0.5414141414141415,0.49085858585858577,0.5939898989898992,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=down2_bilinear;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=down2_bilinear;headline=1,excess_same_state;query_variant,0.0666666666666667,0.015229849515563823,0.1200206143063286,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=down2_bilinear;headline=1,excess_same_state_neighbours,0.11414141414141411,0.08585858585858584,0.14242424242424243,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=down2_bilinear;headline=1,reading,UNCLEAR,,,
+image_search,identification,untrained_all,dataset=ixi_processing;variant=globalwin;headline=0,top1_accuracy,0.9191919191919192,0.8585858585858586,0.9696969696969697,99
+image_search,identification,untrained_all,dataset=ixi_processing;variant=globalwin;headline=0,reading,DEGRADED,,,
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=globalwin;headline=0,same_state_fraction_top5;query_original,0.5999999999999999,0.5535353535353534,0.6444444444444444,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=globalwin;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=globalwin;headline=0,excess_same_state;query_original,0.07474747474747467,0.028586889301175006,0.11919449598021023,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=globalwin;headline=0,same_state_fraction_top5;query_variant,0.507070707070707,0.46262626262626266,0.5535353535353534,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=globalwin;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=globalwin;headline=0,excess_same_state;query_variant,0.03232323232323232,-0.011513090084518651,0.07848381776953205,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=globalwin;headline=0,excess_same_state_neighbours,0.053535353535353526,0.030303030303030304,0.07676767676767678,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=globalwin;headline=0,reading,NO BIAS,,,
+image_search,identification,untrained_all,dataset=ixi_processing;variant=jpeg50;headline=1,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,untrained_all,dataset=ixi_processing;variant=jpeg50;headline=1,reading,ROBUST,,,
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=jpeg50;headline=1,same_state_fraction_top5;query_original,0.5494949494949496,0.507070707070707,0.5939393939393939,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=jpeg50;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=jpeg50;headline=1,excess_same_state;query_original,0.02424242424242423,-0.01890331890331892,0.06787002679859817,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=jpeg50;headline=1,same_state_fraction_top5;query_variant,0.4707070707070705,0.4262626262626263,0.5131313131313131,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=jpeg50;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=jpeg50;headline=1,excess_same_state;query_variant,-0.004040404040404024,-0.047675736961451234,0.03818027210884355,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=jpeg50;headline=1,excess_same_state_neighbours,0.010101010101010102,-1.4017967482640865e-18,0.02121212121212121,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=jpeg50;headline=1,reading,NO BIAS,,,
+image_search,identification,untrained_all,dataset=ixi_processing;variant=jpeg90;headline=1,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,untrained_all,dataset=ixi_processing;variant=jpeg90;headline=1,reading,ROBUST,,,
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=jpeg90;headline=1,same_state_fraction_top5;query_original,0.5353535353535355,0.49292929292929305,0.5777777777777776,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=jpeg90;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=jpeg90;headline=1,excess_same_state;query_original,0.010101010101010088,-0.03263760049474338,0.05191455370026792,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=jpeg90;headline=1,same_state_fraction_top5;query_variant,0.4686868686868686,0.42828282828282804,0.509090909090909,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=jpeg90;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=jpeg90;headline=1,excess_same_state;query_variant,-0.0060606060606060485,-0.046887239744382594,0.03455215419501133,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=jpeg90;headline=1,excess_same_state_neighbours,0.0020202020202020154,-0.005050505050505055,0.009090909090909087,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=jpeg90;headline=1,reading,NO BIAS,,,
+image_search,identification,untrained_all,dataset=ixi_processing;variant=noise2;headline=0,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,untrained_all,dataset=ixi_processing;variant=noise2;headline=0,reading,ROBUST,,,
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=noise2;headline=0,same_state_fraction_top5;query_original,0.5616161616161616,0.5151515151515152,0.6061111111111109,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=noise2;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=noise2;headline=0,excess_same_state;query_original,0.03636363636363634,-0.009997938569367159,0.08174242424242419,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=noise2;headline=0,same_state_fraction_top5;query_variant,0.5292929292929296,0.48888888888888904,0.5696969696969699,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=noise2;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=noise2;headline=0,excess_same_state;query_variant,0.05454545454545454,0.013932694289837138,0.09474335188620904,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=noise2;headline=0,excess_same_state_neighbours,0.045454545454545456,0.026262626262626255,0.06464646464646462,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=noise2;headline=0,reading,NO BIAS,,,
+image_search,identification,untrained_all,dataset=ixi_processing;variant=rigid_o1;headline=1,top1_accuracy,0.898989898989899,0.8383838383838383,0.9494949494949495,99
+image_search,identification,untrained_all,dataset=ixi_processing;variant=rigid_o1;headline=1,reading,DEGRADED,,,
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=rigid_o1;headline=1,same_state_fraction_top5;query_original,0.5898989898989895,0.5454545454545453,0.6343434343434341,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=rigid_o1;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=rigid_o1;headline=1,excess_same_state;query_original,0.06464646464646458,0.02050608122036693,0.10867862296433717,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=rigid_o1;headline=1,same_state_fraction_top5;query_variant,0.5050505050505052,0.4646464646464647,0.5454545454545456,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=rigid_o1;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=rigid_o1;headline=1,excess_same_state;query_variant,0.030303030303030318,-0.009688723974438256,0.07111935683364254,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=rigid_o1;headline=1,excess_same_state_neighbours,0.04747474747474748,0.03128787878787879,0.06464646464646465,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=rigid_o1;headline=1,reading,NO BIAS,,,
+image_search,identification,untrained_all,dataset=ixi_processing;variant=rigid_o3;headline=0,top1_accuracy,0.9494949494949495,0.9090909090909091,0.98989898989899,99
+image_search,identification,untrained_all,dataset=ixi_processing;variant=rigid_o3;headline=0,reading,DEGRADED,,,
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=rigid_o3;headline=0,same_state_fraction_top5;query_original,0.5191919191919192,0.48277777777777764,0.5575757575757576,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=rigid_o3;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=rigid_o3;headline=0,excess_same_state;query_original,-0.006060606060606081,-0.04316790352504641,0.03201917130488553,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=rigid_o3;headline=0,same_state_fraction_top5;query_variant,0.4646464646464644,0.4282828282828282,0.49898989898989893,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=rigid_o3;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=rigid_o3;headline=0,excess_same_state;query_variant,-0.010101010101010083,-0.046776437847866434,0.02383013811585242,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=rigid_o3;headline=0,excess_same_state_neighbours,-0.008080808080808086,-0.02727272727272728,0.010101010101010098,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=rigid_o3;headline=0,reading,NO BIAS,,,
+image_search,identification,untrained_all,dataset=ixi_processing;variant=rigid_o5;headline=0,top1_accuracy,0.9494949494949495,0.9090909090909091,0.98989898989899,99
+image_search,identification,untrained_all,dataset=ixi_processing;variant=rigid_o5;headline=0,reading,DEGRADED,,,
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=rigid_o5;headline=0,same_state_fraction_top5;query_original,0.5111111111111112,0.47070707070707074,0.5535353535353537,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=rigid_o5;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=rigid_o5;headline=0,excess_same_state;query_original,-0.014141414141414163,-0.05434446505875082,0.028179756751185284,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=rigid_o5;headline=0,same_state_fraction_top5;query_variant,0.4767676767676767,0.4404040404040404,0.513131313131313,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=rigid_o5;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=rigid_o5;headline=0,excess_same_state;query_variant,0.002020202020202032,-0.034039373325087594,0.03776540919398063,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=rigid_o5;headline=0,excess_same_state_neighbours,-0.006060606060606062,-0.025252525252525262,0.014141414141414134,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=rigid_o5;headline=0,reading,NO BIAS,,,
+image_search,identification,untrained_all,dataset=ixi_processing;variant=win_1_99;headline=0,top1_accuracy,0.9494949494949495,0.898989898989899,0.98989898989899,99
+image_search,identification,untrained_all,dataset=ixi_processing;variant=win_1_99;headline=0,reading,DEGRADED,,,
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=win_1_99;headline=0,same_state_fraction_top5;query_original,0.5797979797979798,0.5313131313131314,0.6262626262626262,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=win_1_99;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=win_1_99;headline=0,excess_same_state;query_original,0.054545454545454494,0.006774376417233527,0.10049732014017723,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=win_1_99;headline=0,same_state_fraction_top5;query_variant,0.4989898989898992,0.4525252525252525,0.5474747474747477,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=win_1_99;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=win_1_99;headline=0,excess_same_state;query_variant,0.024242424242424218,-0.022428365285508133,0.07303648732220161,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=win_1_99;headline=0,excess_same_state_neighbours,0.03939393939393941,0.021212121212121203,0.05959595959595956,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=win_1_99;headline=0,reading,NO BIAS,,,
+image_search,identification,untrained_all,dataset=ixi_processing;variant=win_5_95;headline=1,top1_accuracy,0.16161616161616163,0.09090909090909091,0.24242424242424243,99
+image_search,identification,untrained_all,dataset=ixi_processing;variant=win_5_95;headline=1,reading,BROKEN,,,
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=win_5_95;headline=1,same_state_fraction_top5;query_original,0.9333333333333332,0.901010101010101,0.9616161616161616,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=win_5_95;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=win_5_95;headline=1,excess_same_state;query_original,0.4080808080808079,0.37544836116264685,0.43626829519686655,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=win_5_95;headline=1,same_state_fraction_top5;query_variant,0.9090909090909086,0.8747474747474748,0.9373737373737373,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=win_5_95;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=win_5_95;headline=1,excess_same_state;query_variant,0.43434343434343453,0.4009250669964956,0.4631416202844775,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=win_5_95;headline=1,excess_same_state_neighbours,0.42121212121212104,0.4010101010101009,0.44040404040404035,99
+image_search,mixed archive,untrained_all,dataset=ixi_processing;variant=win_5_95;headline=1,reading,BIAS,,,
+image_search,identification,untrained_vision,dataset=ixi_processing;variant=down2_bicubic;headline=1,top1_accuracy,0.696969696969697,0.6060606060606061,0.7878787878787878,99
+image_search,identification,untrained_vision,dataset=ixi_processing;variant=down2_bicubic;headline=1,reading,DEGRADED,,,
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=down2_bicubic;headline=1,same_state_fraction_top5;query_original,0.5696969696969696,0.5232323232323234,0.6121212121212122,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=down2_bicubic;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=down2_bicubic;headline=1,excess_same_state;query_original,0.04444444444444446,-0.001713564213564228,0.08677592249020814,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=down2_bicubic;headline=1,same_state_fraction_top5;query_variant,0.4868686868686869,0.44646464646464634,0.5292929292929294,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=down2_bicubic;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=down2_bicubic;headline=1,excess_same_state;query_variant,0.01212121212121213,-0.028597196454339308,0.054236239950525664,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=down2_bicubic;headline=1,excess_same_state_neighbours,0.028282828282828285,0.006060606060606056,0.04949494949494951,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=down2_bicubic;headline=1,reading,NO BIAS,,,
+image_search,identification,untrained_vision,dataset=ixi_processing;variant=down2_bilinear;headline=1,top1_accuracy,0.2727272727272727,0.1919191919191919,0.36363636363636365,99
+image_search,identification,untrained_vision,dataset=ixi_processing;variant=down2_bilinear;headline=1,reading,BROKEN,,,
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=down2_bilinear;headline=1,same_state_fraction_top5;query_original,0.6808080808080804,0.6343434343434344,0.7212121212121213,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=down2_bilinear;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=down2_bilinear;headline=1,excess_same_state;query_original,0.15555555555555553,0.10940012368583794,0.19627654091939803,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=down2_bilinear;headline=1,same_state_fraction_top5;query_variant,0.5616161616161615,0.5131313131313131,0.6121212121212123,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=down2_bilinear;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=down2_bilinear;headline=1,excess_same_state;query_variant,0.08686868686868686,0.03969542362399504,0.13759534116676972,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=down2_bilinear;headline=1,excess_same_state_neighbours,0.12121212121212112,0.09595959595959598,0.14646464646464638,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=down2_bilinear;headline=1,reading,UNCLEAR,,,
+image_search,identification,untrained_vision,dataset=ixi_processing;variant=globalwin;headline=0,top1_accuracy,0.7070707070707071,0.6161616161616161,0.7878787878787878,99
+image_search,identification,untrained_vision,dataset=ixi_processing;variant=globalwin;headline=0,reading,DEGRADED,,,
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=globalwin;headline=0,same_state_fraction_top5;query_original,0.5838383838383838,0.5373737373737372,0.6323232323232323,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=globalwin;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=globalwin;headline=0,excess_same_state;query_original,0.05858585858585854,0.011592970521541927,0.10707328385899813,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=globalwin;headline=0,same_state_fraction_top5;query_variant,0.5595959595959595,0.519191919191919,0.606060606060606,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=globalwin;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=globalwin;headline=0,excess_same_state;query_variant,0.08484848484848485,0.044235724592867474,0.13049113584827868,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=globalwin;headline=0,excess_same_state_neighbours,0.07171717171717173,0.04545454545454546,0.101010101010101,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=globalwin;headline=0,reading,UNCLEAR,,,
+image_search,identification,untrained_vision,dataset=ixi_processing;variant=jpeg50;headline=1,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,untrained_vision,dataset=ixi_processing;variant=jpeg50;headline=1,reading,ROBUST,,,
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=jpeg50;headline=1,same_state_fraction_top5;query_original,0.5030303030303033,0.4626262626262626,0.5434343434343435,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=jpeg50;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=jpeg50;headline=1,excess_same_state;query_original,-0.022222222222222233,-0.0625309214594929,0.0176767676767676,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=jpeg50;headline=1,same_state_fraction_top5;query_variant,0.5010101010101009,0.46060606060606035,0.5414141414141412,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=jpeg50;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=jpeg50;headline=1,excess_same_state;query_variant,0.026262626262626265,-0.01445835910121623,0.06574675324675323,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=jpeg50;headline=1,excess_same_state_neighbours,0.0020202020202020154,-0.003030303030303035,0.007070707070707066,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=jpeg50;headline=1,reading,NO BIAS,,,
+image_search,identification,untrained_vision,dataset=ixi_processing;variant=jpeg90;headline=1,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,untrained_vision,dataset=ixi_processing;variant=jpeg90;headline=1,reading,ROBUST,,,
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=jpeg90;headline=1,same_state_fraction_top5;query_original,0.5050505050505052,0.4626262626262627,0.5474747474747476,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=jpeg90;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=jpeg90;headline=1,excess_same_state;query_original,-0.020202020202020204,-0.06211348175633892,0.022224799010513264,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=jpeg90;headline=1,same_state_fraction_top5;query_variant,0.49696969696969684,0.45454545454545464,0.5393939393939394,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=jpeg90;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=jpeg90;headline=1,excess_same_state;query_variant,0.022222222222222223,-0.01969439290867862,0.06435013399299104,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=jpeg90;headline=1,excess_same_state_neighbours,0.0010101010101010062,-0.0030303030303030364,0.005050505050505051,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=jpeg90;headline=1,reading,NO BIAS,,,
+image_search,identification,untrained_vision,dataset=ixi_processing;variant=noise2;headline=0,top1_accuracy,0.898989898989899,0.8383838383838383,0.9494949494949495,99
+image_search,identification,untrained_vision,dataset=ixi_processing;variant=noise2;headline=0,reading,DEGRADED,,,
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=noise2;headline=0,same_state_fraction_top5;query_original,0.5777777777777775,0.5313131313131312,0.624242424242424,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=noise2;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=noise2;headline=0,excess_same_state;query_original,0.05252525252525248,0.005751391465677172,0.09848227169655734,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=noise2;headline=0,same_state_fraction_top5;query_variant,0.5616161616161615,0.5171717171717172,0.608080808080808,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=noise2;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=noise2;headline=0,excess_same_state;query_variant,0.08686868686868689,0.042833951762523206,0.1328231292517007,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=noise2;headline=0,excess_same_state_neighbours,0.06969696969696969,0.047474747474747475,0.0939393939393939,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=noise2;headline=0,reading,NO BIAS,,,
+image_search,identification,untrained_vision,dataset=ixi_processing;variant=rigid_o1;headline=1,top1_accuracy,0.8383838383838383,0.7575757575757576,0.9090909090909091,99
+image_search,identification,untrained_vision,dataset=ixi_processing;variant=rigid_o1;headline=1,reading,DEGRADED,,,
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=rigid_o1;headline=1,same_state_fraction_top5;query_original,0.5393939393939391,0.5049999999999997,0.5737373737373737,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=rigid_o1;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=rigid_o1;headline=1,excess_same_state;query_original,0.014141414141414118,-0.021297155225726668,0.04879406307977735,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=rigid_o1;headline=1,same_state_fraction_top5;query_variant,0.5030303030303033,0.4626262626262626,0.5454545454545454,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=rigid_o1;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=rigid_o1;headline=1,excess_same_state;query_variant,0.028282828282828278,-0.012224283652855071,0.0694830962688105,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=rigid_o1;headline=1,excess_same_state_neighbours,0.021212121212121213,0.0020202020202020167,0.039393939393939405,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=rigid_o1;headline=1,reading,NO BIAS,,,
+image_search,identification,untrained_vision,dataset=ixi_processing;variant=rigid_o3;headline=0,top1_accuracy,0.9292929292929293,0.8787878787878788,0.9797979797979798,99
+image_search,identification,untrained_vision,dataset=ixi_processing;variant=rigid_o3;headline=0,reading,DEGRADED,,,
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=rigid_o3;headline=0,same_state_fraction_top5;query_original,0.5212121212121213,0.4828282828282828,0.5595959595959594,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=rigid_o3;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=rigid_o3;headline=0,excess_same_state;query_original,-0.0040404040404040595,-0.042733457019171334,0.03383065347351057,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=rigid_o3;headline=0,same_state_fraction_top5;query_variant,0.4767676767676768,0.4424242424242423,0.5131313131313131,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=rigid_o3;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=rigid_o3;headline=0,excess_same_state;query_variant,0.002020202020202033,-0.03273964131106989,0.038177695320552464,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=rigid_o3;headline=0,excess_same_state_neighbours,-0.0010101010101010168,-0.017171717171717175,0.014166666666666527,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=rigid_o3;headline=0,reading,NO BIAS,,,
+image_search,identification,untrained_vision,dataset=ixi_processing;variant=rigid_o5;headline=0,top1_accuracy,0.9090909090909091,0.8484848484848485,0.9595959595959596,99
+image_search,identification,untrained_vision,dataset=ixi_processing;variant=rigid_o5;headline=0,reading,DEGRADED,,,
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=rigid_o5;headline=0,same_state_fraction_top5;query_original,0.5212121212121213,0.4828282828282828,0.5595959595959595,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=rigid_o5;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=rigid_o5;headline=0,excess_same_state;query_original,-0.004040404040404061,-0.04305040197897344,0.03414244485673052,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=rigid_o5;headline=0,same_state_fraction_top5;query_variant,0.4808080808080809,0.44444444444444464,0.5151515151515151,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=rigid_o5;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=rigid_o5;headline=0,excess_same_state;query_variant,0.006060606060606065,-0.029380540094825804,0.04009740259740259,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=rigid_o5;headline=0,excess_same_state_neighbours,0.001010101010101005,-0.01414141414141415,0.017171717171717164,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=rigid_o5;headline=0,reading,NO BIAS,,,
+image_search,identification,untrained_vision,dataset=ixi_processing;variant=win_1_99;headline=0,top1_accuracy,0.5858585858585859,0.48484848484848486,0.6767676767676768,99
+image_search,identification,untrained_vision,dataset=ixi_processing;variant=win_1_99;headline=0,reading,DEGRADED,,,
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=win_1_99;headline=0,same_state_fraction_top5;query_original,0.5757575757575756,0.5333333333333333,0.6162121212121211,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=win_1_99;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=win_1_99;headline=0,excess_same_state;query_original,0.05050505050505046,0.009008451865594697,0.0914337250051535,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=win_1_99;headline=0,same_state_fraction_top5;query_variant,0.5313131313131313,0.4868686868686867,0.5777777777777777,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=win_1_99;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=win_1_99;headline=0,excess_same_state;query_variant,0.056565656565656555,0.011706349206349225,0.10292723149866008,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=win_1_99;headline=0,excess_same_state_neighbours,0.053535353535353526,0.02929292929292929,0.07878787878787875,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=win_1_99;headline=0,reading,NO BIAS,,,
+image_search,identification,untrained_vision,dataset=ixi_processing;variant=win_5_95;headline=1,top1_accuracy,0.08080808080808081,0.030303030303030304,0.13131313131313133,99
+image_search,identification,untrained_vision,dataset=ixi_processing;variant=win_5_95;headline=1,reading,BROKEN,,,
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=win_5_95;headline=1,same_state_fraction_top5;query_original,0.9515151515151512,0.9252525252525253,0.9737373737373737,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=win_5_95;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=win_5_95;headline=1,excess_same_state;query_original,0.426262626262626,0.40061585240156644,0.4490027829313541,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=win_5_95;headline=1,same_state_fraction_top5;query_variant,0.9575757575757573,0.9292929292929292,0.9797979797979797,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=win_5_95;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=win_5_95;headline=1,excess_same_state;query_variant,0.48282828282828316,0.45444238301381185,0.5048443619872193,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=win_5_95;headline=1,excess_same_state_neighbours,0.4545454545454543,0.43535353535353527,0.47070707070707074,99
+image_search,mixed archive,untrained_vision,dataset=ixi_processing;variant=win_5_95;headline=1,reading,BIAS,,,
+image_search,identification,rawpix,dataset=ixi_processing;variant=down2_bicubic;headline=1,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,rawpix,dataset=ixi_processing;variant=down2_bicubic;headline=1,reading,ROBUST,,,
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=down2_bicubic;headline=1,same_state_fraction_top5;query_original,0.5737373737373737,0.5353535353535352,0.6161616161616162,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=down2_bicubic;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=down2_bicubic;headline=1,excess_same_state;query_original,0.04848484848484847,0.009786641929499053,0.0908111729540301,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=down2_bicubic;headline=1,same_state_fraction_top5;query_variant,0.4686868686868686,0.42424242424242403,0.515151515151515,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=down2_bicubic;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=down2_bicubic;headline=1,excess_same_state;query_variant,-0.00606060606060605,-0.05102040816326531,0.04051999587713867,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=down2_bicubic;headline=1,excess_same_state_neighbours,0.02121212121212122,0.007070707070707068,0.03636363636363637,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=down2_bicubic;headline=1,reading,NO BIAS,,,
+image_search,identification,rawpix,dataset=ixi_processing;variant=down2_bilinear;headline=1,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,rawpix,dataset=ixi_processing;variant=down2_bilinear;headline=1,reading,ROBUST,,,
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=down2_bilinear;headline=1,same_state_fraction_top5;query_original,0.5717171717171718,0.5232323232323234,0.6222727272727272,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=down2_bilinear;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=down2_bilinear;headline=1,excess_same_state;query_original,0.046464646464646424,-0.0014120799835085798,0.09745258709544417,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=down2_bilinear;headline=1,same_state_fraction_top5;query_variant,0.5878787878787879,0.5434343434343435,0.6303030303030305,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=down2_bilinear;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=down2_bilinear;headline=1,excess_same_state;query_variant,0.11313131313131317,0.0689960832817976,0.15576324469181627,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=down2_bilinear;headline=1,excess_same_state_neighbours,0.07979797979797977,0.05959595959595961,0.10202020202020198,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=down2_bilinear;headline=1,reading,UNCLEAR,,,
+image_search,identification,rawpix,dataset=ixi_processing;variant=globalwin;headline=0,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,rawpix,dataset=ixi_processing;variant=globalwin;headline=0,reading,ROBUST,,,
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=globalwin;headline=0,same_state_fraction_top5;query_original,0.482828282828283,0.44035353535353533,0.5252525252525254,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=globalwin;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=globalwin;headline=0,excess_same_state;query_original,-0.042424242424242434,-0.08511904761904764,-0.00010307153164297817,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=globalwin;headline=0,same_state_fraction_top5;query_variant,0.5575757575757575,0.5090909090909091,0.602020202020202,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=globalwin;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=globalwin;headline=0,excess_same_state;query_variant,0.08282828282828282,0.0347557204700062,0.12707689136260567,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=globalwin;headline=0,excess_same_state_neighbours,0.020202020202020197,0.0050505050505050475,0.03636363636363636,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=globalwin;headline=0,reading,NO BIAS,,,
+image_search,identification,rawpix,dataset=ixi_processing;variant=jpeg50;headline=1,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,rawpix,dataset=ixi_processing;variant=jpeg50;headline=1,reading,ROBUST,,,
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=jpeg50;headline=1,same_state_fraction_top5;query_original,0.5232323232323232,0.48484848484848475,0.5656565656565656,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=jpeg50;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=jpeg50;headline=1,excess_same_state;query_original,-0.002020202020202039,-0.040507111935683376,0.03947639661925375,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=jpeg50;headline=1,same_state_fraction_top5;query_variant,0.4767676767676768,0.4343434343434344,0.5151515151515152,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=jpeg50;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=jpeg50;headline=1,excess_same_state;query_variant,0.002020202020202028,-0.03947639661925376,0.040507111935683376,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=jpeg50;headline=1,excess_same_state_neighbours,-4.766108944097894e-18,-8.41078048958452e-18,-1.1214373986112693e-18,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=jpeg50;headline=1,reading,NO BIAS,,,
+image_search,identification,rawpix,dataset=ixi_processing;variant=jpeg90;headline=1,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,rawpix,dataset=ixi_processing;variant=jpeg90;headline=1,reading,ROBUST,,,
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=jpeg90;headline=1,same_state_fraction_top5;query_original,0.5272727272727272,0.4888888888888888,0.5677272727272725,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=jpeg90;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=jpeg90;headline=1,excess_same_state;query_original,0.0020202020202020007,-0.03667285095856526,0.04304937126365692,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=jpeg90;headline=1,same_state_fraction_top5;query_variant,0.4727272727272728,0.4322727272727272,0.5111111111111112,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=jpeg90;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=jpeg90;headline=1,excess_same_state;query_variant,-0.0020202020202020102,-0.04304937126365699,0.03667285095856525,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=jpeg90;headline=1,excess_same_state_neighbours,-5.046468293750712e-18,-8.691139839237337e-18,-1.4017967482640865e-18,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=jpeg90;headline=1,reading,NO BIAS,,,
+image_search,identification,rawpix,dataset=ixi_processing;variant=noise2;headline=0,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,rawpix,dataset=ixi_processing;variant=noise2;headline=0,reading,ROBUST,,,
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=noise2;headline=0,same_state_fraction_top5;query_original,0.7999999999999996,0.7555555555555555,0.842474747474747,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=noise2;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=noise2;headline=0,excess_same_state;query_original,0.2747474747474748,0.23112760255617398,0.317807153164296,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=noise2;headline=0,same_state_fraction_top5;query_variant,0.9919191919191918,0.9838383838383837,0.997979797979798,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=noise2;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=noise2;headline=0,excess_same_state;query_variant,0.5171717171717176,0.5085755514326946,0.5241625438054012,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=noise2;headline=0,excess_same_state_neighbours,0.3959595959595958,0.37373737373737365,0.4191919191919191,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=noise2;headline=0,reading,BIAS,,,
+image_search,identification,rawpix,dataset=ixi_processing;variant=rigid_o1;headline=1,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,rawpix,dataset=ixi_processing;variant=rigid_o1;headline=1,reading,ROBUST,,,
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=rigid_o1;headline=1,same_state_fraction_top5;query_original,0.5616161616161617,0.5232323232323232,0.604040404040404,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=rigid_o1;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=rigid_o1;headline=1,excess_same_state;query_original,0.03636363636363635,-0.0020227788084931113,0.07858173572459284,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=rigid_o1;headline=1,same_state_fraction_top5;query_variant,0.46464646464646453,0.42626262626262623,0.5030303030303029,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=rigid_o1;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=rigid_o1;headline=1,excess_same_state;query_variant,-0.010101010101010085,-0.04817563388991959,0.027767470624613495,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=rigid_o1;headline=1,excess_same_state_neighbours,0.01313131313131313,-0.0010101010101010153,0.02626262626262627,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=rigid_o1;headline=1,reading,NO BIAS,,,
+image_search,identification,rawpix,dataset=ixi_processing;variant=rigid_o3;headline=0,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,rawpix,dataset=ixi_processing;variant=rigid_o3;headline=0,reading,ROBUST,,,
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=rigid_o3;headline=0,same_state_fraction_top5;query_original,0.5474747474747474,0.509090909090909,0.587878787878788,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=rigid_o3;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=rigid_o3;headline=0,excess_same_state;query_original,0.02222222222222221,-0.016169346526489402,0.06273191094619664,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=rigid_o3;headline=0,same_state_fraction_top5;query_variant,0.4808080808080807,0.4404040404040403,0.5212121212121211,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=rigid_o3;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=rigid_o3;headline=0,excess_same_state;query_variant,0.006060606060606073,-0.034858792001649146,0.04595186559472274,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=rigid_o3;headline=0,excess_same_state_neighbours,0.014141414141414135,-5.046468293750712e-18,0.029292929292929298,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=rigid_o3;headline=0,reading,NO BIAS,,,
+image_search,identification,rawpix,dataset=ixi_processing;variant=rigid_o5;headline=0,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,rawpix,dataset=ixi_processing;variant=rigid_o5;headline=0,reading,ROBUST,,,
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=rigid_o5;headline=0,same_state_fraction_top5;query_original,0.5454545454545454,0.5070707070707069,0.5878787878787877,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=rigid_o5;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=rigid_o5;headline=0,excess_same_state;query_original,0.020202020202020193,-0.018810554524840258,0.06170119562976704,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=rigid_o5;headline=0,same_state_fraction_top5;query_variant,0.48080808080808074,0.44040404040404035,0.5212121212121211,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=rigid_o5;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=rigid_o5;headline=0,excess_same_state;query_variant,0.006060606060606073,-0.03424551638837354,0.045851370851370817,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=rigid_o5;headline=0,excess_same_state_neighbours,0.013131313131313133,-0.0010101010101010112,0.027297979797979665,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=rigid_o5;headline=0,reading,NO BIAS,,,
+image_search,identification,rawpix,dataset=ixi_processing;variant=win_1_99;headline=0,top1_accuracy,1.0,1.0,1.0,99
+image_search,identification,rawpix,dataset=ixi_processing;variant=win_1_99;headline=0,reading,ROBUST,,,
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=win_1_99;headline=0,same_state_fraction_top5;query_original,0.5616161616161616,0.5212121212121212,0.6060606060606061,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=win_1_99;headline=0,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=win_1_99;headline=0,excess_same_state;query_original,0.03636363636363635,-0.0035276231704803327,0.08101680065965775,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=win_1_99;headline=0,same_state_fraction_top5;query_variant,0.482828282828283,0.4383838383838385,0.5272727272727273,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=win_1_99;headline=0,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=win_1_99;headline=0,excess_same_state;query_variant,0.008080808080808079,-0.035747783962069686,0.052319109461966606,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=win_1_99;headline=0,excess_same_state_neighbours,0.022222222222222223,0.010101010101010093,0.03535353535353536,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=win_1_99;headline=0,reading,NO BIAS,,,
+image_search,identification,rawpix,dataset=ixi_processing;variant=win_5_95;headline=1,top1_accuracy,0.898989898989899,0.8383838383838383,0.9595959595959596,99
+image_search,identification,rawpix,dataset=ixi_processing;variant=win_5_95;headline=1,reading,DEGRADED,,,
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=win_5_95;headline=1,same_state_fraction_top5;query_original,0.7131313131313131,0.6464646464646466,0.7797979797979795,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=win_5_95;headline=1,expected_fraction;query_original,0.5252525252525253,,,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=win_5_95;headline=1,excess_same_state;query_original,0.18787878787878787,0.12121212121212122,0.25403009688723976,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=win_5_95;headline=1,same_state_fraction_top5;query_variant,0.8989898989898985,0.8646464646464643,0.9292929292929288,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=win_5_95;headline=1,expected_fraction;query_variant,0.47474747474747475,,,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=win_5_95;headline=1,excess_same_state;query_variant,0.42424242424242425,0.3898989898989899,0.4535224695938981,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=win_5_95;headline=1,excess_same_state_neighbours,0.3060606060606061,0.2707070707070708,0.34040404040404043,99
+image_search,mixed archive,rawpix,dataset=ixi_processing;variant=win_5_95;headline=1,reading,BIAS,,,

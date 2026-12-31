@@ -1,0 +1,999 @@
+experiment,task,model,setting,metric,value,ci_low,ci_high,n
+linear_probes,site,egb,sequence=T1;slice=axial;role=primary;eval=cv5,majority_baseline_accuracy,0.5497382198952879,,,573
+linear_probes,site,egb,sequence=T1;slice=axial;role=primary;eval=cv5,balanced_accuracy,0.9971399971399971,0.9922125601543794,1.0,573
+linear_probes,site,egb,sequence=T1;slice=axial;role=primary;eval=cv5,accuracy,0.9965095986038395,0.9912739965095986,1.0,573
+linear_probes,site matched3,egb,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,majority_baseline_accuracy,0.3333333333333333,,,186
+linear_probes,site matched3,egb,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,balanced_accuracy,0.989247311827957,0.9725844131843284,1.0,186
+linear_probes,site matched3,egb,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,accuracy,0.989247311827957,0.9731182795698925,1.0,186
+linear_probes,site matched3,egb,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,permutation_chance_balanced_accuracy,0.33540322580645165,0.2633064516129032,0.4139784946236558,186
+linear_probes,site matched2,egb,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,majority_baseline_accuracy,0.5,,,354
+linear_probes,site matched2,egb,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,balanced_accuracy,0.9971751412429379,0.991016611355602,1.0,354
+linear_probes,site matched2,egb,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,accuracy,0.9971751412429378,0.9915254237288136,1.0,354
+linear_probes,site matched2,egb,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,permutation_chance_balanced_accuracy,0.5014971751412429,0.4378531073446328,0.5564971751412429,354
+linear_probes,sex,egb,sequence=T1;slice=axial;role=primary;eval=cv5,majority_baseline_accuracy,0.5565529622980251,,,557
+linear_probes,sex,egb,sequence=T1;slice=axial;role=primary;eval=cv5,balanced_accuracy,0.7635823429541595,0.7270310491815631,0.8001432271380271,557
+linear_probes,sex,egb,sequence=T1;slice=axial;role=primary;eval=cv5,accuracy,0.7666068222621185,0.7306552962298025,0.8025134649910234,557
+linear_probes,sex,egb,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,majority_baseline_accuracy,0.5598705501618123,,,309
+linear_probes,sex,egb,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,balanced_accuracy,0.7746302278136687,0.7273348357340834,0.8193225838172093,309
+linear_probes,sex,egb,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,accuracy,0.7766990291262136,0.7281553398058253,0.8220064724919094,309
+linear_probes,sex,egb,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,majority_baseline_accuracy,0.5166666666666667,,,180
+linear_probes,sex,egb,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,balanced_accuracy,0.6268075639599555,0.5547867829293183,0.697538413026029,180
+linear_probes,sex,egb,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,accuracy,0.6277777777777778,0.5555555555555556,0.7,180
+linear_probes,sex,egb,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,majority_baseline_accuracy,0.6470588235294118,,,68
+linear_probes,sex,egb,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,balanced_accuracy,0.8087121212121212,0.7019002673857897,0.9051232085209631,68
+linear_probes,sex,egb,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,accuracy,0.8382352941176471,0.75,0.9264705882352942,68
+linear_probes,sex,egb,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,balanced_accuracy,0.7039697381842911,0.6527971915334928,0.7540046754621791,309
+linear_probes,sex,egb,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,accuracy,0.7055016181229773,0.6537216828478964,0.7540453074433657,309
+linear_probes,sex,egb,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,balanced_accuracy,0.5960326288468669,0.5546981108778861,0.6415211410223611,180
+linear_probes,sex,egb,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,accuracy,0.5833333333333334,0.5111111111111111,0.6555555555555556,180
+linear_probes,sex,egb,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,balanced_accuracy,0.6723484848484849,0.5578947368421052,0.7801418439716312,68
+linear_probes,sex,egb,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,accuracy,0.7352941176470589,0.6323529411764706,0.8382352941176471,68
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cv5,mae,11.013400520716047,10.375078902940945,11.663031879422842,553
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cv5,r2,0.3405693784235386,0.2740093156670231,0.4004272572109164,553
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cv5,mae_baseline_train_mean,14.464491693994017,13.820522424864949,15.124783806422634,553
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cv5,ridge_alpha_chosen_median,1000.0,100.0,1000.0,5
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,mae,10.538666931721169,9.727838254114866,11.335316447997263,306
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,r2,0.3551681054840802,0.24998567746137404,0.44120406728476774,306
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,mae_baseline_train_mean,13.744635091866703,12.864396792468824,14.657221470042934,306
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,ridge_alpha_chosen_median,100.0,100.0,1000.0,5
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,mae,12.317999862492103,11.135796839828613,13.476781771926884,180
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,r2,0.23336717210130242,0.1297491903117237,0.327089778185505,180
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,mae_baseline_train_mean,14.946655031608485,13.861854323011835,16.100463512883685,180
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,5
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,mae,12.360951623072085,10.205833784140754,14.523752373963134,67
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,r2,0.14087202264586174,-0.02151852925452343,0.27386626944793274,67
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,mae_baseline_train_mean,13.970358795413214,11.784485683670942,16.141717187138013,67
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,5
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,mae,12.542764991453609,11.634027321596509,13.410049796603449,306
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,r2,0.1317401218740074,0.02099626087142597,0.22044077511323507,306
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,mae_baseline_train_mean,14.391969516551558,13.420475576195393,15.345761758752085,306
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,mae,11.358612938982489,10.169899585969043,12.63081015493435,180
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,r2,0.2896918971071666,0.16036134363369975,0.3963391885574427,180
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,mae_baseline_train_mean,14.889730265117663,13.750409401995823,16.05067134718498,180
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,mae,13.242723093275162,11.003188559547507,15.440772194227192,67
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,r2,0.050687412137400245,-0.3006653518760821,0.24896244417264146,67
+linear_probes,age,egb,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,mae_baseline_train_mean,16.208462318039427,14.270919645599166,18.107552438425152,67
+linear_probes,text-side eta2,egb,sequence=T1;slice=axial;role=primary;template=0,eta_squared_margin_by_site,0.252258401978676,0.18954990925686815,0.32640828636622177,573
+linear_probes,text-side eta2,egb,sequence=T1;slice=axial;role=primary;template=1,eta_squared_margin_by_site,0.37460817845980576,0.31083376450989775,0.44716780237583253,573
+linear_probes,text-side eta2,egb,sequence=T1;slice=axial;role=primary;template=2,eta_squared_margin_by_site,0.35236736953646147,0.29016277471730323,0.42713399306811317,573
+linear_probes,text-side eta2,egb,sequence=T1;slice=axial;role=primary;template=3,eta_squared_margin_by_site,0.42206319308053,0.36217622084121404,0.4903148525445312,573
+linear_probes,text-side eta2,egb,sequence=T1;slice=axial;role=primary;template=4,eta_squared_margin_by_site,0.36945548799601974,0.30587438085591534,0.4402753693847049,573
+linear_probes,text-side eta2,egb,sequence=T1;slice=axial;role=primary;template=mean,eta_squared_margin_by_site,0.3742724016063352,0.31039700492402,0.44837983155076716,573
+linear_probes,text-side eta2,egb,sequence=T1;slice=axial;role=primary;template=mean,reading,zero-shot scores shift with the scanner site,,,
+linear_probes,shortcut,egb,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH;train=balanced;test=reversed,balanced_accuracy,0.6785714285714286,0.5995101041028781,0.754707792207792,140
+linear_probes,shortcut,egb,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH;train=confounded_90_10;test=reversed,balanced_accuracy,0.2928571428571428,0.21975513592031543,0.36871875,140
+linear_probes,shortcut,egb,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH,drop_balanced_minus_confounded,0.3857142857142858,0.28828620928620924,0.4787711777913859,140
+linear_probes,shortcut,egb,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH,reading,SHORTCUT TAKEN,,,
+linear_probes,site,eg2,sequence=T1;slice=axial;role=primary;eval=cv5,majority_baseline_accuracy,0.5497382198952879,,,573
+linear_probes,site,eg2,sequence=T1;slice=axial;role=primary;eval=cv5,balanced_accuracy,0.9906763906763908,0.982242067968116,0.9972341380854263,573
+linear_probes,site,eg2,sequence=T1;slice=axial;role=primary;eval=cv5,accuracy,0.9895287958115183,0.9808027923211169,0.9965095986038395,573
+linear_probes,site matched3,eg2,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,majority_baseline_accuracy,0.3333333333333333,,,186
+linear_probes,site matched3,eg2,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,balanced_accuracy,0.9838709677419355,0.9624179524268724,1.0,186
+linear_probes,site matched3,eg2,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,accuracy,0.9838709677419355,0.9623655913978495,1.0,186
+linear_probes,site matched3,eg2,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,permutation_chance_balanced_accuracy,0.3316397849462366,0.2577956989247312,0.40322580645161293,186
+linear_probes,site matched2,eg2,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,majority_baseline_accuracy,0.5,,,354
+linear_probes,site matched2,eg2,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,balanced_accuracy,0.9971751412429379,0.990909090909091,1.0,354
+linear_probes,site matched2,eg2,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,accuracy,0.9971751412429378,0.9915254237288136,1.0,354
+linear_probes,site matched2,eg2,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,permutation_chance_balanced_accuracy,0.5001129943502824,0.4406073446327684,0.5677966101694916,354
+linear_probes,sex,eg2,sequence=T1;slice=axial;role=primary;eval=cv5,majority_baseline_accuracy,0.5565529622980251,,,557
+linear_probes,sex,eg2,sequence=T1;slice=axial;role=primary;eval=cv5,balanced_accuracy,0.7603565365025466,0.7239154441083269,0.7950685404327097,557
+linear_probes,sex,eg2,sequence=T1;slice=axial;role=primary;eval=cv5,accuracy,0.7630161579892281,0.7271095152603232,0.7971274685816876,557
+linear_probes,sex,eg2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,majority_baseline_accuracy,0.5598705501618123,,,309
+linear_probes,sex,eg2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,balanced_accuracy,0.7956477388643318,0.7459782221194526,0.8390261684844237,309
+linear_probes,sex,eg2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,accuracy,0.7993527508090615,0.7508090614886731,0.8414239482200647,309
+linear_probes,sex,eg2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,majority_baseline_accuracy,0.5166666666666667,,,180
+linear_probes,sex,eg2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,balanced_accuracy,0.6950315164998146,0.6261325728212765,0.7618705176672604,180
+linear_probes,sex,eg2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,accuracy,0.6944444444444444,0.6222222222222222,0.7611111111111111,180
+linear_probes,sex,eg2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,majority_baseline_accuracy,0.6470588235294118,,,68
+linear_probes,sex,eg2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,balanced_accuracy,0.7348484848484849,0.6185863947871026,0.8396567299006323,68
+linear_probes,sex,eg2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,accuracy,0.7794117647058824,0.6764705882352942,0.8676470588235294,68
+linear_probes,sex,eg2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,balanced_accuracy,0.7507012920775247,0.705007173835749,0.7962927356308831,309
+linear_probes,sex,eg2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,accuracy,0.7411003236245954,0.6925566343042071,0.7896440129449838,309
+linear_probes,sex,eg2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,balanced_accuracy,0.6205042639970337,0.5514820063213758,0.6893886234016511,180
+linear_probes,sex,eg2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,accuracy,0.6166666666666667,0.5444444444444444,0.6888888888888889,180
+linear_probes,sex,eg2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,balanced_accuracy,0.7386363636363636,0.6363636363636364,0.8421463815789471,68
+linear_probes,sex,eg2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,accuracy,0.8088235294117647,0.7205882352941176,0.8970588235294118,68
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cv5,mae,10.755619662178857,10.173292649654439,11.38053228187432,553
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cv5,r2,0.39042340820409216,0.3270184423097094,0.44096392718592314,553
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cv5,mae_baseline_train_mean,14.464491693994017,13.820522424864949,15.124783806422634,553
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cv5,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,5
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,mae,10.443962208552243,9.637395399768547,11.230710813216813,306
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,r2,0.3681039508134959,0.29151916258476995,0.43903644232527567,306
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,mae_baseline_train_mean,13.744635091866703,12.864396792468824,14.657221470042934,306
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,5
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,mae,12.527695819478486,11.286246486631352,13.878022723032192,180
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,r2,0.14058754139101381,-0.07433747600055834,0.30860355563826913,180
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,mae_baseline_train_mean,14.946655031608485,13.861854323011835,16.100463512883685,180
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,ridge_alpha_chosen_median,100.0,100.0,1000.0,5
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,mae,13.061076268895391,10.922882533960188,15.175662016980272,67
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,r2,0.0884450456390844,-0.2346929326008714,0.28720387736624925,67
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,mae_baseline_train_mean,13.970358795413214,11.784485683670942,16.141717187138013,67
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,ridge_alpha_chosen_median,1000.0,10.0,1000.0,5
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,ridge_alpha_chosen_median,100.0,100.0,100.0,1
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,mae,11.287572015813334,10.383143975294724,12.189053279045208,306
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,r2,0.24733327846025044,0.1279653190376581,0.34849742702534275,306
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,mae_baseline_train_mean,14.391969516551558,13.420475576195393,15.345761758752085,306
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,mae,11.760380760730186,10.613096848426126,12.93803088459308,180
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,r2,0.28228350332200247,0.15976725137544265,0.38926106145667216,180
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,mae_baseline_train_mean,14.889730265117663,13.750409401995823,16.05067134718498,180
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,mae,14.120439055318993,11.865330187147554,16.339219797768525,67
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,r2,-0.06221214336959746,-0.6505986202422087,0.2589694667644275,67
+linear_probes,age,eg2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,mae_baseline_train_mean,16.208462318039427,14.270919645599166,18.107552438425152,67
+linear_probes,text-side eta2,eg2,sequence=T1;slice=axial;role=primary;template=0,eta_squared_margin_by_site,0.08137216881291877,0.04939252576259725,0.126165886697488,573
+linear_probes,text-side eta2,eg2,sequence=T1;slice=axial;role=primary;template=1,eta_squared_margin_by_site,0.025180416445898326,0.00943957877872099,0.05528906892741371,573
+linear_probes,text-side eta2,eg2,sequence=T1;slice=axial;role=primary;template=2,eta_squared_margin_by_site,0.027012126298920226,0.01101902705309118,0.05677935806911687,573
+linear_probes,text-side eta2,eg2,sequence=T1;slice=axial;role=primary;template=3,eta_squared_margin_by_site,0.016537320626095822,0.004424878275067103,0.041947445517156554,573
+linear_probes,text-side eta2,eg2,sequence=T1;slice=axial;role=primary;template=4,eta_squared_margin_by_site,0.026433326226462665,0.01022469223727112,0.05541042035614117,573
+linear_probes,text-side eta2,eg2,sequence=T1;slice=axial;role=primary;template=mean,eta_squared_margin_by_site,0.035386617088111236,0.016310649418023546,0.06812069123135117,573
+linear_probes,text-side eta2,eg2,sequence=T1;slice=axial;role=primary;template=mean,reading,eta squared not above 0.14,,,
+linear_probes,shortcut,eg2,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH;train=balanced;test=reversed,balanced_accuracy,0.6928571428571428,0.6155885907902037,0.7656666666666665,140
+linear_probes,shortcut,eg2,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH;train=confounded_90_10;test=reversed,balanced_accuracy,0.34285714285714286,0.2662157287157287,0.42325642480265874,140
+linear_probes,shortcut,eg2,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH,drop_balanced_minus_confounded,0.35,0.24909666053712512,0.45101987225284057,140
+linear_probes,shortcut,eg2,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH,reading,SHORTCUT TAKEN,,,
+linear_probes,site,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5,majority_baseline_accuracy,0.5497382198952879,,,573
+linear_probes,site,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5,balanced_accuracy,1.0,1.0,1.0,573
+linear_probes,site,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5,accuracy,1.0,1.0,1.0,573
+linear_probes,site matched3,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,majority_baseline_accuracy,0.3333333333333333,,,186
+linear_probes,site matched3,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,balanced_accuracy,0.989247311827957,0.9735449735449735,1.0,186
+linear_probes,site matched3,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,accuracy,0.989247311827957,0.9731182795698925,1.0,186
+linear_probes,site matched3,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,permutation_chance_balanced_accuracy,0.33395161290322584,0.25806451612903225,0.40860215053763443,186
+linear_probes,site matched2,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,majority_baseline_accuracy,0.5,,,354
+linear_probes,site matched2,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,balanced_accuracy,1.0,1.0,1.0,354
+linear_probes,site matched2,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,accuracy,1.0,1.0,1.0,354
+linear_probes,site matched2,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,permutation_chance_balanced_accuracy,0.498319209039548,0.43220338983050843,0.5706214689265536,354
+linear_probes,sex,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5,majority_baseline_accuracy,0.5565529622980251,,,557
+linear_probes,sex,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5,balanced_accuracy,0.8528666579600366,0.8229146710519009,0.8819761365261559,557
+linear_probes,sex,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5,accuracy,0.8563734290843806,0.8276481149012568,0.8850987432675045,557
+linear_probes,sex,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,majority_baseline_accuracy,0.5598705501618123,,,309
+linear_probes,sex,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,balanced_accuracy,0.8736611696701801,0.8350402758338626,0.9097869979417534,309
+linear_probes,sex,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,accuracy,0.8770226537216829,0.8381877022653722,0.912621359223301,309
+linear_probes,sex,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,majority_baseline_accuracy,0.5166666666666667,,,180
+linear_probes,sex,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,balanced_accuracy,0.710418984056359,0.6444821931809162,0.7722222222222223,180
+linear_probes,sex,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,accuracy,0.7111111111111111,0.6444444444444445,0.7722222222222223,180
+linear_probes,sex,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,majority_baseline_accuracy,0.6470588235294118,,,68
+linear_probes,sex,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,balanced_accuracy,0.7670454545454546,0.6544232903687791,0.8767542173483751,68
+linear_probes,sex,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,accuracy,0.8088235294117647,0.7058823529411765,0.8970588235294118,68
+linear_probes,sex,medsiglip,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,balanced_accuracy,0.8092910574634478,0.7659535120060502,0.8544517047568118,309
+linear_probes,sex,medsiglip,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,accuracy,0.8058252427184466,0.7637540453074434,0.8511326860841424,309
+linear_probes,sex,medsiglip,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,balanced_accuracy,0.6709306637004079,0.6164414068046205,0.7253925658838631,180
+linear_probes,sex,medsiglip,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,accuracy,0.6611111111111111,0.5888888888888889,0.7333333333333333,180
+linear_probes,sex,medsiglip,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,balanced_accuracy,0.5208333333333334,0.5,0.5690270935960589,68
+linear_probes,sex,medsiglip,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,accuracy,0.6617647058823529,0.5441176470588235,0.7794117647058824,68
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5,mae,8.765044847108962,8.244973539332458,9.29064821595723,553
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5,r2,0.5666945013290898,0.5091907161586594,0.6173339532544806,553
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5,mae_baseline_train_mean,14.464491693994017,13.820522424864949,15.124783806422634,553
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5,ridge_alpha_chosen_median,100.0,100.0,100.0,5
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,mae,9.141748357606428,8.458942264871553,9.812412758391268,306
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,r2,0.5176399194189772,0.43805300947793413,0.5840639743347026,306
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,mae_baseline_train_mean,13.744635091866703,12.864396792468824,14.657221470042934,306
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,ridge_alpha_chosen_median,100.0,100.0,1000.0,5
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,mae,11.901825632791143,10.737276386246258,13.064176786502113,180
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,r2,0.27260594984843867,0.13533410775329552,0.39215733330201613,180
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,mae_baseline_train_mean,14.946655031608485,13.861854323011835,16.100463512883685,180
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,ridge_alpha_chosen_median,100.0,100.0,1000.0,5
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,mae,11.283073723144245,9.415644162748556,13.044726361644647,67
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,r2,0.319568798008533,0.057141705264702865,0.4735925046325182,67
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,mae_baseline_train_mean,13.970358795413214,11.784485683670942,16.141717187138013,67
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,ridge_alpha_chosen_median,1000.0,100.0,1000.0,5
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,ridge_alpha_chosen_median,100.0,100.0,100.0,1
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,mae,9.811566777398765,8.958552995706736,10.638413729126333,306
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,r2,0.3921735745432945,0.28443774094608126,0.4842137480046904,306
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,mae_baseline_train_mean,14.391969516551558,13.420475576195393,15.345761758752085,306
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,ridge_alpha_chosen_median,100.0,100.0,100.0,1
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,mae,9.433021561014302,8.432411960404787,10.466723215217366,180
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,r2,0.5031080389292678,0.37987159240137425,0.6060392911337561,180
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,mae_baseline_train_mean,14.889730265117663,13.750409401995823,16.05067134718498,180
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,ridge_alpha_chosen_median,100.0,100.0,100.0,1
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,mae,10.985282032344807,9.001708549240098,13.035516639648796,67
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,r2,0.3002343559097448,-0.10562596580123719,0.5245805511225495,67
+linear_probes,age,medsiglip,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,mae_baseline_train_mean,16.208462318039427,14.270919645599166,18.107552438425152,67
+linear_probes,text-side eta2,medsiglip,sequence=T1;slice=axial;role=primary;template=0,eta_squared_margin_by_site,0.11598741613407976,0.07144707311556402,0.1712417170480234,573
+linear_probes,text-side eta2,medsiglip,sequence=T1;slice=axial;role=primary;template=1,eta_squared_margin_by_site,0.22272272037129912,0.16404001548567712,0.28960384387093147,573
+linear_probes,text-side eta2,medsiglip,sequence=T1;slice=axial;role=primary;template=2,eta_squared_margin_by_site,0.3869614738155372,0.3288055262984475,0.45506303940953163,573
+linear_probes,text-side eta2,medsiglip,sequence=T1;slice=axial;role=primary;template=3,eta_squared_margin_by_site,0.2153349675640652,0.16181837890976533,0.2776148328936859,573
+linear_probes,text-side eta2,medsiglip,sequence=T1;slice=axial;role=primary;template=4,eta_squared_margin_by_site,0.18817808962699153,0.13501134547433638,0.25045775057551095,573
+linear_probes,text-side eta2,medsiglip,sequence=T1;slice=axial;role=primary;template=mean,eta_squared_margin_by_site,0.22512401623101438,0.1688874533029448,0.2898989171223654,573
+linear_probes,text-side eta2,medsiglip,sequence=T1;slice=axial;role=primary;template=mean,reading,zero-shot scores shift with the scanner site,,,
+linear_probes,shortcut,medsiglip,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH;train=balanced;test=reversed,balanced_accuracy,0.7428571428571429,0.6711682076813656,0.8150716782936893,140
+linear_probes,shortcut,medsiglip,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH;train=confounded_90_10;test=reversed,balanced_accuracy,0.42142857142857143,0.3451956897703399,0.5020581053900636,140
+linear_probes,shortcut,medsiglip,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH,drop_balanced_minus_confounded,0.32142857142857145,0.22916482932143606,0.4117707527089783,140
+linear_probes,shortcut,medsiglip,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH,reading,SHORTCUT TAKEN,,,
+linear_probes,site,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5,majority_baseline_accuracy,0.5497382198952879,,,573
+linear_probes,site,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5,balanced_accuracy,0.9978835978835979,0.9946058189383432,1.0,573
+linear_probes,site,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5,accuracy,0.9965095986038395,0.9912739965095986,1.0,573
+linear_probes,site matched3,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,majority_baseline_accuracy,0.3333333333333333,,,186
+linear_probes,site matched3,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,balanced_accuracy,1.0,1.0,1.0,186
+linear_probes,site matched3,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,accuracy,1.0,1.0,1.0,186
+linear_probes,site matched3,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,permutation_chance_balanced_accuracy,0.32475806451612904,0.2418010752688172,0.408736559139785,186
+linear_probes,site matched2,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,majority_baseline_accuracy,0.5,,,354
+linear_probes,site matched2,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,balanced_accuracy,1.0,1.0,1.0,354
+linear_probes,site matched2,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,accuracy,1.0,1.0,1.0,354
+linear_probes,site matched2,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,permutation_chance_balanced_accuracy,0.5026977401129943,0.4461864406779661,0.5621468926553672,354
+linear_probes,sex,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5,majority_baseline_accuracy,0.5565529622980251,,,557
+linear_probes,sex,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5,balanced_accuracy,0.8504962779156328,0.8197076782321923,0.8805636101242031,557
+linear_probes,sex,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5,accuracy,0.8509874326750448,0.8204667863554758,0.881508078994614,557
+linear_probes,sex,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,majority_baseline_accuracy,0.5598705501618123,,,309
+linear_probes,sex,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,balanced_accuracy,0.816920265215913,0.7711003265110138,0.8610379963951392,309
+linear_probes,sex,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,accuracy,0.8187702265372169,0.7734627831715211,0.86084142394822,309
+linear_probes,sex,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,majority_baseline_accuracy,0.5166666666666667,,,180
+linear_probes,sex,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,balanced_accuracy,0.8162773451983686,0.7589285714285714,0.8714934850919278,180
+linear_probes,sex,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,accuracy,0.8166666666666667,0.7611111111111111,0.8722222222222222,180
+linear_probes,sex,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,majority_baseline_accuracy,0.6470588235294118,,,68
+linear_probes,sex,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,balanced_accuracy,0.7462121212121212,0.6393231225296443,0.8527667984189724,68
+linear_probes,sex,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,accuracy,0.7941176470588235,0.6911764705882353,0.8827205882352921,68
+linear_probes,sex,siglip2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,balanced_accuracy,0.7004845290717443,0.6617430367769592,0.7402157659854126,309
+linear_probes,sex,siglip2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,accuracy,0.6699029126213593,0.6213592233009708,0.7216828478964401,309
+linear_probes,sex,siglip2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,balanced_accuracy,0.739710789766407,0.6781102964120951,0.7962520720150635,180
+linear_probes,sex,siglip2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,accuracy,0.7333333333333333,0.6611111111111111,0.8,180
+linear_probes,sex,siglip2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,balanced_accuracy,0.6439393939393939,0.5474292698148533,0.7512664640324215,68
+linear_probes,sex,siglip2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,accuracy,0.7352941176470589,0.6323529411764706,0.8382352941176471,68
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5,mae,9.314406227056343,8.776004581706959,9.91458720157168,553
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5,r2,0.5046839700706341,0.44429487232790993,0.5611346743414503,553
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5,mae_baseline_train_mean,14.464491693994017,13.820522424864949,15.124783806422634,553
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5,ridge_alpha_chosen_median,100.0,100.0,100.0,5
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,mae,9.422229698598317,8.686862114963915,10.195625298137715,306
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,r2,0.4732471132525822,0.37458913238373365,0.5484724477394018,306
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,mae_baseline_train_mean,13.744635091866703,12.864396792468824,14.657221470042934,306
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,ridge_alpha_chosen_median,100.0,100.0,100.0,5
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,mae,10.731705069598295,9.669165089878717,11.880960764882248,180
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,r2,0.36573065311427533,0.22651803164694675,0.4775109060234507,180
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,mae_baseline_train_mean,14.946655031608485,13.861854323011835,16.100463512883685,180
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,ridge_alpha_chosen_median,100.0,100.0,100.0,5
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,mae,14.004967578215682,12.066032269148195,15.996922818511061,67
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,r2,0.025367599123048756,-0.16531590549742015,0.13052623292617338,67
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,mae_baseline_train_mean,13.970358795413214,11.784485683670942,16.141717187138013,67
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,ridge_alpha_chosen_median,1000.0,1000.0,10000.0,5
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,ridge_alpha_chosen_median,100.0,100.0,100.0,1
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,mae,9.956722006863693,9.193068530973393,10.761115070693476,306
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,r2,0.41363863912832455,0.3197512812142226,0.49553433280754683,306
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,mae_baseline_train_mean,14.391969516551558,13.420475576195393,15.345761758752085,306
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,ridge_alpha_chosen_median,100.0,100.0,100.0,1
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,mae,9.79427302823322,8.719561343782393,10.89891892811208,180
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,r2,0.46564896486992957,0.34832431789654994,0.5660257011245073,180
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,mae_baseline_train_mean,14.889730265117663,13.750409401995823,16.05067134718498,180
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,ridge_alpha_chosen_median,100.0,100.0,100.0,1
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,mae,12.690399358999855,10.438993761238628,15.00638551356784,67
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,r2,0.06516255229151213,-0.23167623375686522,0.2684039354991548,67
+linear_probes,age,siglip2,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,mae_baseline_train_mean,16.208462318039427,14.270919645599166,18.107552438425152,67
+linear_probes,text-side eta2,siglip2,sequence=T1;slice=axial;role=primary;template=0,eta_squared_margin_by_site,0.28299087877794643,0.22290814320624106,0.34736168266559425,573
+linear_probes,text-side eta2,siglip2,sequence=T1;slice=axial;role=primary;template=1,eta_squared_margin_by_site,0.503323002436733,0.4366654100058849,0.5664979117260038,573
+linear_probes,text-side eta2,siglip2,sequence=T1;slice=axial;role=primary;template=2,eta_squared_margin_by_site,0.5092702483068774,0.4458818132239368,0.5687961908159871,573
+linear_probes,text-side eta2,siglip2,sequence=T1;slice=axial;role=primary;template=3,eta_squared_margin_by_site,0.2895892417878456,0.22868328711025707,0.35641221183642524,573
+linear_probes,text-side eta2,siglip2,sequence=T1;slice=axial;role=primary;template=4,eta_squared_margin_by_site,0.3382927853528448,0.27734210243191937,0.40375349087839346,573
+linear_probes,text-side eta2,siglip2,sequence=T1;slice=axial;role=primary;template=mean,eta_squared_margin_by_site,0.42572146038172554,0.37132016040031174,0.4852870258132327,573
+linear_probes,text-side eta2,siglip2,sequence=T1;slice=axial;role=primary;template=mean,reading,zero-shot scores shift with the scanner site,,,
+linear_probes,shortcut,siglip2,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH;train=balanced;test=reversed,balanced_accuracy,0.7714285714285715,0.7006759195926432,0.8424246182194045,140
+linear_probes,shortcut,siglip2,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH;train=confounded_90_10;test=reversed,balanced_accuracy,0.42142857142857143,0.3391504344588304,0.5049174174174175,140
+linear_probes,shortcut,siglip2,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH,drop_balanced_minus_confounded,0.35000000000000003,0.25614291031783193,0.44452770449994977,140
+linear_probes,shortcut,siglip2,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH,reading,SHORTCUT TAKEN,,,
+linear_probes,site,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5,majority_baseline_accuracy,0.5497382198952879,,,573
+linear_probes,site,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5,balanced_accuracy,0.9720969501791421,0.9514679050857938,0.9895985246175467,573
+linear_probes,site,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5,accuracy,0.9808027923211169,0.9685863874345549,0.9912739965095986,573
+linear_probes,site matched3,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,majority_baseline_accuracy,0.3333333333333333,,,186
+linear_probes,site matched3,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,balanced_accuracy,0.978494623655914,0.9558774198238618,0.995306794470527,186
+linear_probes,site matched3,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,accuracy,0.978494623655914,0.956989247311828,0.9946236559139785,186
+linear_probes,site matched3,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,permutation_chance_balanced_accuracy,0.33604838709677426,0.24717741935483872,0.4357526881720431,186
+linear_probes,site matched2,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,majority_baseline_accuracy,0.5,,,354
+linear_probes,site matched2,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,balanced_accuracy,0.980225988700565,0.9654414200843321,0.9939759036144578,354
+linear_probes,site matched2,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,accuracy,0.980225988700565,0.9661016949152542,0.9943502824858758,354
+linear_probes,site matched2,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,permutation_chance_balanced_accuracy,0.5021892655367232,0.44625706214689265,0.556638418079096,354
+linear_probes,sex,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5,majority_baseline_accuracy,0.5565529622980251,,,557
+linear_probes,sex,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5,balanced_accuracy,0.7502350790126682,0.7119152796857756,0.7876643861146408,557
+linear_probes,sex,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5,accuracy,0.7540394973070018,0.7163375224416517,0.7917414721723519,557
+linear_probes,sex,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,majority_baseline_accuracy,0.5598705501618123,,,309
+linear_probes,sex,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,balanced_accuracy,0.784618327099626,0.7379077158452345,0.8297987770231032,309
+linear_probes,sex,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,accuracy,0.7896440129449838,0.7443365695792881,0.8349514563106796,309
+linear_probes,sex,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,majority_baseline_accuracy,0.5166666666666667,,,180
+linear_probes,sex,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,balanced_accuracy,0.7441601779755284,0.6766670953837597,0.8055562417654809,180
+linear_probes,sex,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,accuracy,0.7444444444444445,0.6777777777777778,0.8055555555555556,180
+linear_probes,sex,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,majority_baseline_accuracy,0.6470588235294118,,,68
+linear_probes,sex,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,balanced_accuracy,0.7007575757575758,0.5783702842839263,0.8144951764239461,68
+linear_probes,sex,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,accuracy,0.7352941176470589,0.6323529411764706,0.8382352941176471,68
+linear_probes,sex,untrained_all,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,balanced_accuracy,0.7596905814348861,0.7118403377005669,0.8033950141414615,309
+linear_probes,sex,untrained_all,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,accuracy,0.7766990291262136,0.7281553398058253,0.8188511326860838,309
+linear_probes,sex,untrained_all,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,balanced_accuracy,0.6579532814238043,0.5862491353754941,0.726947497053682,180
+linear_probes,sex,untrained_all,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,accuracy,0.6611111111111111,0.5888888888888889,0.7277777777777777,180
+linear_probes,sex,untrained_all,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,balanced_accuracy,0.6325757575757576,0.528273020083365,0.7381176154672394,68
+linear_probes,sex,untrained_all,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,accuracy,0.5735294117647058,0.45588235294117646,0.6911764705882353,68
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5,mae,12.812735030611409,12.094691690068462,13.483535346395003,553
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5,r2,0.13485497234475186,0.07280447138754528,0.19194285575644104,553
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5,mae_baseline_train_mean,14.464491693994017,13.820522424864949,15.124783806422634,553
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,5
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,mae,12.211615575103174,11.276585747831353,13.183359701863935,306
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,r2,0.1323257404140945,0.04604935008018106,0.20572002457759486,306
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,mae_baseline_train_mean,13.744635091866703,12.864396792468824,14.657221470042934,306
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,ridge_alpha_chosen_median,1000.0,1000.0,10000.0,5
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,mae,13.563567591324746,12.419015904819808,14.743551823840576,180
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,r2,0.11110277333515295,0.014116865784603874,0.18875331991024746,180
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,mae_baseline_train_mean,14.946655031608485,13.861854323011835,16.100463512883685,180
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,5
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,mae,13.900169684278543,11.705422448775947,16.18836304559668,67
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,r2,-0.04630947994133483,-0.20336903841550608,0.061675280262456764,67
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,mae_baseline_train_mean,13.970358795413214,11.784485683670942,16.141717187138013,67
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,ridge_alpha_chosen_median,1000.0,1000.0,10000.0,5
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,mae,13.84834882976373,12.84590821315351,14.811888576302305,306
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,r2,-0.06732566023924447,-0.1454322652093864,0.0020248820095815443,306
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,mae_baseline_train_mean,14.391969516551558,13.420475576195393,15.345761758752085,306
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,mae,16.55857162099685,14.869702407342942,18.238359520707338,180
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,r2,-0.4840353252160219,-0.756719043822568,-0.26618309702818105,180
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,mae_baseline_train_mean,14.889730265117663,13.750409401995823,16.05067134718498,180
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,ridge_alpha_chosen_median,10000.0,10000.0,10000.0,1
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,mae,18.18092130506007,16.060737480445848,20.388190180951987,67
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,r2,-0.48655366892883944,-1.2756522245457043,-0.13983636899903437,67
+linear_probes,age,untrained_all,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,mae_baseline_train_mean,16.208462318039427,14.270919645599166,18.107552438425152,67
+linear_probes,text-side eta2,untrained_all,sequence=T1;slice=axial;role=primary;template=0,eta_squared_margin_by_site,0.20667640863897205,0.15302916461331673,0.27120145786878175,573
+linear_probes,text-side eta2,untrained_all,sequence=T1;slice=axial;role=primary;template=1,eta_squared_margin_by_site,0.01622285796454239,0.003305880123863031,0.04461256159457685,573
+linear_probes,text-side eta2,untrained_all,sequence=T1;slice=axial;role=primary;template=2,eta_squared_margin_by_site,0.030567066240105016,0.008540279510654027,0.0726856620175677,573
+linear_probes,text-side eta2,untrained_all,sequence=T1;slice=axial;role=primary;template=3,eta_squared_margin_by_site,0.06018376086701011,0.027876396169385642,0.10577177575084318,573
+linear_probes,text-side eta2,untrained_all,sequence=T1;slice=axial;role=primary;template=4,eta_squared_margin_by_site,0.13083744326885033,0.08624315704742017,0.1879305922489237,573
+linear_probes,text-side eta2,untrained_all,sequence=T1;slice=axial;role=primary;template=mean,eta_squared_margin_by_site,0.028953836621456237,0.009665613265590999,0.06426917846338412,573
+linear_probes,text-side eta2,untrained_all,sequence=T1;slice=axial;role=primary;template=mean,reading,eta squared not above 0.14,,,
+linear_probes,shortcut,untrained_all,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH;train=balanced;test=reversed,balanced_accuracy,0.7571428571428571,0.6857484592692116,0.8265190603777589,140
+linear_probes,shortcut,untrained_all,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH;train=confounded_90_10;test=reversed,balanced_accuracy,0.42142857142857143,0.3427190321415673,0.5065409507342434,140
+linear_probes,shortcut,untrained_all,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH,drop_balanced_minus_confounded,0.3357142857142857,0.24606865385524038,0.42564213564213565,140
+linear_probes,shortcut,untrained_all,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH,reading,SHORTCUT TAKEN,,,
+linear_probes,site,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5,majority_baseline_accuracy,0.5497382198952879,,,573
+linear_probes,site,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5,balanced_accuracy,0.9742133522955442,0.953336302479564,0.9912439161637979,573
+linear_probes,site,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5,accuracy,0.9842931937172775,0.9738219895287958,0.9930191972076788,573
+linear_probes,site matched3,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,majority_baseline_accuracy,0.3333333333333333,,,186
+linear_probes,site matched3,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,balanced_accuracy,0.9516129032258065,0.9206830844568223,0.9791701189424068,186
+linear_probes,site matched3,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,accuracy,0.9516129032258065,0.9193548387096774,0.978494623655914,186
+linear_probes,site matched3,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,permutation_chance_balanced_accuracy,0.3320161290322581,0.2418010752688172,0.42473118279569894,186
+linear_probes,site matched2,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,majority_baseline_accuracy,0.5,,,354
+linear_probes,site matched2,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,balanced_accuracy,0.9915254237288136,0.9808874858312975,1.0,354
+linear_probes,site matched2,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,accuracy,0.9915254237288136,0.980225988700565,1.0,354
+linear_probes,site matched2,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,permutation_chance_balanced_accuracy,0.502274011299435,0.4350282485875706,0.5706214689265536,354
+linear_probes,sex,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5,majority_baseline_accuracy,0.5565529622980251,,,557
+linear_probes,sex,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5,balanced_accuracy,0.7971072221496669,0.7625305702017163,0.83090480997533,557
+linear_probes,sex,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5,accuracy,0.800718132854578,0.7666068222621185,0.8348294434470377,557
+linear_probes,sex,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,majority_baseline_accuracy,0.5598705501618123,,,309
+linear_probes,sex,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,balanced_accuracy,0.8276946616797007,0.7826418717030872,0.8674144682487895,309
+linear_probes,sex,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,accuracy,0.8317152103559871,0.7864077669902912,0.8705501618122977,309
+linear_probes,sex,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,majority_baseline_accuracy,0.5166666666666667,,,180
+linear_probes,sex,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,balanced_accuracy,0.7602892102335929,0.6989247311827957,0.8206875699975112,180
+linear_probes,sex,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,accuracy,0.7611111111111111,0.7,0.8222222222222222,180
+linear_probes,sex,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,majority_baseline_accuracy,0.6470588235294118,,,68
+linear_probes,sex,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,balanced_accuracy,0.7670454545454546,0.654420542635659,0.8685990338164251,68
+linear_probes,sex,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,accuracy,0.8088235294117647,0.7205882352941176,0.8970588235294118,68
+linear_probes,sex,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,balanced_accuracy,0.718165589935396,0.6649575499199261,0.7679524477030463,309
+linear_probes,sex,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,accuracy,0.7249190938511327,0.6731391585760518,0.7734627831715211,309
+linear_probes,sex,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,balanced_accuracy,0.6497960697070819,0.6013096279502316,0.7025464794303796,180
+linear_probes,sex,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,accuracy,0.6611111111111111,0.5888888888888889,0.7333333333333333,180
+linear_probes,sex,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,balanced_accuracy,0.6231060606060606,0.5099115611691831,0.728981446301925,68
+linear_probes,sex,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,accuracy,0.5735294117647058,0.45588235294117646,0.6911764705882353,68
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5,mae,13.243383303720337,12.548466427589187,13.926862876048892,553
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5,r2,0.10929472898670745,0.05383206585267966,0.15735245994639316,553
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5,mae_baseline_train_mean,14.464491693994017,13.820522424864949,15.124783806422634,553
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5,ridge_alpha_chosen_median,1000.0,1000.0,10000.0,5
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,mae,12.471954243136945,11.563487123690864,13.424274481083383,306
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,r2,0.1100073173659113,0.04757486407424965,0.16507493637360723,306
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,mae_baseline_train_mean,13.744635091866703,12.864396792468824,14.657221470042934,306
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,ridge_alpha_chosen_median,10000.0,1000.0,10000.0,5
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,mae,13.473030752138206,12.345017684178751,14.667819642518474,180
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,r2,0.12395019398591123,0.007521777124799874,0.21509953911186572,180
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,mae_baseline_train_mean,14.946655031608485,13.861854323011835,16.100463512883685,180
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,ridge_alpha_chosen_median,1000.0,100.0,1000.0,5
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,mae,14.71858012745503,12.33573452910545,17.143958751537518,67
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,r2,-0.18917227771824985,-0.43517189700516473,-0.0343340746529988,67
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,mae_baseline_train_mean,13.970358795413214,11.784485683670942,16.141717187138013,67
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,ridge_alpha_chosen_median,10000.0,100.0,100000.0,5
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,mae,13.806750073743828,12.864987273164525,14.767215255337112,306
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,r2,-0.02670153784563256,-0.1000879517168565,0.03352316692793144,306
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,mae_baseline_train_mean,14.391969516551558,13.420475576195393,15.345761758752085,306
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,mae,15.69678234622088,14.319368534654298,17.05202228145365,180
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,r2,-0.21090656602921443,-0.3749055375610399,-0.09163007885050596,180
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,mae_baseline_train_mean,14.889730265117663,13.750409401995823,16.05067134718498,180
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,mae,15.079526433748528,13.11325546143563,17.12647095655468,67
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,r2,-0.08874335209389939,-0.3970402998244519,0.03218490264123874,67
+linear_probes,age,untrained_vision,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,mae_baseline_train_mean,16.208462318039427,14.270919645599166,18.107552438425152,67
+linear_probes,text-side eta2,untrained_vision,sequence=T1;slice=axial;role=primary;template=0,eta_squared_margin_by_site,0.10953552698660107,0.06813607078733461,0.1660275176451155,573
+linear_probes,text-side eta2,untrained_vision,sequence=T1;slice=axial;role=primary;template=1,eta_squared_margin_by_site,0.2124192344354617,0.15939920836340588,0.2759719695937119,573
+linear_probes,text-side eta2,untrained_vision,sequence=T1;slice=axial;role=primary;template=2,eta_squared_margin_by_site,0.14828724983236086,0.10107390498630175,0.20854775437595036,573
+linear_probes,text-side eta2,untrained_vision,sequence=T1;slice=axial;role=primary;template=3,eta_squared_margin_by_site,0.32840004737771233,0.2692536801511606,0.3952360279324373,573
+linear_probes,text-side eta2,untrained_vision,sequence=T1;slice=axial;role=primary;template=4,eta_squared_margin_by_site,0.14905916743766445,0.09853325810321718,0.2160631974074685,573
+linear_probes,text-side eta2,untrained_vision,sequence=T1;slice=axial;role=primary;template=mean,eta_squared_margin_by_site,0.2233842266669653,0.16790686604436256,0.28810387528485976,573
+linear_probes,text-side eta2,untrained_vision,sequence=T1;slice=axial;role=primary;template=mean,reading,zero-shot scores shift with the scanner site,,,
+linear_probes,shortcut,untrained_vision,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH;train=balanced;test=reversed,balanced_accuracy,0.7428571428571429,0.6703773982711365,0.8083217048320044,140
+linear_probes,shortcut,untrained_vision,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH;train=confounded_90_10;test=reversed,balanced_accuracy,0.5,0.42083334709968934,0.5817091787087042,140
+linear_probes,shortcut,untrained_vision,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH,drop_balanced_minus_confounded,0.24285714285714288,0.16217015460030174,0.3236233320068141,140
+linear_probes,shortcut,untrained_vision,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH,reading,SHORTCUT TAKEN,,,
+linear_probes,site,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5,majority_baseline_accuracy,0.5497382198952879,,,573
+linear_probes,site,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5,balanced_accuracy,0.9907719852925333,0.9791125962754919,0.9989317092651757,573
+linear_probes,site,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5,accuracy,0.9930191972076788,0.9860383944153578,0.9982547993019197,573
+linear_probes,site matched3,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,majority_baseline_accuracy,0.3333333333333333,,,186
+linear_probes,site matched3,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,balanced_accuracy,0.9838709677419355,0.9644045474205202,1.0,186
+linear_probes,site matched3,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,accuracy,0.9838709677419355,0.967741935483871,1.0,186
+linear_probes,site matched3,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched3,permutation_chance_balanced_accuracy,0.33502688172043016,0.2580645161290323,0.41935483870967744,186
+linear_probes,site matched2,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,majority_baseline_accuracy,0.5,,,354
+linear_probes,site matched2,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,balanced_accuracy,0.9971751412429379,0.9910179640718563,1.0,354
+linear_probes,site matched2,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,accuracy,0.9971751412429378,0.9915254237288136,1.0,354
+linear_probes,site matched2,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5;subset=matched2,permutation_chance_balanced_accuracy,0.5050988700564971,0.43778248587570623,0.565042372881356,354
+linear_probes,sex,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5,majority_baseline_accuracy,0.5565529622980251,,,557
+linear_probes,sex,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5,balanced_accuracy,0.8076074180488442,0.773093717750258,0.8388722127064252,557
+linear_probes,sex,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5,accuracy,0.8114901256732495,0.77737881508079,0.8420107719928187,557
+linear_probes,sex,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,majority_baseline_accuracy,0.5598705501618123,,,309
+linear_probes,sex,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,balanced_accuracy,0.8510710642638558,0.8105364073381311,0.8909578982618475,309
+linear_probes,sex,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,accuracy,0.8543689320388349,0.8155339805825242,0.8932038834951457,309
+linear_probes,sex,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,majority_baseline_accuracy,0.5166666666666667,,,180
+linear_probes,sex,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,balanced_accuracy,0.7825361512791991,0.7207808676307007,0.8420912745898228,180
+linear_probes,sex,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,accuracy,0.7833333333333333,0.7222222222222222,0.8388888888888889,180
+linear_probes,sex,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,majority_baseline_accuracy,0.6470588235294118,,,68
+linear_probes,sex,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,balanced_accuracy,0.7670454545454546,0.6534050324675323,0.8703140830800404,68
+linear_probes,sex,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,accuracy,0.8088235294117647,0.7058823529411765,0.8970588235294118,68
+linear_probes,sex,rawpix,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,balanced_accuracy,0.8134988099285957,0.7684152783486156,0.8566630538656912,309
+linear_probes,sex,rawpix,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,accuracy,0.8122977346278317,0.7669902912621359,0.8543689320388349,309
+linear_probes,sex,rawpix,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,balanced_accuracy,0.6414534668149796,0.583242861972124,0.7043498452012382,180
+linear_probes,sex,rawpix,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,accuracy,0.6333333333333333,0.5666666666666667,0.7055555555555556,180
+linear_probes,sex,rawpix,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,balanced_accuracy,0.6041666666666666,0.482413967611336,0.7269786540838108,68
+linear_probes,sex,rawpix,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,accuracy,0.6470588235294118,0.5294117647058824,0.7647058823529411,68
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5,mae,11.981113566316285,11.265598057899465,12.687239643907953,553
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5,r2,0.22102043516802006,0.14617994693934178,0.28510986796544013,553
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5,mae_baseline_train_mean,14.464491693994017,13.820522424864949,15.124783806422634,553
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,5
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,mae,10.265020462454443,9.451588939101136,11.073861244566627,306
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,r2,0.369685447314994,0.27855921298585423,0.4483659364090898,306
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,mae_baseline_train_mean,13.744635091866703,12.864396792468824,14.657221470042934,306
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=Guys,ridge_alpha_chosen_median,1000.0,100.0,1000.0,5
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,mae,12.571253287068746,11.416480848067415,13.813710477496809,180
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,r2,0.18513011030774706,0.06157132263276248,0.28522225479451413,180
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,mae_baseline_train_mean,14.946655031608485,13.861854323011835,16.100463512883685,180
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=HH,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,5
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,mae,13.852236036003847,11.691269898668521,16.105187084442605,67
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,r2,-0.01638193211997474,-0.12680213727983533,0.03869380811507956,67
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,mae_baseline_train_mean,13.970358795413214,11.784485683670942,16.141717187138013,67
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cv5_within_site;site=IOP,ridge_alpha_chosen_median,10000.0,1000.0,100000.0,5
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,mae,12.17611386529868,11.21383897655928,13.074499478089145,306
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,r2,0.14591873691427737,0.05961971300344357,0.22341459349074186,306
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=Guys,mae_baseline_train_mean,14.391969516551558,13.420475576195393,15.345761758752085,306
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,mae,23.435139596461497,21.31812821274884,25.665791997881925,180
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,r2,-1.8068920820886105,-2.3498792927758085,-1.3948309053190884,180
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=HH,mae_baseline_train_mean,14.889730265117663,13.750409401995823,16.05067134718498,180
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,mae,16.4159350827573,14.398938857514866,18.526859136337794,67
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,r2,-0.25754914969963494,-0.7591993741843197,-0.006464681513702417,67
+linear_probes,age,rawpix,sequence=T1;slice=axial;role=primary;eval=cross_site;test_site=IOP,mae_baseline_train_mean,16.208462318039427,14.270919645599166,18.107552438425152,67
+linear_probes,shortcut,rawpix,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH;train=balanced;test=reversed,balanced_accuracy,0.8071428571428572,0.7428506813909774,0.8714285714285714,140
+linear_probes,shortcut,rawpix,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH;train=confounded_90_10;test=reversed,balanced_accuracy,0.45714285714285713,0.38018094709771044,0.5414025761602944,140
+linear_probes,shortcut,rawpix,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH,drop_balanced_minus_confounded,0.35000000000000003,0.2712993252913514,0.429282961908993,140
+linear_probes,shortcut,rawpix,sequence=T1;slice=axial;role=primary;siteA=Guys;siteB=HH,reading,SHORTCUT TAKEN,,,
+linear_probes,site matched3,egb,sequence=T1;slice=axial;role=primary;subset=matched3;minus=untrained_all,balanced_accuracy_difference,0.010752688172043001,-0.008774853801169723,0.03297453841528581,186
+linear_probes,site matched3,egb,sequence=T1;slice=axial;role=primary;subset=matched3;minus=rawpix,balanced_accuracy_difference,0.005376344086021501,-0.01882578443648289,0.029038150471456078,186
+linear_probes,site matched3,egb,sequence=T1;slice=axial;role=primary;subset=matched3,reading,ONLY AS MUCH AS RAW PIXELS,,,
+linear_probes,site matched3,eg2,sequence=T1;slice=axial;role=primary;subset=matched3;minus=untrained_all,balanced_accuracy_difference,0.005376344086021501,-0.023148148148148036,0.03240358028681437,186
+linear_probes,site matched3,eg2,sequence=T1;slice=axial;role=primary;subset=matched3;minus=rawpix,balanced_accuracy_difference,0.0,-0.02520883140513411,0.024455715429076107,186
+linear_probes,site matched3,eg2,sequence=T1;slice=axial;role=primary;subset=matched3,reading,ONLY AS MUCH AS RAW PIXELS,,,
+linear_probes,site matched3,medsiglip,sequence=T1;slice=axial;role=primary;subset=matched3;minus=untrained_all,balanced_accuracy_difference,0.010752688172043001,-0.013280615592196496,0.036370725692545965,186
+linear_probes,site matched3,medsiglip,sequence=T1;slice=axial;role=primary;subset=matched3;minus=rawpix,balanced_accuracy_difference,0.005376344086021501,-0.016297043010752632,0.028656383606074014,186
+linear_probes,site matched3,medsiglip,sequence=T1;slice=axial;role=primary;subset=matched3,reading,ONLY AS MUCH AS RAW PIXELS,,,
+linear_probes,site matched3,siglip2,sequence=T1;slice=axial;role=primary;subset=matched3;minus=untrained_all,balanced_accuracy_difference,0.021505376344086002,0.004693205529473094,0.044122580176138175,186
+linear_probes,site matched3,siglip2,sequence=T1;slice=axial;role=primary;subset=matched3;minus=rawpix,balanced_accuracy_difference,0.016129032258064502,0.0,0.03559545257947983,186
+linear_probes,site matched3,siglip2,sequence=T1;slice=axial;role=primary;subset=matched3,reading,ONLY AS MUCH AS RAW PIXELS,,,
+linear_probes,site matched3,untrained_vision,sequence=T1;slice=axial;role=primary;subset=matched3;minus=untrained_all,balanced_accuracy_difference,-0.026881720430107503,-0.05866568286789933,0.0017124979603832312,186
+linear_probes,site matched3,untrained_vision,sequence=T1;slice=axial;role=primary;subset=matched3;minus=rawpix,balanced_accuracy_difference,-0.032258064516129004,-0.06141057287703272,-0.004322935052093476,186
+linear_probes,site matched3,untrained_vision,sequence=T1;slice=axial;role=primary;subset=matched3,reading,ONLY AS MUCH AS RAW PIXELS,,,
+linear_probes,site matched2,egb,sequence=T1;slice=axial;role=primary;subset=matched2;minus=untrained_all,balanced_accuracy_difference,0.016949152542372947,0.002717024089306763,0.032620165848795964,354
+linear_probes,site matched2,egb,sequence=T1;slice=axial;role=primary;subset=matched2;minus=rawpix,balanced_accuracy_difference,0.0,-0.008379888268156499,0.008287292817679592,354
+linear_probes,site matched2,egb,sequence=T1;slice=axial;role=primary;subset=matched2,reading,ONLY AS MUCH AS RAW PIXELS,,,
+linear_probes,site matched2,eg2,sequence=T1;slice=axial;role=primary;subset=matched2;minus=untrained_all,balanced_accuracy_difference,0.016949152542372947,0.002873563218390829,0.03254792690223582,354
+linear_probes,site matched2,eg2,sequence=T1;slice=axial;role=primary;subset=matched2;minus=rawpix,balanced_accuracy_difference,0.0,-0.00810920975323152,0.008021390374331583,354
+linear_probes,site matched2,eg2,sequence=T1;slice=axial;role=primary;subset=matched2,reading,ONLY AS MUCH AS RAW PIXELS,,,
+linear_probes,site matched2,medsiglip,sequence=T1;slice=axial;role=primary;subset=matched2;minus=untrained_all,balanced_accuracy_difference,0.019774011299435013,0.006024096385542244,0.034558579915667915,354
+linear_probes,site matched2,medsiglip,sequence=T1;slice=axial;role=primary;subset=matched2;minus=rawpix,balanced_accuracy_difference,0.0028248587570620654,0.0,0.008982035928143728,354
+linear_probes,site matched2,medsiglip,sequence=T1;slice=axial;role=primary;subset=matched2,reading,ONLY AS MUCH AS RAW PIXELS,,,
+linear_probes,site matched2,siglip2,sequence=T1;slice=axial;role=primary;subset=matched2;minus=untrained_all,balanced_accuracy_difference,0.019774011299435013,0.006024096385542244,0.034558579915667915,354
+linear_probes,site matched2,siglip2,sequence=T1;slice=axial;role=primary;subset=matched2;minus=rawpix,balanced_accuracy_difference,0.0028248587570620654,0.0,0.008982035928143728,354
+linear_probes,site matched2,siglip2,sequence=T1;slice=axial;role=primary;subset=matched2,reading,ONLY AS MUCH AS RAW PIXELS,,,
+linear_probes,site matched2,untrained_vision,sequence=T1;slice=axial;role=primary;subset=matched2;minus=untrained_all,balanced_accuracy_difference,0.011299435028248594,-0.002890537818760469,0.027325319872051192,354
+linear_probes,site matched2,untrained_vision,sequence=T1;slice=axial;role=primary;subset=matched2;minus=rawpix,balanced_accuracy_difference,-0.005649717514124353,-0.01412429378531077,0.0,354
+linear_probes,site matched2,untrained_vision,sequence=T1;slice=axial;role=primary;subset=matched2,reading,ONLY AS MUCH AS RAW PIXELS,,,
+linear_probes,site,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5,majority_baseline_accuracy,0.5497382198952879,,,573
+linear_probes,site,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5,balanced_accuracy,0.9849563849563849,0.9754575503702292,0.9939354777624775,573
+linear_probes,site,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5,accuracy,0.9825479930191972,0.9720767888307156,0.9930191972076788,573
+linear_probes,site matched3,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,majority_baseline_accuracy,0.3333333333333333,,,186
+linear_probes,site matched3,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,balanced_accuracy,0.978494623655914,0.9561924795418081,0.9953719558599695,186
+linear_probes,site matched3,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,accuracy,0.978494623655914,0.956989247311828,0.9946236559139785,186
+linear_probes,site matched3,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,permutation_chance_balanced_accuracy,0.3295161290322581,0.2579301075268817,0.4248655913978495,186
+linear_probes,site matched2,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,majority_baseline_accuracy,0.5,,,354
+linear_probes,site matched2,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,balanced_accuracy,0.96045197740113,0.9407840605172714,0.9802802398222531,354
+linear_probes,site matched2,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,accuracy,0.96045197740113,0.940677966101695,0.980225988700565,354
+linear_probes,site matched2,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,permutation_chance_balanced_accuracy,0.49990112994350283,0.44060734463276835,0.5677966101694916,354
+linear_probes,sex,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5,majority_baseline_accuracy,0.5565529622980251,,,557
+linear_probes,sex,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5,balanced_accuracy,0.7777197335771189,0.7413927636566106,0.8118860000746576,557
+linear_probes,sex,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5,accuracy,0.7809694793536804,0.7450628366247756,0.8150807899461401,557
+linear_probes,sex,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,majority_baseline_accuracy,0.5598705501618123,,,309
+linear_probes,sex,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,balanced_accuracy,0.7764790887453248,0.7273115638458064,0.8216572390080277,309
+linear_probes,sex,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,accuracy,0.7831715210355987,0.7378640776699029,0.8284789644012945,309
+linear_probes,sex,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,majority_baseline_accuracy,0.5166666666666667,,,180
+linear_probes,sex,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,balanced_accuracy,0.700037078235076,0.6306965127174071,0.7687510110751619,180
+linear_probes,sex,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,accuracy,0.7,0.6333333333333333,0.7666666666666667,180
+linear_probes,sex,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,majority_baseline_accuracy,0.6470588235294118,,,68
+linear_probes,sex,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,balanced_accuracy,0.6268939393939393,0.5048266563064195,0.7459720730397421,68
+linear_probes,sex,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,accuracy,0.6764705882352942,0.5588235294117647,0.7794117647058824,68
+linear_probes,sex,egb,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,balanced_accuracy,0.7307675960557634,0.6789116646832284,0.781358836787787,309
+linear_probes,sex,egb,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,accuracy,0.7346278317152104,0.6828478964401294,0.7832524271844656,309
+linear_probes,sex,egb,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,balanced_accuracy,0.7259918427882832,0.6627933374216188,0.7869868269270381,180
+linear_probes,sex,egb,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,accuracy,0.7222222222222222,0.6555555555555556,0.7834722222222215,180
+linear_probes,sex,egb,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,balanced_accuracy,0.6875,0.5759656162523877,0.8024308300395256,68
+linear_probes,sex,egb,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,accuracy,0.7058823529411765,0.6029411764705882,0.8088235294117647,68
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5,mae,8.33835946347971,7.816211790386393,8.873867096985835,553
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5,r2,0.6002066579589901,0.5409176018709235,0.652283573603211,553
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5,mae_baseline_train_mean,14.464491693994017,13.820522424864949,15.124783806422634,553
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5,ridge_alpha_chosen_median,100.0,100.0,1000.0,5
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,mae,9.0200244790515,8.282077715279575,9.762762597536984,306
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,r2,0.49270171607900615,0.40537491348792287,0.5691334001962676,306
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,mae_baseline_train_mean,13.744635091866703,12.864396792468824,14.657221470042934,306
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,ridge_alpha_chosen_median,100.0,100.0,1000.0,5
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,mae,8.420502394649933,7.548368745555954,9.294751808185433,180
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,r2,0.6143515881435959,0.5293070904526084,0.686553927480411,180
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,mae_baseline_train_mean,14.946655031608485,13.861854323011835,16.100463512883685,180
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,ridge_alpha_chosen_median,1000.0,100.0,1000.0,5
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,mae,10.876591701016164,9.122911210046174,12.641815168996887,67
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,r2,0.38014722622102737,0.17509098161291337,0.525862945293326,67
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,mae_baseline_train_mean,13.970358795413214,11.784485683670942,16.141717187138013,67
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,ridge_alpha_chosen_median,1000.0,100.0,1000.0,5
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,mae,9.065709430045723,8.301488511864147,9.857948888550471,306
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,r2,0.4958596023220988,0.41889056153536397,0.5622934696616868,306
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,mae_baseline_train_mean,14.391969516551558,13.420475576195393,15.345761758752085,306
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,mae,8.143301683634483,7.38357097003624,8.946541249533752,180
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,r2,0.6609883112662123,0.6006167554355318,0.7153393465325224,180
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,mae_baseline_train_mean,14.889730265117663,13.750409401995823,16.05067134718498,180
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,ridge_alpha_chosen_median,100.0,100.0,100.0,1
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,mae,10.044126505023025,8.406581847349923,11.698120827199078,67
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,r2,0.448616490632172,0.15701417801376324,0.6268505426146629,67
+linear_probes,age,egb,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,mae_baseline_train_mean,16.208462318039427,14.270919645599166,18.107552438425152,67
+linear_probes,text-side eta2,egb,sequence=T2;slice=axial;role=check_T2;template=0,eta_squared_margin_by_site,0.434268162323386,0.3633865907370067,0.4990308957322076,573
+linear_probes,text-side eta2,egb,sequence=T2;slice=axial;role=check_T2;template=1,eta_squared_margin_by_site,0.3801067296308849,0.30914577205324567,0.4515719487304697,573
+linear_probes,text-side eta2,egb,sequence=T2;slice=axial;role=check_T2;template=2,eta_squared_margin_by_site,0.35953695942934577,0.29104133277464767,0.43101896168761067,573
+linear_probes,text-side eta2,egb,sequence=T2;slice=axial;role=check_T2;template=3,eta_squared_margin_by_site,0.3812340964625513,0.3131847763426604,0.4544112479120627,573
+linear_probes,text-side eta2,egb,sequence=T2;slice=axial;role=check_T2;template=4,eta_squared_margin_by_site,0.3624769018127441,0.2947227771143888,0.42944421874427996,573
+linear_probes,text-side eta2,egb,sequence=T2;slice=axial;role=check_T2;template=mean,eta_squared_margin_by_site,0.4111050972827465,0.3402550003835193,0.4795264301230597,573
+linear_probes,text-side eta2,egb,sequence=T2;slice=axial;role=check_T2;template=mean,reading,zero-shot scores shift with the scanner site,,,
+linear_probes,shortcut,egb,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH;train=balanced;test=reversed,balanced_accuracy,0.7285714285714285,0.6548092962615022,0.8028377191572345,140
+linear_probes,shortcut,egb,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH;train=confounded_90_10;test=reversed,balanced_accuracy,0.33571428571428574,0.2580780400746959,0.4166987179487177,140
+linear_probes,shortcut,egb,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH,drop_balanced_minus_confounded,0.3928571428571428,0.30541046319272125,0.4805611618111617,140
+linear_probes,shortcut,egb,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH,reading,SHORTCUT TAKEN,,,
+linear_probes,site,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5,majority_baseline_accuracy,0.5497382198952879,,,573
+linear_probes,site,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5,balanced_accuracy,0.987072787072787,0.9776694928479656,0.9951018612579366,573
+linear_probes,site,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5,accuracy,0.9860383944153578,0.9755671902268761,0.9947643979057592,573
+linear_probes,site matched3,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,majority_baseline_accuracy,0.3333333333333333,,,186
+linear_probes,site matched3,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,balanced_accuracy,0.9623655913978495,0.9335069496276392,0.9852958407027098,186
+linear_probes,site matched3,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,accuracy,0.9623655913978495,0.9354838709677419,0.9838709677419355,186
+linear_probes,site matched3,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,permutation_chance_balanced_accuracy,0.3347849462365592,0.25806451612903225,0.4141129032258065,186
+linear_probes,site matched2,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,majority_baseline_accuracy,0.5,,,354
+linear_probes,site matched2,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,balanced_accuracy,0.9830508474576272,0.9684623152859998,0.9945062451209993,354
+linear_probes,site matched2,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,accuracy,0.9830508474576272,0.9689265536723164,0.9943502824858758,354
+linear_probes,site matched2,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,permutation_chance_balanced_accuracy,0.5015536723163843,0.4463276836158192,0.5567090395480225,354
+linear_probes,sex,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5,majority_baseline_accuracy,0.5565529622980251,,,557
+linear_probes,sex,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5,balanced_accuracy,0.7740825388533368,0.7370581081275993,0.8089100193705194,557
+linear_probes,sex,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5,accuracy,0.77737881508079,0.7414721723518851,0.8114901256732495,557
+linear_probes,sex,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,majority_baseline_accuracy,0.5598705501618123,,,309
+linear_probes,sex,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,balanced_accuracy,0.8182378442706562,0.7735988063196896,0.862127856962132,309
+linear_probes,sex,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,accuracy,0.8220064724919094,0.7766990291262136,0.8640776699029126,309
+linear_probes,sex,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,majority_baseline_accuracy,0.5166666666666667,,,180
+linear_probes,sex,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,balanced_accuracy,0.6942899517982944,0.6240055978859225,0.7608859678188259,180
+linear_probes,sex,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,accuracy,0.6944444444444444,0.6222222222222222,0.7611111111111111,180
+linear_probes,sex,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,majority_baseline_accuracy,0.6470588235294118,,,68
+linear_probes,sex,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,balanced_accuracy,0.6893939393939394,0.5771627906976744,0.799431818181818,68
+linear_probes,sex,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,accuracy,0.7205882352941176,0.6176470588235294,0.8235294117647058,68
+linear_probes,sex,eg2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,balanced_accuracy,0.7349328459707583,0.6884849309233761,0.77871450563729,309
+linear_probes,sex,eg2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,accuracy,0.7216828478964401,0.6731391585760518,0.7702265372168284,309
+linear_probes,sex,eg2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,balanced_accuracy,0.7098628105302187,0.6484910747852684,0.7705287508261731,180
+linear_probes,sex,eg2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,accuracy,0.7166666666666667,0.6498611111111111,0.7777777777777778,180
+linear_probes,sex,eg2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,balanced_accuracy,0.668560606060606,0.5523468379446641,0.7854855341135827,68
+linear_probes,sex,eg2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,accuracy,0.7058823529411765,0.6029411764705882,0.8088235294117647,68
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5,mae,8.457306389442321,7.922770710716246,9.012873284459113,553
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5,r2,0.5800289413072499,0.5169686751696672,0.6335084353476237,553
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5,mae_baseline_train_mean,14.464491693994017,13.820522424864949,15.124783806422634,553
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5,ridge_alpha_chosen_median,100.0,100.0,1000.0,5
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,mae,7.4408720514169815,6.779376083443482,8.12597034174033,306
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,r2,0.6406829969041536,0.5714484318544065,0.6984675070246468,306
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,mae_baseline_train_mean,13.744635091866703,12.864396792468824,14.657221470042934,306
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,ridge_alpha_chosen_median,100.0,100.0,100.0,5
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,mae,8.568459866537452,7.666890755742867,9.479084372472856,180
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,r2,0.5982474037972351,0.5131477793793532,0.6687613078243207,180
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,mae_baseline_train_mean,14.946655031608485,13.861854323011835,16.100463512883685,180
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,ridge_alpha_chosen_median,100.0,100.0,100.0,5
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,mae,11.84143053651968,10.02699480124125,13.614222705596667,67
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,r2,0.28314437361606737,-0.010263132653221912,0.4519736277757044,67
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,mae_baseline_train_mean,13.970358795413214,11.784485683670942,16.141717187138013,67
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,ridge_alpha_chosen_median,100.0,100.0,1000.0,5
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,ridge_alpha_chosen_median,100.0,100.0,100.0,1
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,mae,12.309170413470223,11.350590577382674,13.331799242012396,306
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,r2,0.07448088660423002,-0.07830075844455583,0.2044731941692105,306
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,mae_baseline_train_mean,14.391969516551558,13.420475576195393,15.345761758752085,306
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,ridge_alpha_chosen_median,100.0,100.0,100.0,1
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,mae,8.587882606865923,7.664769581648208,9.532685635367505,180
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,r2,0.5830294459247481,0.49550932515787666,0.6647083351099716,180
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,mae_baseline_train_mean,14.889730265117663,13.750409401995823,16.05067134718498,180
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,ridge_alpha_chosen_median,100.0,100.0,100.0,1
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,mae,12.21862752357803,10.61121541285375,13.810128181799202,67
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,r2,0.2847046530009659,-0.07522986740675143,0.49435043863549505,67
+linear_probes,age,eg2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,mae_baseline_train_mean,16.208462318039427,14.270919645599166,18.107552438425152,67
+linear_probes,text-side eta2,eg2,sequence=T2;slice=axial;role=check_T2;template=0,eta_squared_margin_by_site,0.026350796994301623,0.008039052545106085,0.061528735348376835,573
+linear_probes,text-side eta2,eg2,sequence=T2;slice=axial;role=check_T2;template=1,eta_squared_margin_by_site,0.004283426210733309,0.00038258460006088693,0.023200708818019767,573
+linear_probes,text-side eta2,eg2,sequence=T2;slice=axial;role=check_T2;template=2,eta_squared_margin_by_site,0.011116901116616595,0.0023841261832125977,0.03396171480893666,573
+linear_probes,text-side eta2,eg2,sequence=T2;slice=axial;role=check_T2;template=3,eta_squared_margin_by_site,0.013788420036613899,0.002167087505116608,0.0420870640029796,573
+linear_probes,text-side eta2,eg2,sequence=T2;slice=axial;role=check_T2;template=4,eta_squared_margin_by_site,0.07390279004891154,0.041155550253280056,0.12210590162357109,573
+linear_probes,text-side eta2,eg2,sequence=T2;slice=axial;role=check_T2;template=mean,eta_squared_margin_by_site,0.02263255686162198,0.0062854525716666,0.055142643144857,573
+linear_probes,text-side eta2,eg2,sequence=T2;slice=axial;role=check_T2;template=mean,reading,eta squared not above 0.14,,,
+linear_probes,shortcut,eg2,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH;train=balanced;test=reversed,balanced_accuracy,0.7428571428571429,0.6714373338785524,0.8150669594089297,140
+linear_probes,shortcut,eg2,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH;train=confounded_90_10;test=reversed,balanced_accuracy,0.5071428571428571,0.42661399985591303,0.5887582477143871,140
+linear_probes,shortcut,eg2,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH,drop_balanced_minus_confounded,0.23571428571428577,0.1562463261602944,0.318629034301059,140
+linear_probes,shortcut,eg2,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH,reading,SHORTCUT TAKEN,,,
+linear_probes,site,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5,majority_baseline_accuracy,0.5497382198952879,,,573
+linear_probes,site,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5,balanced_accuracy,0.9981981981981982,0.9942848932676519,1.0,573
+linear_probes,site,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5,accuracy,0.9982547993019197,0.9947643979057592,1.0,573
+linear_probes,site matched3,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,majority_baseline_accuracy,0.3333333333333333,,,186
+linear_probes,site matched3,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,balanced_accuracy,0.989247311827957,0.9721950933483441,1.0,186
+linear_probes,site matched3,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,accuracy,0.989247311827957,0.9731182795698925,1.0,186
+linear_probes,site matched3,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,permutation_chance_balanced_accuracy,0.32913978494623664,0.24731182795698925,0.40860215053763443,186
+linear_probes,site matched2,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,majority_baseline_accuracy,0.5,,,354
+linear_probes,site matched2,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,balanced_accuracy,0.9943502824858756,0.9852941176470589,1.0,354
+linear_probes,site matched2,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,accuracy,0.9943502824858758,0.9858757062146892,1.0,354
+linear_probes,site matched2,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,permutation_chance_balanced_accuracy,0.4981920903954803,0.43495762711864405,0.5593220338983051,354
+linear_probes,sex,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5,majority_baseline_accuracy,0.5565529622980251,,,557
+linear_probes,sex,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5,balanced_accuracy,0.8460363066475121,0.8137065779160364,0.8774633000538269,557
+linear_probes,sex,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5,accuracy,0.8473967684021544,0.8150807899461401,0.8779174147217235,557
+linear_probes,sex,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,majority_baseline_accuracy,0.5598705501618123,,,309
+linear_probes,sex,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,balanced_accuracy,0.8518573614416864,0.8102725671116136,0.8913126445993602,309
+linear_probes,sex,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,accuracy,0.8543689320388349,0.8154530744336569,0.8932038834951457,309
+linear_probes,sex,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,majority_baseline_accuracy,0.5166666666666667,,,180
+linear_probes,sex,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,balanced_accuracy,0.832035595105673,0.7767783788387959,0.8865898199788332,180
+linear_probes,sex,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,accuracy,0.8333333333333334,0.7777777777777778,0.8888888888888888,180
+linear_probes,sex,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,majority_baseline_accuracy,0.6470588235294118,,,68
+linear_probes,sex,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,balanced_accuracy,0.5946969696969697,0.4833333333333333,0.7107196896373724,68
+linear_probes,sex,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,accuracy,0.6470588235294118,0.5441176470588235,0.75,68
+linear_probes,sex,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,balanced_accuracy,0.7585642638558314,0.7135611058846997,0.8021995665989606,309
+linear_probes,sex,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,accuracy,0.7411003236245954,0.6925566343042071,0.7896440129449838,309
+linear_probes,sex,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,balanced_accuracy,0.7799406748238784,0.718202659039144,0.8363195228684359,180
+linear_probes,sex,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,accuracy,0.7833333333333333,0.7222222222222222,0.8388888888888889,180
+linear_probes,sex,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,balanced_accuracy,0.793560606060606,0.6937562765799516,0.8898550724637682,68
+linear_probes,sex,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,accuracy,0.7941176470588235,0.7058823529411765,0.8823529411764706,68
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5,mae,7.295084709186232,6.855409880981902,7.742397410992244,553
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5,r2,0.7007769406355098,0.662939349744185,0.7350946822523714,553
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5,mae_baseline_train_mean,14.464491693994017,13.820522424864949,15.124783806422634,553
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,5
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,mae,7.796331156767554,7.150902129160687,8.407788182369107,306
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,r2,0.6324576282981746,0.5683874860503466,0.6873191767775314,306
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,mae_baseline_train_mean,13.744635091866703,12.864396792468824,14.657221470042934,306
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,ridge_alpha_chosen_median,1000.0,100.0,1000.0,5
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,mae,7.418122575671425,6.630790824827358,8.22819866371111,180
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,r2,0.6951997240495993,0.618771845798495,0.7583218452469196,180
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,mae_baseline_train_mean,14.946655031608485,13.861854323011835,16.100463512883685,180
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,ridge_alpha_chosen_median,1000.0,100.0,1000.0,5
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,mae,10.633204980371241,8.919065169521069,12.401623753405396,67
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,r2,0.39359931446605056,0.15345482094036614,0.5607935741713748,67
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,mae_baseline_train_mean,13.970358795413214,11.784485683670942,16.141717187138013,67
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,5
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,mae,8.919553725799553,8.250007255793124,9.592497542685269,306
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,r2,0.5521943165255534,0.4878247278469739,0.6077441147839202,306
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,mae_baseline_train_mean,14.391969516551558,13.420475576195393,15.345761758752085,306
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,mae,7.290381938720979,6.515294018329908,8.08082307384594,180
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,r2,0.7080604934849752,0.6384008583888751,0.7643638932064482,180
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,mae_baseline_train_mean,14.889730265117663,13.750409401995823,16.05067134718498,180
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,mae,8.226531239635934,6.857124678176211,9.638000478991254,67
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,r2,0.6275365552793756,0.4568211842382953,0.7391903342380538,67
+linear_probes,age,medsiglip,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,mae_baseline_train_mean,16.208462318039427,14.270919645599166,18.107552438425152,67
+linear_probes,text-side eta2,medsiglip,sequence=T2;slice=axial;role=check_T2;template=0,eta_squared_margin_by_site,0.17393183542599222,0.12120700954700078,0.23543396441805853,573
+linear_probes,text-side eta2,medsiglip,sequence=T2;slice=axial;role=check_T2;template=1,eta_squared_margin_by_site,0.15193390523737565,0.10190180365604982,0.21346161061804608,573
+linear_probes,text-side eta2,medsiglip,sequence=T2;slice=axial;role=check_T2;template=2,eta_squared_margin_by_site,0.035617074088733144,0.012038046213509287,0.07485426205999188,573
+linear_probes,text-side eta2,medsiglip,sequence=T2;slice=axial;role=check_T2;template=3,eta_squared_margin_by_site,0.11667167005089343,0.0754443419356045,0.1701330043122241,573
+linear_probes,text-side eta2,medsiglip,sequence=T2;slice=axial;role=check_T2;template=4,eta_squared_margin_by_site,0.1593310081757622,0.10509928263700642,0.2230892155459033,573
+linear_probes,text-side eta2,medsiglip,sequence=T2;slice=axial;role=check_T2;template=mean,eta_squared_margin_by_site,0.14535855601753656,0.09662349681747613,0.20567313303913295,573
+linear_probes,text-side eta2,medsiglip,sequence=T2;slice=axial;role=check_T2;template=mean,reading,zero-shot scores shift with the scanner site,,,
+linear_probes,shortcut,medsiglip,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH;train=balanced;test=reversed,balanced_accuracy,0.7857142857142857,0.7142619047619048,0.8512574115722755,140
+linear_probes,shortcut,medsiglip,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH;train=confounded_90_10;test=reversed,balanced_accuracy,0.5214285714285714,0.44081767730961274,0.6019911957411955,140
+linear_probes,shortcut,medsiglip,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH,drop_balanced_minus_confounded,0.26428571428571435,0.1834065799396682,0.3469878602943119,140
+linear_probes,shortcut,medsiglip,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH,reading,SHORTCUT TAKEN,,,
+linear_probes,site,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5,majority_baseline_accuracy,0.5497382198952879,,,573
+linear_probes,site,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5,balanced_accuracy,0.9925737870943351,0.9806030517876775,1.0,573
+linear_probes,site,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5,accuracy,0.9947643979057592,0.987783595113438,1.0,573
+linear_probes,site matched3,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,majority_baseline_accuracy,0.3333333333333333,,,186
+linear_probes,site matched3,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,balanced_accuracy,0.989247311827957,0.9718861389585074,1.0,186
+linear_probes,site matched3,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,accuracy,0.989247311827957,0.9731182795698925,1.0,186
+linear_probes,site matched3,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,permutation_chance_balanced_accuracy,0.3326612903225806,0.2579301075268817,0.419489247311828,186
+linear_probes,site matched2,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,majority_baseline_accuracy,0.5,,,354
+linear_probes,site matched2,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,balanced_accuracy,0.9943502824858758,0.9856767127959003,1.0,354
+linear_probes,site matched2,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,accuracy,0.9943502824858758,0.9858757062146892,1.0,354
+linear_probes,site matched2,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,permutation_chance_balanced_accuracy,0.5010593220338984,0.43778248587570623,0.5593220338983051,354
+linear_probes,sex,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5,majority_baseline_accuracy,0.5565529622980251,,,557
+linear_probes,sex,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5,balanced_accuracy,0.8803513125244874,0.8515651733931403,0.9077618602931934,557
+linear_probes,sex,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5,accuracy,0.8833034111310593,0.8545780969479354,0.9102333931777379,557
+linear_probes,sex,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,majority_baseline_accuracy,0.5598705501618123,,,309
+linear_probes,sex,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,balanced_accuracy,0.8804828289697382,0.8415501136774641,0.9155979847338037,309
+linear_probes,sex,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,accuracy,0.8802588996763754,0.8414239482200647,0.9158576051779935,309
+linear_probes,sex,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,majority_baseline_accuracy,0.5166666666666667,,,180
+linear_probes,sex,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,balanced_accuracy,0.7664071190211346,0.7041915376607977,0.8269044109200904,180
+linear_probes,sex,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,accuracy,0.7666666666666667,0.7055555555555556,0.8277777777777777,180
+linear_probes,sex,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,majority_baseline_accuracy,0.6470588235294118,,,68
+linear_probes,sex,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,balanced_accuracy,0.7348484848484849,0.6254732505329006,0.8468719806763284,68
+linear_probes,sex,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,accuracy,0.7794117647058824,0.6764705882352942,0.868014705882351,68
+linear_probes,sex,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,balanced_accuracy,0.7974753485209113,0.7497264146883966,0.8431570403895633,309
+linear_probes,sex,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,accuracy,0.7961165048543689,0.7475728155339806,0.8414239482200647,309
+linear_probes,sex,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,balanced_accuracy,0.7712272895810159,0.7168914690382082,0.8241682097182995,180
+linear_probes,sex,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,accuracy,0.7777777777777778,0.7166666666666667,0.8333333333333334,180
+linear_probes,sex,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,balanced_accuracy,0.7007575757575758,0.5812303779069767,0.8134943000455996,68
+linear_probes,sex,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,accuracy,0.7352941176470589,0.6176470588235294,0.8382352941176471,68
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5,mae,7.923190198896157,7.473079770676448,8.421342033698032,553
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5,r2,0.6518866090985326,0.603735753249751,0.6911617272799812,553
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5,mae_baseline_train_mean,14.464491693994017,13.820522424864949,15.124783806422634,553
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5,ridge_alpha_chosen_median,100.0,100.0,100.0,5
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,mae,8.17150795215296,7.500994064526119,8.87959197522402,306
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,r2,0.5870333813656053,0.5079130380221946,0.6518693301457865,306
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,mae_baseline_train_mean,13.744635091866703,12.864396792468824,14.657221470042934,306
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,ridge_alpha_chosen_median,100.0,100.0,100.0,5
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,mae,8.066820861703805,7.243164707292521,8.946176709857573,180
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,r2,0.6475625940481766,0.56739237214478,0.7108242504820591,180
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,mae_baseline_train_mean,14.946655031608485,13.861854323011835,16.100463512883685,180
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,ridge_alpha_chosen_median,100.0,100.0,100.0,5
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,mae,11.023535794226355,9.375072236119399,12.67136326364397,67
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,r2,0.3818806148617492,0.11076825159061315,0.5545700584949584,67
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,mae_baseline_train_mean,13.970358795413214,11.784485683670942,16.141717187138013,67
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,ridge_alpha_chosen_median,100.0,100.0,1000.0,5
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,ridge_alpha_chosen_median,100.0,100.0,100.0,1
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,mae,9.707189910530266,8.898006120919922,10.528314991391099,306
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,r2,0.414738087256054,0.3238640606259557,0.4932731891128334,306
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,mae_baseline_train_mean,14.391969516551558,13.420475576195393,15.345761758752085,306
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,ridge_alpha_chosen_median,100.0,100.0,100.0,1
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,mae,8.921448761919756,8.093455443691068,9.752727536021865,180
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,r2,0.594434292176883,0.5110128461905021,0.6624246531796669,180
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,mae_baseline_train_mean,14.889730265117663,13.750409401995823,16.05067134718498,180
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,ridge_alpha_chosen_median,100.0,100.0,100.0,1
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,mae,10.663452739842409,8.816538774637397,12.461556771975896,67
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,r2,0.36498685682607945,0.08743605901310517,0.5434819362345128,67
+linear_probes,age,siglip2,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,mae_baseline_train_mean,16.208462318039427,14.270919645599166,18.107552438425152,67
+linear_probes,text-side eta2,siglip2,sequence=T2;slice=axial;role=check_T2;template=0,eta_squared_margin_by_site,0.15860969599934138,0.11237952818276456,0.21394202353767833,573
+linear_probes,text-side eta2,siglip2,sequence=T2;slice=axial;role=check_T2;template=1,eta_squared_margin_by_site,0.5252295560532265,0.4624259414083184,0.5876647184205767,573
+linear_probes,text-side eta2,siglip2,sequence=T2;slice=axial;role=check_T2;template=2,eta_squared_margin_by_site,0.11677158307666595,0.07905087034675803,0.16344976208042766,573
+linear_probes,text-side eta2,siglip2,sequence=T2;slice=axial;role=check_T2;template=3,eta_squared_margin_by_site,0.6776290284070169,0.6170735189026403,0.7326897022497495,573
+linear_probes,text-side eta2,siglip2,sequence=T2;slice=axial;role=check_T2;template=4,eta_squared_margin_by_site,0.27992784283602157,0.2246588463052422,0.34043014750958206,573
+linear_probes,text-side eta2,siglip2,sequence=T2;slice=axial;role=check_T2;template=mean,eta_squared_margin_by_site,0.12434680625719453,0.07984116851631372,0.17832738140673682,573
+linear_probes,text-side eta2,siglip2,sequence=T2;slice=axial;role=check_T2;template=mean,reading,eta squared not above 0.14,,,
+linear_probes,shortcut,siglip2,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH;train=balanced;test=reversed,balanced_accuracy,0.7857142857142858,0.719377797343899,0.854448735228661,140
+linear_probes,shortcut,siglip2,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH;train=confounded_90_10;test=reversed,balanced_accuracy,0.4,0.31999683091392356,0.4852962975212575,140
+linear_probes,shortcut,siglip2,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH,drop_balanced_minus_confounded,0.3857142857142858,0.30022467320261437,0.4707767327744837,140
+linear_probes,shortcut,siglip2,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH,reading,SHORTCUT TAKEN,,,
+linear_probes,site,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5,majority_baseline_accuracy,0.5497382198952879,,,573
+linear_probes,site,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5,balanced_accuracy,0.7893435509873866,0.754127851489986,0.821743229604007,573
+linear_probes,site,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5,accuracy,0.7678883071553229,0.7346858638743455,0.8027923211169284,573
+linear_probes,site matched3,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,majority_baseline_accuracy,0.3333333333333333,,,186
+linear_probes,site matched3,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,balanced_accuracy,0.7634408602150536,0.7023565007222695,0.820229318205777,186
+linear_probes,site matched3,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,accuracy,0.7634408602150538,0.6989247311827957,0.8225806451612904,186
+linear_probes,site matched3,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,permutation_chance_balanced_accuracy,0.3292741935483871,0.2633064516129032,0.4032258064516128,186
+linear_probes,site matched2,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,majority_baseline_accuracy,0.5,,,354
+linear_probes,site matched2,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,balanced_accuracy,0.7203389830508475,0.6751412429378532,0.7659422468454539,354
+linear_probes,site matched2,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,accuracy,0.7203389830508474,0.6751412429378532,0.7655367231638418,354
+linear_probes,site matched2,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,permutation_chance_balanced_accuracy,0.5007062146892656,0.4406779661016949,0.5593220338983051,354
+linear_probes,sex,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5,majority_baseline_accuracy,0.5565529622980251,,,557
+linear_probes,sex,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5,balanced_accuracy,0.7356863001175395,0.6974750972911401,0.7712681964842792,557
+linear_probes,sex,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5,accuracy,0.7396768402154399,0.7001795332136446,0.7737881508078994,557
+linear_probes,sex,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,majority_baseline_accuracy,0.5598705501618123,,,309
+linear_probes,sex,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,balanced_accuracy,0.7953927235634138,0.746514012303486,0.8391897741969311,309
+linear_probes,sex,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,accuracy,0.8025889967637541,0.7540453074433657,0.8446601941747572,309
+linear_probes,sex,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,majority_baseline_accuracy,0.5166666666666667,,,180
+linear_probes,sex,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,balanced_accuracy,0.700037078235076,0.6340470868184366,0.7665513833992095,180
+linear_probes,sex,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,accuracy,0.7,0.6333333333333333,0.7666666666666667,180
+linear_probes,sex,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,majority_baseline_accuracy,0.6470588235294118,,,68
+linear_probes,sex,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,balanced_accuracy,0.7424242424242424,0.626364153088291,0.8503787878787878,68
+linear_probes,sex,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,accuracy,0.7647058823529411,0.6617647058823529,0.8676470588235294,68
+linear_probes,sex,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,balanced_accuracy,0.7042460047602856,0.6511977318815088,0.7557637940533698,309
+linear_probes,sex,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,accuracy,0.7119741100323624,0.6601941747572816,0.7637540453074434,309
+linear_probes,sex,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,balanced_accuracy,0.6957730812013347,0.6282874428941845,0.7604587403969957,180
+linear_probes,sex,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,accuracy,0.6944444444444444,0.6277777777777778,0.7611111111111111,180
+linear_probes,sex,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,balanced_accuracy,0.6553030303030303,0.5461868958109559,0.7598948040184452,68
+linear_probes,sex,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,accuracy,0.6029411764705882,0.4852941176470588,0.7205882352941176,68
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5,mae,10.138824843443064,9.566856139317128,10.698399822978176,553
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5,r2,0.44962799902998196,0.39175140597515284,0.5025422370542081,553
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5,mae_baseline_train_mean,14.464491693994017,13.820522424864949,15.124783806422634,553
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,5
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,mae,8.487701301228636,7.797889036325067,9.157145951799023,306
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,r2,0.5628896181982161,0.4837191515098334,0.6279887596052384,306
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,mae_baseline_train_mean,13.744635091866703,12.864396792468824,14.657221470042934,306
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,5
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,mae,10.534809232680093,9.558002148351939,11.538351622516165,180
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,r2,0.43216327802705545,0.3341163905168346,0.5194395168559447,180
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,mae_baseline_train_mean,14.946655031608485,13.861854323011835,16.100463512883685,180
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,ridge_alpha_chosen_median,1000.0,100.0,1000.0,5
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,mae,13.387124232038879,11.411656787057954,15.409712952784746,67
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,r2,0.0775030397290769,-0.16464728986648008,0.22206250227871577,67
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,mae_baseline_train_mean,13.970358795413214,11.784485683670942,16.141717187138013,67
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,ridge_alpha_chosen_median,1000.0,100.0,1000.0,5
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,mae,11.219066274008641,10.41182794305518,12.047332303181008,306
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,r2,0.29617536706638514,0.19123128059681455,0.37781959961642264,306
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,mae_baseline_train_mean,14.391969516551558,13.420475576195393,15.345761758752085,306
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,mae,11.086315857864404,9.966044790571763,12.288929356904191,180
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,r2,0.34941212328375015,0.22484208782730927,0.46432828393713066,180
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,mae_baseline_train_mean,14.889730265117663,13.750409401995823,16.05067134718498,180
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,mae,19.265309837751477,16.825877025816602,21.807129137076444,67
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,r2,-0.7896317776680115,-1.8784128920073073,-0.25986685814507365,67
+linear_probes,age,untrained_all,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,mae_baseline_train_mean,16.208462318039427,14.270919645599166,18.107552438425152,67
+linear_probes,text-side eta2,untrained_all,sequence=T2;slice=axial;role=check_T2;template=0,eta_squared_margin_by_site,0.26113964726964756,0.1884878179524589,0.33799525649169454,573
+linear_probes,text-side eta2,untrained_all,sequence=T2;slice=axial;role=check_T2;template=1,eta_squared_margin_by_site,0.03344067349443499,0.011723255436454055,0.07169565921739902,573
+linear_probes,text-side eta2,untrained_all,sequence=T2;slice=axial;role=check_T2;template=2,eta_squared_margin_by_site,0.23895093276092966,0.1775886650961737,0.3081158876200853,573
+linear_probes,text-side eta2,untrained_all,sequence=T2;slice=axial;role=check_T2;template=3,eta_squared_margin_by_site,0.05271660492023564,0.026716610450575443,0.09258190641328998,573
+linear_probes,text-side eta2,untrained_all,sequence=T2;slice=axial;role=check_T2;template=4,eta_squared_margin_by_site,0.16154758959558563,0.11446562256309437,0.218691899248524,573
+linear_probes,text-side eta2,untrained_all,sequence=T2;slice=axial;role=check_T2;template=mean,eta_squared_margin_by_site,0.03830324606637167,0.01599891183865801,0.07761661864722712,573
+linear_probes,text-side eta2,untrained_all,sequence=T2;slice=axial;role=check_T2;template=mean,reading,eta squared not above 0.14,,,
+linear_probes,shortcut,untrained_all,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH;train=balanced;test=reversed,balanced_accuracy,0.7428571428571429,0.6671538461538461,0.8161412146412147,140
+linear_probes,shortcut,untrained_all,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH;train=confounded_90_10;test=reversed,balanced_accuracy,0.6142857142857143,0.5342390518861106,0.6924920736540454,140
+linear_probes,shortcut,untrained_all,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH,drop_balanced_minus_confounded,0.12857142857142856,0.04289128151260489,0.21515915221975213,140
+linear_probes,shortcut,untrained_all,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH,reading,SHORTCUT TAKEN,,,
+linear_probes,site,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5,majority_baseline_accuracy,0.5497382198952879,,,573
+linear_probes,site,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5,balanced_accuracy,0.8005547621985979,0.7651980423418872,0.8334658436143288,573
+linear_probes,site,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5,accuracy,0.7888307155322862,0.7574171029668412,0.8202443280977313,573
+linear_probes,site matched3,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,majority_baseline_accuracy,0.3333333333333333,,,186
+linear_probes,site matched3,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,balanced_accuracy,0.7956989247311829,0.7372558000964079,0.8498530623330395,186
+linear_probes,site matched3,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,accuracy,0.7956989247311828,0.7311827956989247,0.8494623655913979,186
+linear_probes,site matched3,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,permutation_chance_balanced_accuracy,0.33502688172043016,0.2525537634408602,0.430241935483871,186
+linear_probes,site matched2,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,majority_baseline_accuracy,0.5,,,354
+linear_probes,site matched2,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,balanced_accuracy,0.7542372881355932,0.7086982309464985,0.7999155436286561,354
+linear_probes,site matched2,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,accuracy,0.7542372881355932,0.7090395480225988,0.7994350282485876,354
+linear_probes,site matched2,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,permutation_chance_balanced_accuracy,0.5016242937853107,0.44625706214689265,0.5593926553672316,354
+linear_probes,sex,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5,majority_baseline_accuracy,0.5565529622980251,,,557
+linear_probes,sex,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5,balanced_accuracy,0.7336946584824344,0.6975673313402312,0.7684551782549883,557
+linear_probes,sex,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5,accuracy,0.7360861759425493,0.7001795332136446,0.7702423698384199,557
+linear_probes,sex,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,majority_baseline_accuracy,0.5598705501618123,,,309
+linear_probes,sex,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,balanced_accuracy,0.7192069024141448,0.6693924274359215,0.7719707673557445,309
+linear_probes,sex,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,accuracy,0.7216828478964401,0.6731391585760518,0.7734627831715211,309
+linear_probes,sex,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,majority_baseline_accuracy,0.5166666666666667,,,180
+linear_probes,sex,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,balanced_accuracy,0.7384130515387468,0.6724930555555555,0.7994857357774126,180
+linear_probes,sex,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,accuracy,0.7388888888888889,0.6722222222222223,0.8,180
+linear_probes,sex,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,majority_baseline_accuracy,0.6470588235294118,,,68
+linear_probes,sex,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,balanced_accuracy,0.7140151515151515,0.6043656015037594,0.8276047261009667,68
+linear_probes,sex,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,accuracy,0.7647058823529411,0.6617647058823529,0.8676470588235294,68
+linear_probes,sex,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,balanced_accuracy,0.6855873852431146,0.6344360922342037,0.7374620330573302,309
+linear_probes,sex,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,accuracy,0.6893203883495146,0.6375404530744336,0.7411003236245954,309
+linear_probes,sex,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,balanced_accuracy,0.7043010752688172,0.6333333333333333,0.7750074404761904,180
+linear_probes,sex,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,accuracy,0.7055555555555556,0.6333333333333333,0.7777777777777778,180
+linear_probes,sex,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,balanced_accuracy,0.5814393939393939,0.5089285714285714,0.6538596491228069,68
+linear_probes,sex,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,accuracy,0.47058823529411764,0.35294117647058826,0.5882352941176471,68
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5,mae,8.929269869373757,8.376613732838962,9.532748354955055,553
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5,r2,0.5314224395166562,0.47815398743861187,0.579909014118492,553
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5,mae_baseline_train_mean,14.464491693994017,13.820522424864949,15.124783806422634,553
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,5
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,mae,7.818532309845514,7.120774829156263,8.464006821934893,306
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,r2,0.6108319409356073,0.5337164175622651,0.6793074795206595,306
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,mae_baseline_train_mean,13.744635091866703,12.864396792468824,14.657221470042934,306
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,5
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,mae,9.73598964285016,8.79397363030917,10.726849594585588,180
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,r2,0.49201558822281466,0.3966634589529534,0.5712213860003176,180
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,mae_baseline_train_mean,14.946655031608485,13.861854323011835,16.100463512883685,180
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,5
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,mae,11.61339945920893,9.182112286132398,13.988401733230043,67
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,r2,0.16655122040977988,-0.1405370549097632,0.3847915429592179,67
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,mae_baseline_train_mean,13.970358795413214,11.784485683670942,16.141717187138013,67
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,ridge_alpha_chosen_median,100.0,1.0,100.0,5
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,mae,9.555140308317988,8.85059457544122,10.25812032449088,306
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,r2,0.4842935264208891,0.4047591371340062,0.5491595733367098,306
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,mae_baseline_train_mean,14.391969516551558,13.420475576195393,15.345761758752085,306
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,mae,10.048465348482043,8.989334462804761,11.173179663143808,180
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,r2,0.4331592099623568,0.32329138876442076,0.5310385669714737,180
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,mae_baseline_train_mean,14.889730265117663,13.750409401995823,16.05067134718498,180
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,mae,15.953163277526889,14.01202175608469,18.129218295120523,67
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,r2,-0.20585182939635538,-0.9061713874269233,0.13447727490559686,67
+linear_probes,age,untrained_vision,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,mae_baseline_train_mean,16.208462318039427,14.270919645599166,18.107552438425152,67
+linear_probes,text-side eta2,untrained_vision,sequence=T2;slice=axial;role=check_T2;template=0,eta_squared_margin_by_site,0.05974713663262334,0.026860896371134063,0.10517599037999334,573
+linear_probes,text-side eta2,untrained_vision,sequence=T2;slice=axial;role=check_T2;template=1,eta_squared_margin_by_site,0.048058416695965125,0.02158545645541768,0.08926277926083018,573
+linear_probes,text-side eta2,untrained_vision,sequence=T2;slice=axial;role=check_T2;template=2,eta_squared_margin_by_site,0.0226866354746277,0.0069543039154282395,0.053385374637954335,573
+linear_probes,text-side eta2,untrained_vision,sequence=T2;slice=axial;role=check_T2;template=3,eta_squared_margin_by_site,0.030864794625861555,0.010046874809459684,0.06584081612243302,573
+linear_probes,text-side eta2,untrained_vision,sequence=T2;slice=axial;role=check_T2;template=4,eta_squared_margin_by_site,0.12751333977419263,0.07892465088177074,0.18336403098193202,573
+linear_probes,text-side eta2,untrained_vision,sequence=T2;slice=axial;role=check_T2;template=mean,eta_squared_margin_by_site,0.03670799631754359,0.01368153099544319,0.07462027914743408,573
+linear_probes,text-side eta2,untrained_vision,sequence=T2;slice=axial;role=check_T2;template=mean,reading,eta squared not above 0.14,,,
+linear_probes,shortcut,untrained_vision,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH;train=balanced;test=reversed,balanced_accuracy,0.7142857142857143,0.6402555333792764,0.7903096592896189,140
+linear_probes,shortcut,untrained_vision,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH;train=confounded_90_10;test=reversed,balanced_accuracy,0.5857142857142857,0.5043105228105228,0.6652073096869662,140
+linear_probes,shortcut,untrained_vision,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH,drop_balanced_minus_confounded,0.12857142857142856,0.047757221168037246,0.21218728913630225,140
+linear_probes,shortcut,untrained_vision,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH,reading,SHORTCUT TAKEN,,,
+linear_probes,site,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5,majority_baseline_accuracy,0.5497382198952879,,,573
+linear_probes,site,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5,balanced_accuracy,0.9206447151652631,0.8989611460853797,0.9419454342425343,573
+linear_probes,site,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5,accuracy,0.9092495636998255,0.8848167539267016,0.9319371727748691,573
+linear_probes,site matched3,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,majority_baseline_accuracy,0.3333333333333333,,,186
+linear_probes,site matched3,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,balanced_accuracy,0.8548387096774194,0.8047262230597808,0.9035109219126246,186
+linear_probes,site matched3,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,accuracy,0.8548387096774194,0.8010752688172043,0.9032258064516129,186
+linear_probes,site matched3,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched3,permutation_chance_balanced_accuracy,0.3354838709677419,0.2525537634408602,0.41935483870967744,186
+linear_probes,site matched2,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,majority_baseline_accuracy,0.5,,,354
+linear_probes,site matched2,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,balanced_accuracy,0.8983050847457628,0.8645055875323382,0.929212060742675,354
+linear_probes,site matched2,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,accuracy,0.8983050847457628,0.864406779661017,0.9293785310734464,354
+linear_probes,site matched2,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5;subset=matched2,permutation_chance_balanced_accuracy,0.5016666666666667,0.4463276836158192,0.5537429378531074,354
+linear_probes,sex,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5,majority_baseline_accuracy,0.5565529622980251,,,557
+linear_probes,sex,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5,balanced_accuracy,0.7809781898916024,0.7458057395143487,0.8133060591914043,557
+linear_probes,sex,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5,accuracy,0.7827648114901257,0.748653500897666,0.8150807899461401,557
+linear_probes,sex,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,majority_baseline_accuracy,0.5598705501618123,,,309
+linear_probes,sex,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,balanced_accuracy,0.8043182590955458,0.7584106025822492,0.8490549085559167,309
+linear_probes,sex,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,accuracy,0.8090614886731392,0.7637540453074434,0.8543689320388349,309
+linear_probes,sex,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,majority_baseline_accuracy,0.5166666666666667,,,180
+linear_probes,sex,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,balanced_accuracy,0.7779013718946979,0.7114586274233013,0.8385209397442702,180
+linear_probes,sex,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,accuracy,0.7777777777777778,0.7111111111111111,0.8388888888888889,180
+linear_probes,sex,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,majority_baseline_accuracy,0.6470588235294118,,,68
+linear_probes,sex,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,balanced_accuracy,0.7651515151515151,0.6528137817883511,0.8681378737541529,68
+linear_probes,sex,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,accuracy,0.7941176470588235,0.6911764705882353,0.8823529411764706,68
+linear_probes,sex,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,balanced_accuracy,0.7982616456987419,0.7518762451744397,0.8413347184749357,309
+linear_probes,sex,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,accuracy,0.7961165048543689,0.7508090614886731,0.8381877022653722,309
+linear_probes,sex,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,balanced_accuracy,0.6963292547274749,0.6330907455319341,0.7590669392336057,180
+linear_probes,sex,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,accuracy,0.7,0.6333333333333333,0.7612499999999992,180
+linear_probes,sex,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,balanced_accuracy,0.6837121212121212,0.5783976715686275,0.7938976906552092,68
+linear_probes,sex,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,accuracy,0.75,0.6470588235294118,0.8529411764705882,68
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5,mae,10.076630895901534,9.540708959693916,10.646674279927097,553
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5,r2,0.46258905535701234,0.40672273453448066,0.5116424272245149,553
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5,mae_baseline_train_mean,14.464491693994017,13.820522424864949,15.124783806422634,553
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,5
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,mae,9.092851022982437,8.370959546500776,9.773679883193727,306
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,r2,0.5121013879260017,0.43151187540776875,0.5801585918646472,306
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,mae_baseline_train_mean,13.744635091866703,12.864396792468824,14.657221470042934,306
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=Guys,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,5
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,mae,10.076563164234473,9.182871154991096,11.01693009947647,180
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,r2,0.48371235324122064,0.3749626917053055,0.5683348438217706,180
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,mae_baseline_train_mean,14.946655031608485,13.861854323011835,16.100463512883685,180
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=HH,ridge_alpha_chosen_median,1000.0,100.0,1000.0,5
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,mae,13.335514044282819,11.125724789241787,15.531095486828692,67
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,r2,0.028140421194939647,-0.18480870810477765,0.18435197978014617,67
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,mae_baseline_train_mean,13.970358795413214,11.784485683670942,16.141717187138013,67
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cv5_within_site;site=IOP,ridge_alpha_chosen_median,100.0,1.0,100000.0,5
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,mae,11.754325962466687,10.904206555314842,12.55334251474731,306
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,r2,0.24132803366061684,0.13379397283254915,0.3272783083014988,306
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=Guys,mae_baseline_train_mean,14.391969516551558,13.420475576195393,15.345761758752085,306
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,mae,10.941336746785383,9.86169622990892,11.996537655461859,180
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,r2,0.3796707275003832,0.2714064347882475,0.4794821512346382,180
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=HH,mae_baseline_train_mean,14.889730265117663,13.750409401995823,16.05067134718498,180
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,ridge_alpha_chosen_median,1000.0,1000.0,1000.0,1
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,mae,21.69765074401153,18.665121888388043,24.78013031003672,67
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,r2,-1.3476880441742756,-2.8546624630401736,-0.6245186177428758,67
+linear_probes,age,rawpix,sequence=T2;slice=axial;role=check_T2;eval=cross_site;test_site=IOP,mae_baseline_train_mean,16.208462318039427,14.270919645599166,18.107552438425152,67
+linear_probes,shortcut,rawpix,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH;train=balanced;test=reversed,balanced_accuracy,0.8071428571428572,0.7429973420568391,0.8715737110409493,140
+linear_probes,shortcut,rawpix,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH;train=confounded_90_10;test=reversed,balanced_accuracy,0.6214285714285714,0.5395602422279375,0.7027442196046847,140
+linear_probes,shortcut,rawpix,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH,drop_balanced_minus_confounded,0.18571428571428572,0.10239637122017187,0.26966065091065095,140
+linear_probes,shortcut,rawpix,sequence=T2;slice=axial;role=check_T2;siteA=Guys;siteB=HH,reading,SHORTCUT TAKEN,,,
+linear_probes,site matched3,egb,sequence=T2;slice=axial;role=check_T2;subset=matched3;minus=untrained_all,balanced_accuracy_difference,0.21505376344086036,0.15726697848791305,0.27912142781024074,186
+linear_probes,site matched3,egb,sequence=T2;slice=axial;role=check_T2;subset=matched3;minus=rawpix,balanced_accuracy_difference,0.12365591397849462,0.069115272112596,0.18025223499361437,186
+linear_probes,site matched3,egb,sequence=T2;slice=axial;role=check_T2;subset=matched3,reading,ENCODES SITE,,,
+linear_probes,site matched3,eg2,sequence=T2;slice=axial;role=check_T2;subset=matched3;minus=untrained_all,balanced_accuracy_difference,0.19892473118279586,0.135414253448793,0.26742102942706053,186
+linear_probes,site matched3,eg2,sequence=T2;slice=axial;role=check_T2;subset=matched3;minus=rawpix,balanced_accuracy_difference,0.10752688172043012,0.051274018379281576,0.1665786384976526,186
+linear_probes,site matched3,eg2,sequence=T2;slice=axial;role=check_T2;subset=matched3,reading,ENCODES SITE,,,
+linear_probes,site matched3,medsiglip,sequence=T2;slice=axial;role=check_T2;subset=matched3;minus=untrained_all,balanced_accuracy_difference,0.22580645161290336,0.1675371559322607,0.2887481406192706,186
+linear_probes,site matched3,medsiglip,sequence=T2;slice=axial;role=check_T2;subset=matched3;minus=rawpix,balanced_accuracy_difference,0.13440860215053763,0.08467688598737,0.18449361511425327,186
+linear_probes,site matched3,medsiglip,sequence=T2;slice=axial;role=check_T2;subset=matched3,reading,ENCODES SITE,,,
+linear_probes,site matched3,siglip2,sequence=T2;slice=axial;role=check_T2;subset=matched3;minus=untrained_all,balanced_accuracy_difference,0.22580645161290336,0.16479976648760228,0.2916694049414637,186
+linear_probes,site matched3,siglip2,sequence=T2;slice=axial;role=check_T2;subset=matched3;minus=rawpix,balanced_accuracy_difference,0.13440860215053763,0.08618013534061893,0.1862579091170549,186
+linear_probes,site matched3,siglip2,sequence=T2;slice=axial;role=check_T2;subset=matched3,reading,ENCODES SITE,,,
+linear_probes,site matched3,untrained_vision,sequence=T2;slice=axial;role=check_T2;subset=matched3;minus=untrained_all,balanced_accuracy_difference,0.032258064516129226,-0.04222941912726853,0.10748322199256917,186
+linear_probes,site matched3,untrained_vision,sequence=T2;slice=axial;role=check_T2;subset=matched3;minus=rawpix,balanced_accuracy_difference,-0.05913978494623651,-0.11803783429913903,-0.0012168806873815797,186
+linear_probes,site matched3,untrained_vision,sequence=T2;slice=axial;role=check_T2;subset=matched3,reading,ONLY AS MUCH AS RAW PIXELS,,,
+linear_probes,site matched2,egb,sequence=T2;slice=axial;role=check_T2;subset=matched2;minus=untrained_all,balanced_accuracy_difference,0.24011299435028244,0.18944841563040962,0.29002339795828425,354
+linear_probes,site matched2,egb,sequence=T2;slice=axial;role=check_T2;subset=matched2;minus=rawpix,balanced_accuracy_difference,0.062146892655367214,0.024204124640803265,0.103520572911608,354
+linear_probes,site matched2,egb,sequence=T2;slice=axial;role=check_T2;subset=matched2,reading,ENCODES SITE,,,
+linear_probes,site matched2,eg2,sequence=T2;slice=axial;role=check_T2;subset=matched2;minus=untrained_all,balanced_accuracy_difference,0.2627118644067796,0.21666660003198465,0.3088775044233144,354
+linear_probes,site matched2,eg2,sequence=T2;slice=axial;role=check_T2;subset=matched2;minus=rawpix,balanced_accuracy_difference,0.0847457627118644,0.05365761389074787,0.11829614327911867,354
+linear_probes,site matched2,eg2,sequence=T2;slice=axial;role=check_T2;subset=matched2,reading,ENCODES SITE,,,
+linear_probes,site matched2,medsiglip,sequence=T2;slice=axial;role=check_T2;subset=matched2;minus=untrained_all,balanced_accuracy_difference,0.2740112994350281,0.2276263450681816,0.3194998622205962,354
+linear_probes,site matched2,medsiglip,sequence=T2;slice=axial;role=check_T2;subset=matched2;minus=rawpix,balanced_accuracy_difference,0.09604519774011289,0.06443078219911216,0.13115428713673988,354
+linear_probes,site matched2,medsiglip,sequence=T2;slice=axial;role=check_T2;subset=matched2,reading,ENCODES SITE,,,
+linear_probes,site matched2,siglip2,sequence=T2;slice=axial;role=check_T2;subset=matched2;minus=untrained_all,balanced_accuracy_difference,0.2740112994350282,0.22782980579356932,0.3206079063450809,354
+linear_probes,site matched2,siglip2,sequence=T2;slice=axial;role=check_T2;subset=matched2;minus=rawpix,balanced_accuracy_difference,0.096045197740113,0.06505170577366994,0.12925191815856774,354
+linear_probes,site matched2,siglip2,sequence=T2;slice=axial;role=check_T2;subset=matched2,reading,ENCODES SITE,,,
+linear_probes,site matched2,untrained_vision,sequence=T2;slice=axial;role=check_T2;subset=matched2;minus=untrained_all,balanced_accuracy_difference,0.03389830508474567,-0.02288755409129935,0.09428968253968242,354
+linear_probes,site matched2,untrained_vision,sequence=T2;slice=axial;role=check_T2;subset=matched2;minus=rawpix,balanced_accuracy_difference,-0.14406779661016955,-0.19495265805466605,-0.09270871336629166,354
+linear_probes,site matched2,untrained_vision,sequence=T2;slice=axial;role=check_T2;subset=matched2,reading,ONLY AS MUCH AS RAW PIXELS,,,

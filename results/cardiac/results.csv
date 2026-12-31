@@ -1,0 +1,641 @@
+experiment,task,model,setting,metric,value,ci_low,ci_high,n
+cardiac,(a) phase zero-shot,egb,slice=mid,majority_baseline_accuracy,0.5,,,45
+cardiac,(a) phase zero-shot,egb,slice=mid;template=0,accuracy,0.5777777777777777,0.5333333333333333,0.6333333333333333,45
+cardiac,(a) phase zero-shot,egb,slice=mid;template=0,accuracy_exact_binomial,0.5777777777777777,0.4690662259765838,0.6812244179559581,90
+cardiac,(a) phase zero-shot,egb,slice=mid;template=0,macro_f1,0.5758928571428572,0.5207430340557275,0.6311017264936033,45
+cardiac,(a) phase zero-shot,egb,slice=mid;template=1,accuracy,0.5777777777777777,0.5333333333333333,0.6333333333333333,45
+cardiac,(a) phase zero-shot,egb,slice=mid;template=1,accuracy_exact_binomial,0.5777777777777777,0.4690662259765838,0.6812244179559581,90
+cardiac,(a) phase zero-shot,egb,slice=mid;template=1,macro_f1,0.5393318965517242,0.4632727272727273,0.6153912384625981,45
+cardiac,(a) phase zero-shot,egb,slice=mid;template=2,accuracy,0.5666666666666667,0.5111111111111111,0.6222222222222222,45
+cardiac,(a) phase zero-shot,egb,slice=mid;template=2,accuracy_exact_binomial,0.5666666666666667,0.45800574922202725,0.6708157151785421,90
+cardiac,(a) phase zero-shot,egb,slice=mid;template=2,macro_f1,0.5417156286721504,0.4668632432065037,0.6098929117797043,45
+cardiac,(a) phase zero-shot,egb,slice=mid;template=3,accuracy,0.5111111111111111,0.4777777777777778,0.5444444444444444,45
+cardiac,(a) phase zero-shot,egb,slice=mid;template=3,accuracy_exact_binomial,0.5111111111111111,0.40345813271554104,0.6180125137474135,90
+cardiac,(a) phase zero-shot,egb,slice=mid;template=3,macro_f1,0.5072175211548033,0.46284619213539074,0.5439377085650723,45
+cardiac,(a) phase zero-shot,egb,slice=mid;template=4,accuracy,0.5888888888888889,0.5333333333333333,0.6444444444444445,45
+cardiac,(a) phase zero-shot,egb,slice=mid;template=4,accuracy_exact_binomial,0.5888888888888889,0.48017790179835607,0.6915814158986147,90
+cardiac,(a) phase zero-shot,egb,slice=mid;template=4,macro_f1,0.5876160990712074,0.53125,0.6442687747035574,45
+cardiac,(a) phase zero-shot,egb,slice=mid;template=mean,accuracy,0.5644444444444445,0.5355555555555556,0.5955555555555555,45
+cardiac,(a) phase zero-shot,egb,slice=mid;template=mean,macro_f1,0.5503548005185486,0.5162662994459881,0.579057513080818,45
+cardiac,(a) phase zero-shot,egb,slice=mid;template=best,accuracy,0.5888888888888889,,,45
+cardiac,(a) phase zero-shot,egb,slice=mid;template=worst,accuracy,0.5111111111111111,,,45
+cardiac,(a) phase probe,egb,slice=mid;eval=leave_one_case_out,majority_baseline_accuracy,0.5,,,90
+cardiac,(a) phase probe,egb,slice=mid;eval=leave_one_case_out,accuracy,0.7444444444444445,0.6416140293253535,0.8305937306975197,90
+cardiac,(a) phase probe,egb,slice=mid;eval=leave_one_case_out,accuracy_case_bootstrap,0.7444444444444445,0.6666666666666666,0.8222222222222222,45
+cardiac,(a) phase probe,egb,slice=mid;eval=leave_one_case_out,balanced_accuracy,0.7444444444444445,0.6666666666666667,0.8222222222222222,45
+cardiac,(a) phase probe,egb,slice=mid;eval=leave_one_case_out,macro_f1,0.7444128904803062,0.6666666666666666,0.8214285714285714,45
+cardiac,(b) level zero-shot,egb,phase=ED,majority_baseline_accuracy,0.3333333333333333,,,45
+cardiac,(b) level zero-shot,egb,phase=ED;template=0,accuracy,0.5407407407407407,0.4962962962962963,0.5853703703703693,45
+cardiac,(b) level zero-shot,egb,phase=ED;template=0,accuracy_exact_binomial,0.5407407407407407,0.452886021860651,0.6267690554930487,135
+cardiac,(b) level zero-shot,egb,phase=ED;template=0,macro_f1,0.4535945341314469,0.4092346616065781,0.49525316455696206,45
+cardiac,(b) level zero-shot,egb,phase=ED;template=1,accuracy,0.5703703703703704,0.5259259259259259,0.6148148148148148,45
+cardiac,(b) level zero-shot,egb,phase=ED;template=1,accuracy_exact_binomial,0.5703703703703704,0.4823997179658068,0.6551852328742436,135
+cardiac,(b) level zero-shot,egb,phase=ED;template=1,macro_f1,0.47615853317681256,0.4405836308663727,0.5110438233264321,45
+cardiac,(b) level zero-shot,egb,phase=ED;template=2,accuracy,0.48148148148148145,0.42962962962962964,0.5261111111111101,45
+cardiac,(b) level zero-shot,egb,phase=ED;template=2,accuracy_exact_binomial,0.48148148148148145,0.39473650548047695,0.5690565277954918,135
+cardiac,(b) level zero-shot,egb,phase=ED;template=2,macro_f1,0.3962110076759758,0.33461047254150705,0.445488854630613,45
+cardiac,(b) level zero-shot,egb,phase=ED;template=3,accuracy,0.37777777777777777,0.3333333333333333,0.4222222222222222,45
+cardiac,(b) level zero-shot,egb,phase=ED;template=3,accuracy_exact_binomial,0.37777777777777777,0.2958158556675573,0.46522679595289873,135
+cardiac,(b) level zero-shot,egb,phase=ED;template=3,macro_f1,0.3044705479842618,0.24124767637425867,0.3633796952326546,45
+cardiac,(b) level zero-shot,egb,phase=ED;template=4,accuracy,0.5333333333333333,0.4888888888888889,0.5777777777777777,45
+cardiac,(b) level zero-shot,egb,phase=ED;template=4,accuracy_exact_binomial,0.5333333333333333,0.44555358493626857,0.6196188363079629,135
+cardiac,(b) level zero-shot,egb,phase=ED;template=4,macro_f1,0.44394376351838494,0.3969651554889471,0.4861329147043432,45
+cardiac,(b) level zero-shot,egb,phase=ED;template=mean,accuracy,0.5007407407407407,0.4651851851851852,0.5362962962962963,45
+cardiac,(b) level zero-shot,egb,phase=ED;template=mean,macro_f1,0.4148756772973764,0.37548691136031115,0.45065582254446546,45
+cardiac,(b) level zero-shot,egb,phase=ED;template=best,accuracy,0.5703703703703704,,,45
+cardiac,(b) level zero-shot,egb,phase=ED;template=worst,accuracy,0.37777777777777777,,,45
+cardiac,(b) level probe,egb,phase=ED;eval=leave_one_case_out,majority_baseline_accuracy,0.3333333333333333,,,135
+cardiac,(b) level probe,egb,phase=ED;eval=leave_one_case_out,accuracy,0.9333333333333333,0.8772185837061128,0.9690649129961465,135
+cardiac,(b) level probe,egb,phase=ED;eval=leave_one_case_out,accuracy_case_bootstrap,0.9333333333333333,0.8814814814814815,0.9703703703703703,45
+cardiac,(b) level probe,egb,phase=ED;eval=leave_one_case_out,balanced_accuracy,0.9333333333333332,0.8814814814814814,0.9703703703703704,45
+cardiac,(b) level probe,egb,phase=ED;eval=leave_one_case_out,macro_f1,0.933765492655215,0.8830724736928918,0.9705760316112563,45
+cardiac,(c) group4 probe (i) ED mid slice,egb,eval=leave_one_case_out,majority_baseline_accuracy,0.26666666666666666,,,45
+cardiac,(c) group4 probe (i) ED mid slice,egb,eval=leave_one_case_out,accuracy,0.4,0.25697589519263137,0.5566864875209978,45
+cardiac,(c) group4 probe (i) ED mid slice,egb,eval=leave_one_case_out,balanced_accuracy,0.3888888888888889,0.25,0.542619724025974,45
+cardiac,(c) group4 probe (i) ED mid slice,egb,eval=leave_one_case_out,macro_f1,0.38899868247694336,0.24328531758034935,0.5300097800848027,45
+cardiac,(c) group4 probe (ii) two phases,egb,eval=leave_one_case_out;input=multi_view,majority_baseline_accuracy,0.26666666666666666,,,45
+cardiac,(c) group4 probe (ii) two phases,egb,eval=leave_one_case_out;input=multi_view,accuracy,0.37777777777777777,0.23767824472779817,0.5345898873536272,45
+cardiac,(c) group4 probe (ii) two phases,egb,eval=leave_one_case_out;input=multi_view,balanced_accuracy,0.3680555555555556,0.22678089271839275,0.5131001984126984,45
+cardiac,(c) group4 probe (ii) two phases,egb,eval=leave_one_case_out;input=multi_view,macro_f1,0.37048016395842487,0.22414786843591192,0.5022805111701061,45
+cardiac,(c) group4 two phases vs one phase,egb,eval=leave_one_case_out,multi_view_right_one_phase_wrong,2,,,45
+cardiac,(c) group4 two phases vs one phase,egb,eval=leave_one_case_out,one_phase_right_multi_view_wrong,3,,,45
+cardiac,(c) group4 two phases vs one phase,egb,eval=leave_one_case_out,accuracy_difference_two_phase_minus_one_phase,-0.022222222222222254,,,45
+cardiac,(c) group4 two phases vs one phase,egb,eval=leave_one_case_out,sign_test_p_two_sided,1.0,,,5
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,egb,eval=leave_one_case_out,majority_baseline_accuracy,0.8,,,45
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,egb,eval=leave_one_case_out,accuracy,0.7777777777777778,0.6291124474005121,0.887954061122865,45
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,egb,eval=leave_one_case_out,balanced_accuracy,0.5277777777777778,0.44285714285714284,0.6666666666666666,45
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,egb,eval=leave_one_case_out,macro_f1,0.5192307692307693,0.4,0.691358024691358,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,egb,eval=leave_one_case_out;input=multi_view,majority_baseline_accuracy,0.8,,,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,egb,eval=leave_one_case_out;input=multi_view,accuracy,0.7555555555555555,0.6046290712401733,0.871177185396492,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,egb,eval=leave_one_case_out;input=multi_view,balanced_accuracy,0.5555555555555556,0.42105263157894735,0.7135716925351063,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,egb,eval=leave_one_case_out;input=multi_view,macro_f1,0.56,0.40789473684210525,0.72,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,egb,eval=leave_one_case_out,multi_view_right_one_phase_wrong,1,,,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,egb,eval=leave_one_case_out,one_phase_right_multi_view_wrong,2,,,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,egb,eval=leave_one_case_out,accuracy_difference_two_phase_minus_one_phase,-0.022222222222222254,,,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,egb,eval=leave_one_case_out,sign_test_p_two_sided,1.0,,,3
+cardiac,(c) group4 zero-shot (iii) ED mid slice,egb,exploratory,majority_baseline_accuracy,0.26666666666666666,,,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,egb,exploratory;template=0,accuracy,0.3111111111111111,0.17777777777777778,0.4444444444444444,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,egb,exploratory;template=0,accuracy_exact_binomial,0.3111111111111111,0.1816588039337222,0.4664910299121159,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,egb,exploratory;template=0,macro_f1,0.20454545454545453,0.1193390452876377,0.28439454064454067,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,egb,exploratory;template=1,accuracy,0.2,0.08888888888888889,0.3111111111111111,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,egb,exploratory;template=1,accuracy_exact_binomial,0.2,0.09575726969114266,0.3459582977949477,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,egb,exploratory;template=1,macro_f1,0.17274033437826541,0.06817410530645825,0.26558501683501684,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,egb,exploratory;template=2,accuracy,0.3111111111111111,0.17777777777777778,0.4444444444444444,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,egb,exploratory;template=2,accuracy_exact_binomial,0.3111111111111111,0.1816588039337222,0.4664910299121159,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,egb,exploratory;template=2,macro_f1,0.2153846153846154,0.13127517162471397,0.2933637204560899,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,egb,exploratory;template=3,accuracy,0.3111111111111111,0.17777777777777778,0.4444444444444444,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,egb,exploratory;template=3,accuracy_exact_binomial,0.3111111111111111,0.1816588039337222,0.4664910299121159,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,egb,exploratory;template=3,macro_f1,0.2303030303030303,0.12,0.3374648268398268,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,egb,exploratory;template=4,accuracy,0.26666666666666666,0.13333333333333333,0.4,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,egb,exploratory;template=4,accuracy_exact_binomial,0.26666666666666666,0.1460407158381299,0.4194467047420177,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,egb,exploratory;template=4,macro_f1,0.10526315789473684,0.058823529411764705,0.14285714285714285,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,egb,exploratory;template=mean,accuracy,0.27999999999999997,0.18222222222222223,0.3822222222222222,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,egb,exploratory;template=mean,macro_f1,0.18564731850122046,0.12180590908089371,0.23939029951526797,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,egb,exploratory;template=best,accuracy,0.3111111111111111,,,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,egb,exploratory;template=worst,accuracy,0.2,,,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,egb,exploratory,majority_baseline_accuracy,0.8,,,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,egb,exploratory;template=0,accuracy,0.6888888888888889,0.5335089700878841,0.8183411960662779,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,egb,exploratory;template=1,accuracy,0.4888888888888889,0.3370337483927935,0.6422596143299697,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,egb,exploratory;template=2,accuracy,0.6888888888888889,0.5335089700878841,0.8183411960662779,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,egb,exploratory;template=3,accuracy,0.7333333333333333,0.5805532952579824,0.8539592841618702,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,egb,exploratory;template=4,accuracy,0.8,0.6540417022050523,0.9042427303088574,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,egb,exploratory;template=mean,accuracy,0.68,,,45
+cardiac,(a) phase zero-shot,eg2,slice=mid,majority_baseline_accuracy,0.5,,,45
+cardiac,(a) phase zero-shot,eg2,slice=mid;template=0,accuracy,0.5,0.5,0.5,45
+cardiac,(a) phase zero-shot,eg2,slice=mid;template=0,accuracy_exact_binomial,0.5,0.3926979989485729,0.6073020010514272,90
+cardiac,(a) phase zero-shot,eg2,slice=mid;template=0,macro_f1,0.3333333333333333,0.3333333333333333,0.3333333333333333,45
+cardiac,(a) phase zero-shot,eg2,slice=mid;template=1,accuracy,0.5,0.5,0.5,45
+cardiac,(a) phase zero-shot,eg2,slice=mid;template=1,accuracy_exact_binomial,0.5,0.3926979989485729,0.6073020010514272,90
+cardiac,(a) phase zero-shot,eg2,slice=mid;template=1,macro_f1,0.3333333333333333,0.3333333333333333,0.3333333333333333,45
+cardiac,(a) phase zero-shot,eg2,slice=mid;template=2,accuracy,0.5,0.5,0.5,45
+cardiac,(a) phase zero-shot,eg2,slice=mid;template=2,accuracy_exact_binomial,0.5,0.3926979989485729,0.6073020010514272,90
+cardiac,(a) phase zero-shot,eg2,slice=mid;template=2,macro_f1,0.3333333333333333,0.3333333333333333,0.3333333333333333,45
+cardiac,(a) phase zero-shot,eg2,slice=mid;template=3,accuracy,0.5111111111111111,0.5,0.5333333333333333,45
+cardiac,(a) phase zero-shot,eg2,slice=mid;template=3,accuracy_exact_binomial,0.5111111111111111,0.40345813271554104,0.6180125137474135,90
+cardiac,(a) phase zero-shot,eg2,slice=mid;template=3,macro_f1,0.3575600259571707,0.3333333333333333,0.4034090909090909,45
+cardiac,(a) phase zero-shot,eg2,slice=mid;template=4,accuracy,0.5,0.5,0.5,45
+cardiac,(a) phase zero-shot,eg2,slice=mid;template=4,accuracy_exact_binomial,0.5,0.3926979989485729,0.6073020010514272,90
+cardiac,(a) phase zero-shot,eg2,slice=mid;template=4,macro_f1,0.3333333333333333,0.3333333333333333,0.3333333333333333,45
+cardiac,(a) phase zero-shot,eg2,slice=mid;template=mean,accuracy,0.5022222222222222,0.5,0.5066666666666666,45
+cardiac,(a) phase zero-shot,eg2,slice=mid;template=mean,macro_f1,0.3381786718581008,0.3333333333333333,0.3473484848484848,45
+cardiac,(a) phase zero-shot,eg2,slice=mid;template=best,accuracy,0.5111111111111111,,,45
+cardiac,(a) phase zero-shot,eg2,slice=mid;template=worst,accuracy,0.5,,,45
+cardiac,(a) phase probe,eg2,slice=mid;eval=leave_one_case_out,majority_baseline_accuracy,0.5,,,90
+cardiac,(a) phase probe,eg2,slice=mid;eval=leave_one_case_out,accuracy,0.6555555555555556,0.547960001665883,0.7525957145918787,90
+cardiac,(a) phase probe,eg2,slice=mid;eval=leave_one_case_out,accuracy_case_bootstrap,0.6555555555555556,0.5888888888888889,0.7222222222222222,45
+cardiac,(a) phase probe,eg2,slice=mid;eval=leave_one_case_out,balanced_accuracy,0.6555555555555556,0.5888888888888889,0.7222222222222222,45
+cardiac,(a) phase probe,eg2,slice=mid;eval=leave_one_case_out,macro_f1,0.6555130262995432,0.5876160990712074,0.7221879244351155,45
+cardiac,(b) level zero-shot,eg2,phase=ED,majority_baseline_accuracy,0.3333333333333333,,,45
+cardiac,(b) level zero-shot,eg2,phase=ED;template=0,accuracy,0.3333333333333333,0.3111111111111111,0.35555555555555557,45
+cardiac,(b) level zero-shot,eg2,phase=ED;template=0,accuracy_exact_binomial,0.3333333333333333,0.25459710237127997,0.41956323991793026,135
+cardiac,(b) level zero-shot,eg2,phase=ED;template=0,macro_f1,0.17897840465375725,0.15819209039548024,0.21115819209039546,45
+cardiac,(b) level zero-shot,eg2,phase=ED;template=1,accuracy,0.3111111111111111,0.2518518518518518,0.37037037037037035,45
+cardiac,(b) level zero-shot,eg2,phase=ED;template=1,accuracy_exact_binomial,0.3111111111111111,0.23427798249907175,0.3964454808937803,135
+cardiac,(b) level zero-shot,eg2,phase=ED;template=1,macro_f1,0.30676643403602183,0.24429574668530724,0.36516839474837537,45
+cardiac,(b) level zero-shot,eg2,phase=ED;template=2,accuracy,0.34814814814814815,0.31851851851851853,0.37777777777777777,45
+cardiac,(b) level zero-shot,eg2,phase=ED;template=2,accuracy_exact_binomial,0.34814814814814815,0.26825294387506815,0.43486705087326244,135
+cardiac,(b) level zero-shot,eg2,phase=ED;template=2,macro_f1,0.21357001972386588,0.17153717627401838,0.26024955436720143,45
+cardiac,(b) level zero-shot,eg2,phase=ED;template=3,accuracy,0.4,0.34074074074074073,0.45925925925925926,45
+cardiac,(b) level zero-shot,eg2,phase=ED;template=3,accuracy_exact_binomial,0.4,0.31669930447536127,0.4877876781797033,135
+cardiac,(b) level zero-shot,eg2,phase=ED;template=3,macro_f1,0.3384259259259259,0.28472067663699147,0.38997531711315053,45
+cardiac,(b) level zero-shot,eg2,phase=ED;template=4,accuracy,0.32592592592592595,0.3111111111111111,0.3333333333333333,45
+cardiac,(b) level zero-shot,eg2,phase=ED;template=4,accuracy_exact_binomial,0.32592592592592595,0.24780172708997442,0.4118792839587665,135
+cardiac,(b) level zero-shot,eg2,phase=ED;template=4,macro_f1,0.16387337057728119,0.15819209039548024,0.16666666666666666,45
+cardiac,(b) level zero-shot,eg2,phase=ED;template=mean,accuracy,0.3437037037037037,0.31407407407407406,0.37037037037037035,45
+cardiac,(b) level zero-shot,eg2,phase=ED;template=mean,macro_f1,0.24032283098337043,0.21156216255990937,0.2671476922184708,45
+cardiac,(b) level zero-shot,eg2,phase=ED;template=best,accuracy,0.4,,,45
+cardiac,(b) level zero-shot,eg2,phase=ED;template=worst,accuracy,0.3111111111111111,,,45
+cardiac,(b) level probe,eg2,phase=ED;eval=leave_one_case_out,majority_baseline_accuracy,0.3333333333333333,,,135
+cardiac,(b) level probe,eg2,phase=ED;eval=leave_one_case_out,accuracy,0.9259259259259259,0.8679940648777711,0.963908348694033,135
+cardiac,(b) level probe,eg2,phase=ED;eval=leave_one_case_out,accuracy_case_bootstrap,0.9259259259259259,0.8888888888888888,0.9629629629629629,45
+cardiac,(b) level probe,eg2,phase=ED;eval=leave_one_case_out,balanced_accuracy,0.925925925925926,0.8888888888888888,0.9629629629629629,45
+cardiac,(b) level probe,eg2,phase=ED;eval=leave_one_case_out,macro_f1,0.9261766602192134,0.8872119084205057,0.963035336264452,45
+cardiac,(c) group4 probe (i) ED mid slice,eg2,eval=leave_one_case_out,majority_baseline_accuracy,0.26666666666666666,,,45
+cardiac,(c) group4 probe (i) ED mid slice,eg2,eval=leave_one_case_out,accuracy,0.35555555555555557,0.2186840107355858,0.5121989948518539,45
+cardiac,(c) group4 probe (i) ED mid slice,eg2,eval=leave_one_case_out,balanced_accuracy,0.3472222222222222,0.21178639069264069,0.4991998106060606,45
+cardiac,(c) group4 probe (i) ED mid slice,eg2,eval=leave_one_case_out,macro_f1,0.34578005115089516,0.20787515812776725,0.4835952380952379,45
+cardiac,(c) group4 probe (ii) two phases,eg2,eval=leave_one_case_out;input=multi_view,majority_baseline_accuracy,0.26666666666666666,,,45
+cardiac,(c) group4 probe (ii) two phases,eg2,eval=leave_one_case_out;input=multi_view,accuracy,0.3111111111111111,0.1816588039337222,0.4664910299121159,45
+cardiac,(c) group4 probe (ii) two phases,eg2,eval=leave_one_case_out;input=multi_view,balanced_accuracy,0.3055555555555556,0.17020890567765568,0.450761853036669,45
+cardiac,(c) group4 probe (ii) two phases,eg2,eval=leave_one_case_out;input=multi_view,macro_f1,0.30513833992094863,0.16634888016466964,0.43334765928515917,45
+cardiac,(c) group4 two phases vs one phase,eg2,eval=leave_one_case_out,multi_view_right_one_phase_wrong,2,,,45
+cardiac,(c) group4 two phases vs one phase,eg2,eval=leave_one_case_out,one_phase_right_multi_view_wrong,4,,,45
+cardiac,(c) group4 two phases vs one phase,eg2,eval=leave_one_case_out,accuracy_difference_two_phase_minus_one_phase,-0.04444444444444445,,,45
+cardiac,(c) group4 two phases vs one phase,eg2,eval=leave_one_case_out,sign_test_p_two_sided,0.6875,,,6
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,eg2,eval=leave_one_case_out,majority_baseline_accuracy,0.8,,,45
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,eg2,eval=leave_one_case_out,accuracy,0.6888888888888889,0.5335089700878841,0.8183411960662779,45
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,eg2,eval=leave_one_case_out,balanced_accuracy,0.4722222222222222,0.3690460275019099,0.6125,45
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,eg2,eval=leave_one_case_out,macro_f1,0.46790540540540543,0.36619718309859156,0.6153846153846154,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,eg2,eval=leave_one_case_out;input=multi_view,majority_baseline_accuracy,0.8,,,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,eg2,eval=leave_one_case_out;input=multi_view,accuracy,0.6444444444444445,0.487801005148146,0.7813159892644141,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,eg2,eval=leave_one_case_out;input=multi_view,balanced_accuracy,0.4444444444444444,0.33323170731707313,0.5909589987714985,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,eg2,eval=leave_one_case_out;input=multi_view,macro_f1,0.4444444444444444,0.34782608695652173,0.5833333333333334,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,eg2,eval=leave_one_case_out,multi_view_right_one_phase_wrong,3,,,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,eg2,eval=leave_one_case_out,one_phase_right_multi_view_wrong,5,,,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,eg2,eval=leave_one_case_out,accuracy_difference_two_phase_minus_one_phase,-0.0444444444444444,,,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,eg2,eval=leave_one_case_out,sign_test_p_two_sided,0.7265625,,,8
+cardiac,(c) group4 zero-shot (iii) ED mid slice,eg2,exploratory,majority_baseline_accuracy,0.26666666666666666,,,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,eg2,exploratory;template=0,accuracy,0.28888888888888886,0.15555555555555556,0.4222222222222222,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,eg2,exploratory;template=0,accuracy_exact_binomial,0.28888888888888886,0.16366256044568112,0.4431452770852318,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,eg2,exploratory;template=0,macro_f1,0.1448051948051948,0.07547169811320754,0.22727593733949664,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,eg2,exploratory;template=1,accuracy,0.28888888888888886,0.15555555555555556,0.4222222222222222,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,eg2,exploratory;template=1,accuracy_exact_binomial,0.28888888888888886,0.16366256044568112,0.4431452770852318,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,eg2,exploratory;template=1,macro_f1,0.1931918656056587,0.11161924119241193,0.2679578754578754,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,eg2,exploratory;template=2,accuracy,0.3111111111111111,0.17777777777777778,0.4444444444444444,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,eg2,exploratory;template=2,accuracy_exact_binomial,0.3111111111111111,0.1816588039337222,0.4664910299121159,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,eg2,exploratory;template=2,macro_f1,0.2563845050215208,0.13917949090205187,0.36792287959958814,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,eg2,exploratory;template=3,accuracy,0.3111111111111111,0.17777777777777778,0.4444444444444444,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,eg2,exploratory;template=3,accuracy_exact_binomial,0.3111111111111111,0.1816588039337222,0.4664910299121159,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,eg2,exploratory;template=3,macro_f1,0.22861510666388715,0.12382435742059285,0.3307748538011696,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,eg2,exploratory;template=4,accuracy,0.28888888888888886,0.15555555555555556,0.4222222222222222,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,eg2,exploratory;template=4,accuracy_exact_binomial,0.28888888888888886,0.16366256044568112,0.4431452770852318,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,eg2,exploratory;template=4,macro_f1,0.15277777777777776,0.0784313725490196,0.24078095259675517,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,eg2,exploratory;template=mean,accuracy,0.2977777777777778,0.20444444444444443,0.4,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,eg2,exploratory;template=mean,macro_f1,0.19515488997480784,0.134004596858367,0.24944122802820412,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,eg2,exploratory;template=best,accuracy,0.3111111111111111,,,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,eg2,exploratory;template=worst,accuracy,0.28888888888888886,,,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,eg2,exploratory,majority_baseline_accuracy,0.8,,,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,eg2,exploratory;template=0,accuracy,0.8,0.6540417022050523,0.9042427303088574,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,eg2,exploratory;template=1,accuracy,0.7777777777777778,0.6291124474005121,0.887954061122865,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,eg2,exploratory;template=2,accuracy,0.7333333333333333,0.5805532952579824,0.8539592841618702,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,eg2,exploratory;template=3,accuracy,0.8,0.6540417022050523,0.9042427303088574,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,eg2,exploratory;template=4,accuracy,0.7777777777777778,0.6291124474005121,0.887954061122865,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,eg2,exploratory;template=mean,accuracy,0.7777777777777779,,,45
+cardiac,(a) phase zero-shot,medsiglip,slice=mid,majority_baseline_accuracy,0.5,,,45
+cardiac,(a) phase zero-shot,medsiglip,slice=mid;template=0,accuracy,0.4777777777777778,0.4444444444444444,0.5,45
+cardiac,(a) phase zero-shot,medsiglip,slice=mid;template=0,accuracy_exact_binomial,0.4777777777777778,0.37132666499780564,0.5857321102683417,90
+cardiac,(a) phase zero-shot,medsiglip,slice=mid;template=0,macro_f1,0.39666238767650835,0.3448224632298321,0.4423491379310345,45
+cardiac,(a) phase zero-shot,medsiglip,slice=mid;template=1,accuracy,0.5222222222222223,0.4777777777777778,0.5666666666666667,45
+cardiac,(a) phase zero-shot,medsiglip,slice=mid;template=1,accuracy_exact_binomial,0.5222222222222223,0.41426788973165823,0.6286733350021944,90
+cardiac,(a) phase zero-shot,medsiglip,slice=mid;template=1,macro_f1,0.44801026957637996,0.3780048076923077,0.5232095939551683,45
+cardiac,(a) phase zero-shot,medsiglip,slice=mid;template=2,accuracy,0.5111111111111111,0.5,0.5333333333333333,45
+cardiac,(a) phase zero-shot,medsiglip,slice=mid;template=2,accuracy_exact_binomial,0.5111111111111111,0.40345813271554104,0.6180125137474135,90
+cardiac,(a) phase zero-shot,medsiglip,slice=mid;template=2,macro_f1,0.375,0.3333333333333333,0.4370909090909091,45
+cardiac,(a) phase zero-shot,medsiglip,slice=mid;template=3,accuracy,0.5222222222222223,0.45555555555555555,0.5888888888888889,45
+cardiac,(a) phase zero-shot,medsiglip,slice=mid;template=3,accuracy_exact_binomial,0.5222222222222223,0.41426788973165823,0.6286733350021944,90
+cardiac,(a) phase zero-shot,medsiglip,slice=mid;template=3,macro_f1,0.5173961840628507,0.44393887351389405,0.5863867842504037,45
+cardiac,(a) phase zero-shot,medsiglip,slice=mid;template=4,accuracy,0.5,0.43333333333333335,0.5555555555555556,45
+cardiac,(a) phase zero-shot,medsiglip,slice=mid;template=4,accuracy_exact_binomial,0.5,0.3926979989485729,0.6073020010514272,90
+cardiac,(a) phase zero-shot,medsiglip,slice=mid;template=4,macro_f1,0.4857142857142857,0.41558441558441556,0.5475113122171945,45
+cardiac,(a) phase zero-shot,medsiglip,slice=mid;template=mean,accuracy,0.5066666666666666,0.4822222222222222,0.5311111111111111,45
+cardiac,(a) phase zero-shot,medsiglip,slice=mid;template=mean,macro_f1,0.4445566254060049,0.40823277500129973,0.47937256462992495,45
+cardiac,(a) phase zero-shot,medsiglip,slice=mid;template=best,accuracy,0.5222222222222223,,,45
+cardiac,(a) phase zero-shot,medsiglip,slice=mid;template=worst,accuracy,0.4777777777777778,,,45
+cardiac,(a) phase probe,medsiglip,slice=mid;eval=leave_one_case_out,majority_baseline_accuracy,0.5,,,90
+cardiac,(a) phase probe,medsiglip,slice=mid;eval=leave_one_case_out,accuracy,0.7111111111111111,0.6060123634676717,0.8018405979690263,90
+cardiac,(a) phase probe,medsiglip,slice=mid;eval=leave_one_case_out,accuracy_case_bootstrap,0.7111111111111111,0.6444444444444445,0.7777777777777778,45
+cardiac,(a) phase probe,medsiglip,slice=mid;eval=leave_one_case_out,balanced_accuracy,0.7111111111111111,0.6444444444444444,0.7777777777777778,45
+cardiac,(a) phase probe,medsiglip,slice=mid;eval=leave_one_case_out,macro_f1,0.7111111111111111,0.64,0.7777777777777778,45
+cardiac,(b) level zero-shot,medsiglip,phase=ED,majority_baseline_accuracy,0.3333333333333333,,,45
+cardiac,(b) level zero-shot,medsiglip,phase=ED;template=0,accuracy,0.31851851851851853,0.28888888888888886,0.34814814814814815,45
+cardiac,(b) level zero-shot,medsiglip,phase=ED;template=0,accuracy_exact_binomial,0.31851851851851853,0.24102855013898888,0.4041734923876704,135
+cardiac,(b) level zero-shot,medsiglip,phase=ED;template=0,macro_f1,0.19120785317968414,0.17105263157894737,0.21781874039938556,45
+cardiac,(b) level zero-shot,medsiglip,phase=ED;template=1,accuracy,0.5555555555555556,0.5111111111111111,0.6,45
+cardiac,(b) level zero-shot,medsiglip,phase=ED;template=1,accuracy_exact_binomial,0.5555555555555556,0.4676059281370073,0.6410142604183295,135
+cardiac,(b) level zero-shot,medsiglip,phase=ED;template=1,macro_f1,0.44289561222873436,0.4071837253655435,0.4803138615901388,45
+cardiac,(b) level zero-shot,medsiglip,phase=ED;template=2,accuracy,0.5777777777777777,0.5333333333333333,0.6148148148148148,45
+cardiac,(b) level zero-shot,medsiglip,phase=ED;template=2,accuracy_exact_binomial,0.5777777777777777,0.4898245575284419,0.6622426121815541,135
+cardiac,(b) level zero-shot,medsiglip,phase=ED;template=2,macro_f1,0.48321678321678324,0.4466702945222934,0.5134461258184208,45
+cardiac,(b) level zero-shot,medsiglip,phase=ED;template=3,accuracy,0.4,0.34055555555555556,0.45944444444444343,45
+cardiac,(b) level zero-shot,medsiglip,phase=ED;template=3,accuracy_exact_binomial,0.4,0.31669930447536127,0.4877876781797033,135
+cardiac,(b) level zero-shot,medsiglip,phase=ED;template=3,macro_f1,0.4049575751935099,0.3345489844683393,0.4693972146947047,45
+cardiac,(b) level zero-shot,medsiglip,phase=ED;template=4,accuracy,0.43703703703703706,0.362962962962963,0.5111111111111111,45
+cardiac,(b) level zero-shot,medsiglip,phase=ED;template=4,accuracy_exact_binomial,0.43703703703703706,0.3518909237006817,0.5250064567831341,135
+cardiac,(b) level zero-shot,medsiglip,phase=ED;template=4,macro_f1,0.45537727065628647,0.37761031670200074,0.5254251363030932,45
+cardiac,(b) level zero-shot,medsiglip,phase=ED;template=mean,accuracy,0.45777777777777773,0.4296296296296297,0.48740740740740734,45
+cardiac,(b) level zero-shot,medsiglip,phase=ED;template=mean,macro_f1,0.39553101889499964,0.3671452308978153,0.422444906923669,45
+cardiac,(b) level zero-shot,medsiglip,phase=ED;template=best,accuracy,0.5777777777777777,,,45
+cardiac,(b) level zero-shot,medsiglip,phase=ED;template=worst,accuracy,0.31851851851851853,,,45
+cardiac,(b) level probe,medsiglip,phase=ED;eval=leave_one_case_out,majority_baseline_accuracy,0.3333333333333333,,,135
+cardiac,(b) level probe,medsiglip,phase=ED;eval=leave_one_case_out,accuracy,0.9629629629629629,0.915685422235369,0.9878666682525634,135
+cardiac,(b) level probe,medsiglip,phase=ED;eval=leave_one_case_out,accuracy_case_bootstrap,0.9629629629629629,0.9333333333333333,0.9925925925925926,45
+cardiac,(b) level probe,medsiglip,phase=ED;eval=leave_one_case_out,balanced_accuracy,0.9629629629629629,0.9333333333333332,0.9925925925925926,45
+cardiac,(b) level probe,medsiglip,phase=ED;eval=leave_one_case_out,macro_f1,0.9627955897618818,0.9320401972714769,0.9925916779849363,45
+cardiac,(c) group4 probe (i) ED mid slice,medsiglip,eval=leave_one_case_out,majority_baseline_accuracy,0.26666666666666666,,,45
+cardiac,(c) group4 probe (i) ED mid slice,medsiglip,eval=leave_one_case_out,accuracy,0.4222222222222222,0.27656702824611973,0.5784967155118717,45
+cardiac,(c) group4 probe (i) ED mid slice,medsiglip,eval=leave_one_case_out,balanced_accuracy,0.4097222222222222,0.27674708104395607,0.5389717023172905,45
+cardiac,(c) group4 probe (i) ED mid slice,medsiglip,eval=leave_one_case_out,macro_f1,0.4006895881895882,0.267504169542213,0.5219585969274426,45
+cardiac,(c) group4 probe (ii) two phases,medsiglip,eval=leave_one_case_out;input=concatenation,majority_baseline_accuracy,0.26666666666666666,,,45
+cardiac,(c) group4 probe (ii) two phases,medsiglip,eval=leave_one_case_out;input=concatenation,accuracy,0.4444444444444444,0.2964439238658582,0.6000265035963213,45
+cardiac,(c) group4 probe (ii) two phases,medsiglip,eval=leave_one_case_out;input=concatenation,balanced_accuracy,0.4375,0.2906775210084034,0.5822027191558441,45
+cardiac,(c) group4 probe (ii) two phases,medsiglip,eval=leave_one_case_out;input=concatenation,macro_f1,0.43688811188811183,0.28962294725202337,0.5708442029364471,45
+cardiac,(c) group4 two phases vs one phase,medsiglip,eval=leave_one_case_out,multi_view_right_one_phase_wrong,3,,,45
+cardiac,(c) group4 two phases vs one phase,medsiglip,eval=leave_one_case_out,one_phase_right_multi_view_wrong,2,,,45
+cardiac,(c) group4 two phases vs one phase,medsiglip,eval=leave_one_case_out,accuracy_difference_two_phase_minus_one_phase,0.0222222222222222,,,45
+cardiac,(c) group4 two phases vs one phase,medsiglip,eval=leave_one_case_out,sign_test_p_two_sided,1.0,,,5
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,medsiglip,eval=leave_one_case_out,majority_baseline_accuracy,0.8,,,45
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,medsiglip,eval=leave_one_case_out,accuracy,0.7333333333333333,0.5805532952579824,0.8539592841618702,45
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,medsiglip,eval=leave_one_case_out,balanced_accuracy,0.5416666666666667,0.4078717870257038,0.69953125,45
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,medsiglip,eval=leave_one_case_out,macro_f1,0.5439189189189189,0.4,0.6991978609625669,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,medsiglip,eval=leave_one_case_out;input=concatenation,majority_baseline_accuracy,0.8,,,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,medsiglip,eval=leave_one_case_out;input=concatenation,accuracy,0.7777777777777778,0.6291124474005121,0.887954061122865,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,medsiglip,eval=leave_one_case_out;input=concatenation,balanced_accuracy,0.5694444444444444,0.43902439024390244,0.7273051948051946,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,medsiglip,eval=leave_one_case_out;input=concatenation,macro_f1,0.5770676691729324,0.4155844155844156,0.7410817031070196,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,medsiglip,eval=leave_one_case_out,multi_view_right_one_phase_wrong,2,,,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,medsiglip,eval=leave_one_case_out,one_phase_right_multi_view_wrong,0,,,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,medsiglip,eval=leave_one_case_out,accuracy_difference_two_phase_minus_one_phase,0.04444444444444451,,,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,medsiglip,eval=leave_one_case_out,sign_test_p_two_sided,0.5,,,2
+cardiac,(c) group4 zero-shot (iii) ED mid slice,medsiglip,exploratory,majority_baseline_accuracy,0.26666666666666666,,,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,medsiglip,exploratory;template=0,accuracy,0.26666666666666666,0.13333333333333333,0.4,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,medsiglip,exploratory;template=0,accuracy_exact_binomial,0.26666666666666666,0.1460407158381299,0.4194467047420177,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,medsiglip,exploratory;template=0,macro_f1,0.10526315789473684,0.058823529411764705,0.14285714285714285,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,medsiglip,exploratory;template=1,accuracy,0.26666666666666666,0.13333333333333333,0.4,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,medsiglip,exploratory;template=1,accuracy_exact_binomial,0.26666666666666666,0.1460407158381299,0.4194467047420177,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,medsiglip,exploratory;template=1,macro_f1,0.1693121693121693,0.08991713339539426,0.24350934153565731,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,medsiglip,exploratory;template=2,accuracy,0.2,0.08888888888888889,0.3333333333333333,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,medsiglip,exploratory;template=2,accuracy_exact_binomial,0.2,0.09575726969114266,0.3459582977949477,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,medsiglip,exploratory;template=2,macro_f1,0.11414565826330532,0.05,0.1939492086860507,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,medsiglip,exploratory;template=3,accuracy,0.26666666666666666,0.13333333333333333,0.4,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,medsiglip,exploratory;template=3,accuracy_exact_binomial,0.26666666666666666,0.1460407158381299,0.4194467047420177,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,medsiglip,exploratory;template=3,macro_f1,0.10526315789473684,0.058823529411764705,0.14285714285714285,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,medsiglip,exploratory;template=4,accuracy,0.26666666666666666,0.13333333333333333,0.4,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,medsiglip,exploratory;template=4,accuracy_exact_binomial,0.26666666666666666,0.1460407158381299,0.4194467047420177,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,medsiglip,exploratory;template=4,macro_f1,0.10714285714285714,0.0625,0.14516129032258066,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,medsiglip,exploratory;template=mean,accuracy,0.2533333333333333,0.16444444444444445,0.34222222222222226,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,medsiglip,exploratory;template=mean,macro_f1,0.12022540010156109,0.08251022203387649,0.15167962694121478,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,medsiglip,exploratory;template=best,accuracy,0.26666666666666666,,,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,medsiglip,exploratory;template=worst,accuracy,0.2,,,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,medsiglip,exploratory,majority_baseline_accuracy,0.8,,,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,medsiglip,exploratory;template=0,accuracy,0.8,0.6540417022050523,0.9042427303088574,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,medsiglip,exploratory;template=1,accuracy,0.8,0.6540417022050523,0.9042427303088574,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,medsiglip,exploratory;template=2,accuracy,0.2222222222222222,0.11204593887713502,0.37088755259948797,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,medsiglip,exploratory;template=3,accuracy,0.8,0.6540417022050523,0.9042427303088574,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,medsiglip,exploratory;template=4,accuracy,0.8,0.6540417022050523,0.9042427303088574,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,medsiglip,exploratory;template=mean,accuracy,0.6844444444444445,,,45
+cardiac,(a) phase zero-shot,siglip2,slice=mid,majority_baseline_accuracy,0.5,,,45
+cardiac,(a) phase zero-shot,siglip2,slice=mid;template=0,accuracy,0.5,0.5,0.5,45
+cardiac,(a) phase zero-shot,siglip2,slice=mid;template=0,accuracy_exact_binomial,0.5,0.3926979989485729,0.6073020010514272,90
+cardiac,(a) phase zero-shot,siglip2,slice=mid;template=0,macro_f1,0.3333333333333333,0.3333333333333333,0.3333333333333333,45
+cardiac,(a) phase zero-shot,siglip2,slice=mid;template=1,accuracy,0.5,0.5,0.5,45
+cardiac,(a) phase zero-shot,siglip2,slice=mid;template=1,accuracy_exact_binomial,0.5,0.3926979989485729,0.6073020010514272,90
+cardiac,(a) phase zero-shot,siglip2,slice=mid;template=1,macro_f1,0.3333333333333333,0.3333333333333333,0.3333333333333333,45
+cardiac,(a) phase zero-shot,siglip2,slice=mid;template=2,accuracy,0.4666666666666667,0.4111111111111111,0.5222222222222223,45
+cardiac,(a) phase zero-shot,siglip2,slice=mid;template=2,accuracy_exact_binomial,0.4666666666666667,0.36071567861279163,0.5748726552550839,90
+cardiac,(a) phase zero-shot,siglip2,slice=mid;template=2,macro_f1,0.46640316205533594,0.40928792569659445,0.5221632300283986,45
+cardiac,(a) phase zero-shot,siglip2,slice=mid;template=3,accuracy,0.5,0.5,0.5,45
+cardiac,(a) phase zero-shot,siglip2,slice=mid;template=3,accuracy_exact_binomial,0.5,0.3926979989485729,0.6073020010514272,90
+cardiac,(a) phase zero-shot,siglip2,slice=mid;template=3,macro_f1,0.35210366341385374,0.3333333333333333,0.38440492476060195,45
+cardiac,(a) phase zero-shot,siglip2,slice=mid;template=4,accuracy,0.5,0.5,0.5,45
+cardiac,(a) phase zero-shot,siglip2,slice=mid;template=4,accuracy_exact_binomial,0.5,0.3926979989485729,0.6073020010514272,90
+cardiac,(a) phase zero-shot,siglip2,slice=mid;template=4,macro_f1,0.3333333333333333,0.3333333333333333,0.3333333333333333,45
+cardiac,(a) phase zero-shot,siglip2,slice=mid;template=mean,accuracy,0.49333333333333335,0.4822222222222222,0.5044444444444445,45
+cardiac,(a) phase zero-shot,siglip2,slice=mid;template=mean,macro_f1,0.3637013650938379,0.3501906184922089,0.37690467294189817,45
+cardiac,(a) phase zero-shot,siglip2,slice=mid;template=best,accuracy,0.5,,,45
+cardiac,(a) phase zero-shot,siglip2,slice=mid;template=worst,accuracy,0.4666666666666667,,,45
+cardiac,(a) phase probe,siglip2,slice=mid;eval=leave_one_case_out,majority_baseline_accuracy,0.5,,,90
+cardiac,(a) phase probe,siglip2,slice=mid;eval=leave_one_case_out,accuracy,0.7111111111111111,0.6060123634676717,0.8018405979690263,90
+cardiac,(a) phase probe,siglip2,slice=mid;eval=leave_one_case_out,accuracy_case_bootstrap,0.7111111111111111,0.6444444444444445,0.7888888888888889,45
+cardiac,(a) phase probe,siglip2,slice=mid;eval=leave_one_case_out,balanced_accuracy,0.7111111111111111,0.6444444444444444,0.7888888888888889,45
+cardiac,(a) phase probe,siglip2,slice=mid;eval=leave_one_case_out,macro_f1,0.7111111111111111,0.6415724240915879,0.7876040243448019,45
+cardiac,(b) level zero-shot,siglip2,phase=ED,majority_baseline_accuracy,0.3333333333333333,,,45
+cardiac,(b) level zero-shot,siglip2,phase=ED;template=0,accuracy,0.43703703703703706,0.3851851851851852,0.4888888888888889,45
+cardiac,(b) level zero-shot,siglip2,phase=ED;template=0,accuracy_exact_binomial,0.43703703703703706,0.3518909237006817,0.5250064567831341,135
+cardiac,(b) level zero-shot,siglip2,phase=ED;template=0,macro_f1,0.3478178006479893,0.28323603049066526,0.40444444444444444,45
+cardiac,(b) level zero-shot,siglip2,phase=ED;template=1,accuracy,0.34814814814814815,0.2962962962962963,0.4,45
+cardiac,(b) level zero-shot,siglip2,phase=ED;template=1,accuracy_exact_binomial,0.34814814814814815,0.26825294387506815,0.43486705087326244,135
+cardiac,(b) level zero-shot,siglip2,phase=ED;template=1,macro_f1,0.244824016563147,0.1898477847927968,0.30081155268828974,45
+cardiac,(b) level zero-shot,siglip2,phase=ED;template=2,accuracy,0.5111111111111111,0.45925925925925926,0.562962962962963,45
+cardiac,(b) level zero-shot,siglip2,phase=ED;template=2,accuracy_exact_binomial,0.5111111111111111,0.423665724319308,0.5980584670023557,135
+cardiac,(b) level zero-shot,siglip2,phase=ED;template=2,macro_f1,0.4100131752305665,0.3651789804998178,0.45398798171525434,45
+cardiac,(b) level zero-shot,siglip2,phase=ED;template=3,accuracy,0.3333333333333333,0.3333333333333333,0.3333333333333333,45
+cardiac,(b) level zero-shot,siglip2,phase=ED;template=3,accuracy_exact_binomial,0.3333333333333333,0.25459710237127997,0.41956323991793026,135
+cardiac,(b) level zero-shot,siglip2,phase=ED;template=3,macro_f1,0.16666666666666666,0.16666666666666666,0.16666666666666666,45
+cardiac,(b) level zero-shot,siglip2,phase=ED;template=4,accuracy,0.4148148148148148,0.362962962962963,0.4666666666666667,45
+cardiac,(b) level zero-shot,siglip2,phase=ED;template=4,accuracy_exact_binomial,0.4148148148148148,0.3307189176406901,0.5027318194348991,135
+cardiac,(b) level zero-shot,siglip2,phase=ED;template=4,macro_f1,0.3345265795596921,0.28443010752688175,0.38238573021181715,45
+cardiac,(b) level zero-shot,siglip2,phase=ED;template=mean,accuracy,0.40888888888888886,0.3792592592592593,0.437037037037037,45
+cardiac,(b) level zero-shot,siglip2,phase=ED;template=mean,macro_f1,0.3007696477336123,0.2728097078630168,0.3282571395276326,45
+cardiac,(b) level zero-shot,siglip2,phase=ED;template=best,accuracy,0.5111111111111111,,,45
+cardiac,(b) level zero-shot,siglip2,phase=ED;template=worst,accuracy,0.3333333333333333,,,45
+cardiac,(b) level probe,siglip2,phase=ED;eval=leave_one_case_out,majority_baseline_accuracy,0.3333333333333333,,,135
+cardiac,(b) level probe,siglip2,phase=ED;eval=leave_one_case_out,accuracy,0.9481481481481482,0.8960836623896012,0.9789015126372593,135
+cardiac,(b) level probe,siglip2,phase=ED;eval=leave_one_case_out,accuracy_case_bootstrap,0.9481481481481482,0.9111111111111111,0.9777777777777777,45
+cardiac,(b) level probe,siglip2,phase=ED;eval=leave_one_case_out,balanced_accuracy,0.9481481481481482,0.9111111111111111,0.9777777777777779,45
+cardiac,(b) level probe,siglip2,phase=ED;eval=leave_one_case_out,macro_f1,0.9480621750284671,0.9105513350580078,0.9779262359001395,45
+cardiac,(c) group4 probe (i) ED mid slice,siglip2,eval=leave_one_case_out,majority_baseline_accuracy,0.26666666666666666,,,45
+cardiac,(c) group4 probe (i) ED mid slice,siglip2,eval=leave_one_case_out,accuracy,0.4666666666666667,0.3166008229974236,0.6212799839125356,45
+cardiac,(c) group4 probe (i) ED mid slice,siglip2,eval=leave_one_case_out,balanced_accuracy,0.45833333333333337,0.30560049325674327,0.6024489746364745,45
+cardiac,(c) group4 probe (i) ED mid slice,siglip2,eval=leave_one_case_out,macro_f1,0.4634259259259259,0.30193511651392085,0.5995941558441558,45
+cardiac,(c) group4 probe (ii) two phases,siglip2,eval=leave_one_case_out;input=concatenation,majority_baseline_accuracy,0.26666666666666666,,,45
+cardiac,(c) group4 probe (ii) two phases,siglip2,eval=leave_one_case_out;input=concatenation,accuracy,0.3111111111111111,0.1816588039337222,0.4664910299121159,45
+cardiac,(c) group4 probe (ii) two phases,siglip2,eval=leave_one_case_out;input=concatenation,balanced_accuracy,0.3055555555555556,0.1685405954339778,0.4571519886363636,45
+cardiac,(c) group4 probe (ii) two phases,siglip2,eval=leave_one_case_out;input=concatenation,macro_f1,0.3063235294117647,0.16619571877664108,0.438322728516694,45
+cardiac,(c) group4 two phases vs one phase,siglip2,eval=leave_one_case_out,multi_view_right_one_phase_wrong,2,,,45
+cardiac,(c) group4 two phases vs one phase,siglip2,eval=leave_one_case_out,one_phase_right_multi_view_wrong,9,,,45
+cardiac,(c) group4 two phases vs one phase,siglip2,eval=leave_one_case_out,accuracy_difference_two_phase_minus_one_phase,-0.15555555555555556,,,45
+cardiac,(c) group4 two phases vs one phase,siglip2,eval=leave_one_case_out,sign_test_p_two_sided,0.0654296875,,,11
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,siglip2,eval=leave_one_case_out,majority_baseline_accuracy,0.8,,,45
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,siglip2,eval=leave_one_case_out,accuracy,0.7777777777777778,0.6291124474005121,0.887954061122865,45
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,siglip2,eval=leave_one_case_out,balanced_accuracy,0.5694444444444444,0.43902439024390244,0.725609756097561,45
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,siglip2,eval=leave_one_case_out,macro_f1,0.5770676691729324,0.4155844155844156,0.7461724415793715,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,siglip2,eval=leave_one_case_out;input=concatenation,majority_baseline_accuracy,0.8,,,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,siglip2,eval=leave_one_case_out;input=concatenation,accuracy,0.7555555555555555,0.6046290712401733,0.871177185396492,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,siglip2,eval=leave_one_case_out;input=concatenation,balanced_accuracy,0.5138888888888888,0.42105263157894735,0.65,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,siglip2,eval=leave_one_case_out;input=concatenation,macro_f1,0.5054945054945055,0.3918918918918919,0.6625000000000001,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,siglip2,eval=leave_one_case_out,multi_view_right_one_phase_wrong,1,,,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,siglip2,eval=leave_one_case_out,one_phase_right_multi_view_wrong,2,,,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,siglip2,eval=leave_one_case_out,accuracy_difference_two_phase_minus_one_phase,-0.022222222222222254,,,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,siglip2,eval=leave_one_case_out,sign_test_p_two_sided,1.0,,,3
+cardiac,(c) group4 zero-shot (iii) ED mid slice,siglip2,exploratory,majority_baseline_accuracy,0.26666666666666666,,,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,siglip2,exploratory;template=0,accuracy,0.2,0.08888888888888889,0.3111111111111111,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,siglip2,exploratory;template=0,accuracy_exact_binomial,0.2,0.09575726969114266,0.3459582977949477,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,siglip2,exploratory;template=0,macro_f1,0.13225806451612904,0.06350203035547863,0.198292621377923,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,siglip2,exploratory;template=1,accuracy,0.24444444444444444,0.13333333333333333,0.37777777777777777,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,siglip2,exploratory;template=1,accuracy_exact_binomial,0.24444444444444444,0.12882281460350803,0.3953709287598267,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,siglip2,exploratory;template=1,macro_f1,0.1645220588235294,0.08865908432338453,0.23450793708146644,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,siglip2,exploratory;template=2,accuracy,0.17777777777777778,0.08888888888888889,0.28888888888888886,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,siglip2,exploratory;template=2,accuracy_exact_binomial,0.17777777777777778,0.08001795745730611,0.3205342433933702,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,siglip2,exploratory;template=2,macro_f1,0.1064102564102564,0.05128205128205128,0.1639194139194139,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,siglip2,exploratory;template=3,accuracy,0.2222222222222222,0.1111111111111111,0.35555555555555557,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,siglip2,exploratory;template=3,accuracy_exact_binomial,0.2222222222222222,0.11204593887713502,0.37088755259948797,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,siglip2,exploratory;template=3,macro_f1,0.18306084159742694,0.08055190058479532,0.2856385579658606,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,siglip2,exploratory;template=4,accuracy,0.24444444444444444,0.13333333333333333,0.3561111111111081,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,siglip2,exploratory;template=4,accuracy_exact_binomial,0.24444444444444444,0.12882281460350803,0.3953709287598267,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,siglip2,exploratory;template=4,macro_f1,0.1,0.058823529411764705,0.13709677419354838,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,siglip2,exploratory;template=mean,accuracy,0.21777777777777776,0.14666666666666667,0.28888888888888886,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,siglip2,exploratory;template=mean,macro_f1,0.13725024426946836,0.09494738665934704,0.17568054436333277,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,siglip2,exploratory;template=best,accuracy,0.24444444444444444,,,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,siglip2,exploratory;template=worst,accuracy,0.17777777777777778,,,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,siglip2,exploratory,majority_baseline_accuracy,0.8,,,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,siglip2,exploratory;template=0,accuracy,0.5333333333333333,0.3787200160874645,0.6833991770025765,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,siglip2,exploratory;template=1,accuracy,0.6,0.4433135124790022,0.7430241048073687,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,siglip2,exploratory;template=2,accuracy,0.8,0.6540417022050523,0.9042427303088574,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,siglip2,exploratory;template=3,accuracy,0.35555555555555557,0.2186840107355858,0.5121989948518539,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,siglip2,exploratory;template=4,accuracy,0.7555555555555555,0.6046290712401733,0.871177185396492,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,siglip2,exploratory;template=mean,accuracy,0.6088888888888888,,,45
+cardiac,(a) phase zero-shot,untrained_all,slice=mid,majority_baseline_accuracy,0.5,,,45
+cardiac,(a) phase zero-shot,untrained_all,slice=mid;template=0,accuracy,0.5,0.5,0.5,45
+cardiac,(a) phase zero-shot,untrained_all,slice=mid;template=0,accuracy_exact_binomial,0.5,0.3926979989485729,0.6073020010514272,90
+cardiac,(a) phase zero-shot,untrained_all,slice=mid;template=0,macro_f1,0.3333333333333333,0.3333333333333333,0.3333333333333333,45
+cardiac,(a) phase zero-shot,untrained_all,slice=mid;template=1,accuracy,0.5,0.4666666666666667,0.5333333333333333,45
+cardiac,(a) phase zero-shot,untrained_all,slice=mid;template=1,accuracy_exact_binomial,0.5,0.3926979989485729,0.6073020010514272,90
+cardiac,(a) phase zero-shot,untrained_all,slice=mid;template=1,macro_f1,0.39830634378249885,0.3410188502882069,0.4579072699257599,45
+cardiac,(a) phase zero-shot,untrained_all,slice=mid;template=2,accuracy,0.5,0.5,0.5,45
+cardiac,(a) phase zero-shot,untrained_all,slice=mid;template=2,accuracy_exact_binomial,0.5,0.3926979989485729,0.6073020010514272,90
+cardiac,(a) phase zero-shot,untrained_all,slice=mid;template=2,macro_f1,0.3333333333333333,0.3333333333333333,0.3333333333333333,45
+cardiac,(a) phase zero-shot,untrained_all,slice=mid;template=3,accuracy,0.5,0.5,0.5,45
+cardiac,(a) phase zero-shot,untrained_all,slice=mid;template=3,accuracy_exact_binomial,0.5,0.3926979989485729,0.6073020010514272,90
+cardiac,(a) phase zero-shot,untrained_all,slice=mid;template=3,macro_f1,0.3333333333333333,0.3333333333333333,0.3333333333333333,45
+cardiac,(a) phase zero-shot,untrained_all,slice=mid;template=4,accuracy,0.5,0.5,0.5,45
+cardiac,(a) phase zero-shot,untrained_all,slice=mid;template=4,accuracy_exact_binomial,0.5,0.3926979989485729,0.6073020010514272,90
+cardiac,(a) phase zero-shot,untrained_all,slice=mid;template=4,macro_f1,0.3333333333333333,0.3333333333333333,0.3333333333333333,45
+cardiac,(a) phase zero-shot,untrained_all,slice=mid;template=mean,accuracy,0.5,0.49333333333333335,0.5066666666666666,45
+cardiac,(a) phase zero-shot,untrained_all,slice=mid;template=mean,macro_f1,0.3463279354231664,0.334870436724308,0.3582481206518186,45
+cardiac,(a) phase zero-shot,untrained_all,slice=mid;template=best,accuracy,0.5,,,45
+cardiac,(a) phase zero-shot,untrained_all,slice=mid;template=worst,accuracy,0.5,,,45
+cardiac,(a) phase probe,untrained_all,slice=mid;eval=leave_one_case_out,majority_baseline_accuracy,0.5,,,90
+cardiac,(a) phase probe,untrained_all,slice=mid;eval=leave_one_case_out,accuracy,0.5333333333333333,0.4251273447449161,0.6392843213872084,90
+cardiac,(a) phase probe,untrained_all,slice=mid;eval=leave_one_case_out,accuracy_case_bootstrap,0.5333333333333333,0.5,0.5777777777777777,45
+cardiac,(a) phase probe,untrained_all,slice=mid;eval=leave_one_case_out,balanced_accuracy,0.5333333333333333,0.5,0.5777777777777777,45
+cardiac,(a) phase probe,untrained_all,slice=mid;eval=leave_one_case_out,macro_f1,0.5324096981692232,0.4969568997640045,0.5769421078673924,45
+cardiac,(b) level zero-shot,untrained_all,phase=ED,majority_baseline_accuracy,0.3333333333333333,,,45
+cardiac,(b) level zero-shot,untrained_all,phase=ED;template=0,accuracy,0.32592592592592595,0.3111111111111111,0.3333333333333333,45
+cardiac,(b) level zero-shot,untrained_all,phase=ED;template=0,accuracy_exact_binomial,0.32592592592592595,0.24780172708997442,0.4118792839587665,135
+cardiac,(b) level zero-shot,untrained_all,phase=ED;template=0,macro_f1,0.1647940074906367,0.15819209039548024,0.1685823754789272,45
+cardiac,(b) level zero-shot,untrained_all,phase=ED;template=1,accuracy,0.3333333333333333,0.3333333333333333,0.3333333333333333,45
+cardiac,(b) level zero-shot,untrained_all,phase=ED;template=1,accuracy_exact_binomial,0.3333333333333333,0.25459710237127997,0.41956323991793026,135
+cardiac,(b) level zero-shot,untrained_all,phase=ED;template=1,macro_f1,0.16666666666666666,0.16666666666666666,0.16666666666666666,45
+cardiac,(b) level zero-shot,untrained_all,phase=ED;template=2,accuracy,0.3333333333333333,0.3333333333333333,0.3333333333333333,45
+cardiac,(b) level zero-shot,untrained_all,phase=ED;template=2,accuracy_exact_binomial,0.3333333333333333,0.25459710237127997,0.41956323991793026,135
+cardiac,(b) level zero-shot,untrained_all,phase=ED;template=2,macro_f1,0.16666666666666666,0.16666666666666666,0.16666666666666666,45
+cardiac,(b) level zero-shot,untrained_all,phase=ED;template=3,accuracy,0.3333333333333333,0.3333333333333333,0.3333333333333333,45
+cardiac,(b) level zero-shot,untrained_all,phase=ED;template=3,accuracy_exact_binomial,0.3333333333333333,0.25459710237127997,0.41956323991793026,135
+cardiac,(b) level zero-shot,untrained_all,phase=ED;template=3,macro_f1,0.16666666666666666,0.16666666666666666,0.16666666666666666,45
+cardiac,(b) level zero-shot,untrained_all,phase=ED;template=4,accuracy,0.3333333333333333,0.2962962962962963,0.37037037037037035,45
+cardiac,(b) level zero-shot,untrained_all,phase=ED;template=4,accuracy_exact_binomial,0.3333333333333333,0.25459710237127997,0.41956323991793026,135
+cardiac,(b) level zero-shot,untrained_all,phase=ED;template=4,macro_f1,0.20948203842940685,0.16760651353177203,0.25816340130614424,45
+cardiac,(b) level zero-shot,untrained_all,phase=ED;template=mean,accuracy,0.3318518518518518,0.32592592592592584,0.3378148148148146,45
+cardiac,(b) level zero-shot,untrained_all,phase=ED;template=mean,macro_f1,0.1748552091840087,0.16680465958533605,0.18360845707120635,45
+cardiac,(b) level zero-shot,untrained_all,phase=ED;template=best,accuracy,0.3333333333333333,,,45
+cardiac,(b) level zero-shot,untrained_all,phase=ED;template=worst,accuracy,0.32592592592592595,,,45
+cardiac,(b) level probe,untrained_all,phase=ED;eval=leave_one_case_out,majority_baseline_accuracy,0.3333333333333333,,,135
+cardiac,(b) level probe,untrained_all,phase=ED;eval=leave_one_case_out,accuracy,0.6592592592592592,0.5727742820370143,0.7385857066496864,135
+cardiac,(b) level probe,untrained_all,phase=ED;eval=leave_one_case_out,accuracy_case_bootstrap,0.6592592592592592,0.562962962962963,0.7481481481481481,45
+cardiac,(b) level probe,untrained_all,phase=ED;eval=leave_one_case_out,balanced_accuracy,0.6592592592592593,0.562962962962963,0.7481481481481481,45
+cardiac,(b) level probe,untrained_all,phase=ED;eval=leave_one_case_out,macro_f1,0.6582689628451069,0.5643879316427473,0.746885168710868,45
+cardiac,(c) group4 probe (i) ED mid slice,untrained_all,eval=leave_one_case_out,majority_baseline_accuracy,0.26666666666666666,,,45
+cardiac,(c) group4 probe (i) ED mid slice,untrained_all,eval=leave_one_case_out,accuracy,0.3333333333333333,0.20000568801069493,0.48950363785836143,45
+cardiac,(c) group4 probe (i) ED mid slice,untrained_all,eval=leave_one_case_out,balanced_accuracy,0.3194444444444444,0.19026920995670996,0.4530797404188947,45
+cardiac,(c) group4 probe (i) ED mid slice,untrained_all,eval=leave_one_case_out,macro_f1,0.31015873015873013,0.17484659665991903,0.43162715088957504,45
+cardiac,(c) group4 probe (ii) two phases,untrained_all,eval=leave_one_case_out;input=multi_view,majority_baseline_accuracy,0.26666666666666666,,,45
+cardiac,(c) group4 probe (ii) two phases,untrained_all,eval=leave_one_case_out;input=multi_view,accuracy,0.37777777777777777,0.23767824472779817,0.5345898873536272,45
+cardiac,(c) group4 probe (ii) two phases,untrained_all,eval=leave_one_case_out;input=multi_view,balanced_accuracy,0.3541666666666667,0.23625992063492066,0.48260957792207787,45
+cardiac,(c) group4 probe (ii) two phases,untrained_all,eval=leave_one_case_out;input=multi_view,macro_f1,0.3384259259259259,0.218833850931677,0.44785863095238093,45
+cardiac,(c) group4 two phases vs one phase,untrained_all,eval=leave_one_case_out,multi_view_right_one_phase_wrong,6,,,45
+cardiac,(c) group4 two phases vs one phase,untrained_all,eval=leave_one_case_out,one_phase_right_multi_view_wrong,4,,,45
+cardiac,(c) group4 two phases vs one phase,untrained_all,eval=leave_one_case_out,accuracy_difference_two_phase_minus_one_phase,0.04444444444444445,,,45
+cardiac,(c) group4 two phases vs one phase,untrained_all,eval=leave_one_case_out,sign_test_p_two_sided,0.75390625,,,10
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,untrained_all,eval=leave_one_case_out,majority_baseline_accuracy,0.8,,,45
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,untrained_all,eval=leave_one_case_out,accuracy,0.7111111111111111,0.5568547229147682,0.8363374395543188,45
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,untrained_all,eval=leave_one_case_out,balanced_accuracy,0.4444444444444444,0.38571428571428573,0.4868421052631579,45
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,untrained_all,eval=leave_one_case_out,macro_f1,0.4155844155844156,0.36619718309859156,0.4578313253012048,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,untrained_all,eval=leave_one_case_out;input=multi_view,majority_baseline_accuracy,0.8,,,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,untrained_all,eval=leave_one_case_out;input=multi_view,accuracy,0.7333333333333333,0.5805532952579824,0.8539592841618702,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,untrained_all,eval=leave_one_case_out;input=multi_view,balanced_accuracy,0.4583333333333333,0.40789473684210525,0.5,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,untrained_all,eval=leave_one_case_out;input=multi_view,macro_f1,0.4230769230769231,0.375,0.4642857142857143,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,untrained_all,eval=leave_one_case_out,multi_view_right_one_phase_wrong,3,,,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,untrained_all,eval=leave_one_case_out,one_phase_right_multi_view_wrong,2,,,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,untrained_all,eval=leave_one_case_out,accuracy_difference_two_phase_minus_one_phase,0.022222222222222143,,,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,untrained_all,eval=leave_one_case_out,sign_test_p_two_sided,1.0,,,5
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_all,exploratory,majority_baseline_accuracy,0.26666666666666666,,,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_all,exploratory;template=0,accuracy,0.3111111111111111,0.17777777777777778,0.4666666666666667,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_all,exploratory;template=0,accuracy_exact_binomial,0.3111111111111111,0.1816588039337222,0.4664910299121159,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_all,exploratory;template=0,macro_f1,0.2324074074074074,0.13165273423894117,0.3316227202812568,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_all,exploratory;template=1,accuracy,0.17777777777777778,0.06666666666666667,0.28888888888888886,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_all,exploratory;template=1,accuracy_exact_binomial,0.17777777777777778,0.08001795745730611,0.3205342433933702,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_all,exploratory;template=1,macro_f1,0.07547169811320754,0.03125,0.11206896551724138,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_all,exploratory;template=2,accuracy,0.26666666666666666,0.15555555555555556,0.4,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_all,exploratory;template=2,accuracy_exact_binomial,0.26666666666666666,0.1460407158381299,0.4194467047420177,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_all,exploratory;template=2,macro_f1,0.1520408163265306,0.07841503267973857,0.22650724637681152,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_all,exploratory;template=3,accuracy,0.26666666666666666,0.15555555555555556,0.4,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_all,exploratory;template=3,accuracy_exact_binomial,0.26666666666666666,0.1460407158381299,0.4194467047420177,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_all,exploratory;template=3,macro_f1,0.10526315789473684,0.0673076923076923,0.14285714285714285,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_all,exploratory;template=4,accuracy,0.2,0.08888888888888889,0.3111111111111111,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_all,exploratory;template=4,accuracy_exact_binomial,0.2,0.09575726969114266,0.3459582977949477,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_all,exploratory;template=4,macro_f1,0.08333333333333333,0.04081632653061224,0.11864406779661017,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_all,exploratory;template=mean,accuracy,0.2444444444444444,0.19111111111111112,0.2977777777777778,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_all,exploratory;template=mean,macro_f1,0.12970328261504316,0.09950513195168771,0.15510026178252043,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_all,exploratory;template=best,accuracy,0.3111111111111111,,,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_all,exploratory;template=worst,accuracy,0.17777777777777778,,,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,untrained_all,exploratory,majority_baseline_accuracy,0.8,,,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,untrained_all,exploratory;template=0,accuracy,0.7111111111111111,0.5568547229147682,0.8363374395543188,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,untrained_all,exploratory;template=1,accuracy,0.17777777777777778,0.08001795745730611,0.3205342433933702,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,untrained_all,exploratory;template=2,accuracy,0.8,0.6540417022050523,0.9042427303088574,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,untrained_all,exploratory;template=3,accuracy,0.8,0.6540417022050523,0.9042427303088574,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,untrained_all,exploratory;template=4,accuracy,0.2,0.09575726969114266,0.3459582977949477,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,untrained_all,exploratory;template=mean,accuracy,0.5377777777777778,,,45
+cardiac,(a) phase zero-shot,untrained_vision,slice=mid,majority_baseline_accuracy,0.5,,,45
+cardiac,(a) phase zero-shot,untrained_vision,slice=mid;template=0,accuracy,0.5,0.5,0.5,45
+cardiac,(a) phase zero-shot,untrained_vision,slice=mid;template=0,accuracy_exact_binomial,0.5,0.3926979989485729,0.6073020010514272,90
+cardiac,(a) phase zero-shot,untrained_vision,slice=mid;template=0,macro_f1,0.3333333333333333,0.3333333333333333,0.3333333333333333,45
+cardiac,(a) phase zero-shot,untrained_vision,slice=mid;template=1,accuracy,0.5,0.5,0.5,45
+cardiac,(a) phase zero-shot,untrained_vision,slice=mid;template=1,accuracy_exact_binomial,0.5,0.3926979989485729,0.6073020010514272,90
+cardiac,(a) phase zero-shot,untrained_vision,slice=mid;template=1,macro_f1,0.3333333333333333,0.3333333333333333,0.3333333333333333,45
+cardiac,(a) phase zero-shot,untrained_vision,slice=mid;template=2,accuracy,0.5,0.5,0.5,45
+cardiac,(a) phase zero-shot,untrained_vision,slice=mid;template=2,accuracy_exact_binomial,0.5,0.3926979989485729,0.6073020010514272,90
+cardiac,(a) phase zero-shot,untrained_vision,slice=mid;template=2,macro_f1,0.3333333333333333,0.3333333333333333,0.3333333333333333,45
+cardiac,(a) phase zero-shot,untrained_vision,slice=mid;template=3,accuracy,0.5,0.5,0.5,45
+cardiac,(a) phase zero-shot,untrained_vision,slice=mid;template=3,accuracy_exact_binomial,0.5,0.3926979989485729,0.6073020010514272,90
+cardiac,(a) phase zero-shot,untrained_vision,slice=mid;template=3,macro_f1,0.3333333333333333,0.3333333333333333,0.3333333333333333,45
+cardiac,(a) phase zero-shot,untrained_vision,slice=mid;template=4,accuracy,0.5,0.5,0.5,45
+cardiac,(a) phase zero-shot,untrained_vision,slice=mid;template=4,accuracy_exact_binomial,0.5,0.3926979989485729,0.6073020010514272,90
+cardiac,(a) phase zero-shot,untrained_vision,slice=mid;template=4,macro_f1,0.3333333333333333,0.3333333333333333,0.3333333333333333,45
+cardiac,(a) phase zero-shot,untrained_vision,slice=mid;template=mean,accuracy,0.5,0.5,0.5,45
+cardiac,(a) phase zero-shot,untrained_vision,slice=mid;template=mean,macro_f1,0.3333333333333333,0.3333333333333333,0.3333333333333333,45
+cardiac,(a) phase zero-shot,untrained_vision,slice=mid;template=best,accuracy,0.5,,,45
+cardiac,(a) phase zero-shot,untrained_vision,slice=mid;template=worst,accuracy,0.5,,,45
+cardiac,(a) phase probe,untrained_vision,slice=mid;eval=leave_one_case_out,majority_baseline_accuracy,0.5,,,90
+cardiac,(a) phase probe,untrained_vision,slice=mid;eval=leave_one_case_out,accuracy,0.5777777777777777,0.4690662259765838,0.6812244179559581,90
+cardiac,(a) phase probe,untrained_vision,slice=mid;eval=leave_one_case_out,accuracy_case_bootstrap,0.5777777777777777,0.5333333333333333,0.6333333333333333,45
+cardiac,(a) phase probe,untrained_vision,slice=mid;eval=leave_one_case_out,balanced_accuracy,0.5777777777777777,0.5333333333333333,0.6333333333333333,45
+cardiac,(a) phase probe,untrained_vision,slice=mid;eval=leave_one_case_out,macro_f1,0.5769421078673924,0.5248868778280543,0.6329254727474972,45
+cardiac,(b) level zero-shot,untrained_vision,phase=ED,majority_baseline_accuracy,0.3333333333333333,,,45
+cardiac,(b) level zero-shot,untrained_vision,phase=ED;template=0,accuracy,0.32592592592592595,0.3111111111111111,0.3333333333333333,45
+cardiac,(b) level zero-shot,untrained_vision,phase=ED;template=0,accuracy_exact_binomial,0.32592592592592595,0.24780172708997442,0.4118792839587665,135
+cardiac,(b) level zero-shot,untrained_vision,phase=ED;template=0,macro_f1,0.16387337057728119,0.15819209039548024,0.16666666666666666,45
+cardiac,(b) level zero-shot,untrained_vision,phase=ED;template=1,accuracy,0.3037037037037037,0.25925925925925924,0.34814814814814815,45
+cardiac,(b) level zero-shot,untrained_vision,phase=ED;template=1,accuracy_exact_binomial,0.3037037037037037,0.22755046557805692,0.3886948366690395,135
+cardiac,(b) level zero-shot,untrained_vision,phase=ED;template=1,macro_f1,0.19459141681363903,0.15383013461282155,0.24013869269834862,45
+cardiac,(b) level zero-shot,untrained_vision,phase=ED;template=2,accuracy,0.34814814814814815,0.3111111111111111,0.3851851851851852,45
+cardiac,(b) level zero-shot,untrained_vision,phase=ED;template=2,accuracy_exact_binomial,0.34814814814814815,0.26825294387506815,0.43486705087326244,135
+cardiac,(b) level zero-shot,untrained_vision,phase=ED;template=2,macro_f1,0.23224043715846995,0.18554522400676246,0.27883799648256774,45
+cardiac,(b) level zero-shot,untrained_vision,phase=ED;template=3,accuracy,0.3333333333333333,0.3333333333333333,0.3333333333333333,45
+cardiac,(b) level zero-shot,untrained_vision,phase=ED;template=3,accuracy_exact_binomial,0.3333333333333333,0.25459710237127997,0.41956323991793026,135
+cardiac,(b) level zero-shot,untrained_vision,phase=ED;template=3,macro_f1,0.16666666666666666,0.16666666666666666,0.16666666666666666,45
+cardiac,(b) level zero-shot,untrained_vision,phase=ED;template=4,accuracy,0.3037037037037037,0.26666666666666666,0.3333333333333333,45
+cardiac,(b) level zero-shot,untrained_vision,phase=ED;template=4,accuracy_exact_binomial,0.3037037037037037,0.22755046557805692,0.3886948366690395,135
+cardiac,(b) level zero-shot,untrained_vision,phase=ED;template=4,macro_f1,0.17042606516290726,0.14858322177599284,0.20252128136060393,45
+cardiac,(b) level zero-shot,untrained_vision,phase=ED;template=mean,accuracy,0.32296296296296295,0.3051851851851851,0.3407407407407407,45
+cardiac,(b) level zero-shot,untrained_vision,phase=ED;template=mean,macro_f1,0.18555959127579283,0.17017955353996408,0.20210891925182925,45
+cardiac,(b) level zero-shot,untrained_vision,phase=ED;template=best,accuracy,0.34814814814814815,,,45
+cardiac,(b) level zero-shot,untrained_vision,phase=ED;template=worst,accuracy,0.3037037037037037,,,45
+cardiac,(b) level probe,untrained_vision,phase=ED;eval=leave_one_case_out,majority_baseline_accuracy,0.3333333333333333,,,135
+cardiac,(b) level probe,untrained_vision,phase=ED;eval=leave_one_case_out,accuracy,0.7185185185185186,0.6346974937103464,0.792488859775329,135
+cardiac,(b) level probe,untrained_vision,phase=ED;eval=leave_one_case_out,accuracy_case_bootstrap,0.7185185185185186,0.6444444444444445,0.7851851851851852,45
+cardiac,(b) level probe,untrained_vision,phase=ED;eval=leave_one_case_out,balanced_accuracy,0.7185185185185184,0.6444444444444445,0.7851851851851852,45
+cardiac,(b) level probe,untrained_vision,phase=ED;eval=leave_one_case_out,macro_f1,0.7185311838462791,0.6481648629488225,0.7864526044428068,45
+cardiac,(c) group4 probe (i) ED mid slice,untrained_vision,eval=leave_one_case_out,majority_baseline_accuracy,0.26666666666666666,,,45
+cardiac,(c) group4 probe (i) ED mid slice,untrained_vision,eval=leave_one_case_out,accuracy,0.37777777777777777,0.23767824472779817,0.5345898873536272,45
+cardiac,(c) group4 probe (i) ED mid slice,untrained_vision,eval=leave_one_case_out,balanced_accuracy,0.3611111111111111,0.2260824699197861,0.504897186147186,45
+cardiac,(c) group4 probe (i) ED mid slice,untrained_vision,eval=leave_one_case_out,macro_f1,0.3549679487179487,0.2170382970307823,0.4816751893939394,45
+cardiac,(c) group4 probe (ii) two phases,untrained_vision,eval=leave_one_case_out;input=multi_view,majority_baseline_accuracy,0.26666666666666666,,,45
+cardiac,(c) group4 probe (ii) two phases,untrained_vision,eval=leave_one_case_out;input=multi_view,accuracy,0.28888888888888886,0.16366256044568112,0.4431452770852318,45
+cardiac,(c) group4 probe (ii) two phases,untrained_vision,eval=leave_one_case_out;input=multi_view,balanced_accuracy,0.2708333333333333,0.1499330357142857,0.39235053141303117,45
+cardiac,(c) group4 probe (ii) two phases,untrained_vision,eval=leave_one_case_out;input=multi_view,macro_f1,0.2588522588522588,0.13981720559845562,0.3639404921915001,45
+cardiac,(c) group4 two phases vs one phase,untrained_vision,eval=leave_one_case_out,multi_view_right_one_phase_wrong,1,,,45
+cardiac,(c) group4 two phases vs one phase,untrained_vision,eval=leave_one_case_out,one_phase_right_multi_view_wrong,5,,,45
+cardiac,(c) group4 two phases vs one phase,untrained_vision,eval=leave_one_case_out,accuracy_difference_two_phase_minus_one_phase,-0.0888888888888889,,,45
+cardiac,(c) group4 two phases vs one phase,untrained_vision,eval=leave_one_case_out,sign_test_p_two_sided,0.21875,,,6
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,untrained_vision,eval=leave_one_case_out,majority_baseline_accuracy,0.8,,,45
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,untrained_vision,eval=leave_one_case_out,accuracy,0.7555555555555555,0.6046290712401733,0.871177185396492,45
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,untrained_vision,eval=leave_one_case_out,balanced_accuracy,0.4722222222222222,0.4305555555555556,0.5,45
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,untrained_vision,eval=leave_one_case_out,macro_f1,0.43037974683544306,0.3835616438356164,0.4642857142857143,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,untrained_vision,eval=leave_one_case_out;input=multi_view,majority_baseline_accuracy,0.8,,,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,untrained_vision,eval=leave_one_case_out;input=multi_view,accuracy,0.6666666666666666,0.5104963621416385,0.799994311989305,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,untrained_vision,eval=leave_one_case_out;input=multi_view,balanced_accuracy,0.4166666666666667,0.35294117647058826,0.4722222222222222,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,untrained_vision,eval=leave_one_case_out;input=multi_view,macro_f1,0.4,0.34782608695652173,0.4444444444444444,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,untrained_vision,eval=leave_one_case_out,multi_view_right_one_phase_wrong,1,,,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,untrained_vision,eval=leave_one_case_out,one_phase_right_multi_view_wrong,5,,,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,untrained_vision,eval=leave_one_case_out,accuracy_difference_two_phase_minus_one_phase,-0.0888888888888889,,,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,untrained_vision,eval=leave_one_case_out,sign_test_p_two_sided,0.21875,,,6
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_vision,exploratory,majority_baseline_accuracy,0.26666666666666666,,,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_vision,exploratory;template=0,accuracy,0.2,0.08888888888888889,0.3333333333333333,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_vision,exploratory;template=0,accuracy_exact_binomial,0.2,0.09575726969114266,0.3459582977949477,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_vision,exploratory;template=0,macro_f1,0.1126984126984127,0.04878048780487805,0.1791958450046685,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_vision,exploratory;template=1,accuracy,0.26666666666666666,0.13333333333333333,0.4,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_vision,exploratory;template=1,accuracy_exact_binomial,0.26666666666666666,0.1460407158381299,0.4194467047420177,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_vision,exploratory;template=1,macro_f1,0.10526315789473684,0.058823529411764705,0.14285714285714285,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_vision,exploratory;template=2,accuracy,0.13333333333333333,0.044444444444444446,0.24444444444444444,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_vision,exploratory;template=2,accuracy_exact_binomial,0.13333333333333333,0.05054237591332621,0.26792495409344785,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_vision,exploratory;template=2,macro_f1,0.07692307692307693,0.02702702702702703,0.12195121951219512,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_vision,exploratory;template=3,accuracy,0.26666666666666666,0.13333333333333333,0.4,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_vision,exploratory;template=3,accuracy_exact_binomial,0.26666666666666666,0.1460407158381299,0.4194467047420177,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_vision,exploratory;template=3,macro_f1,0.10909090909090909,0.0625,0.14754098360655737,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_vision,exploratory;template=4,accuracy,0.26666666666666666,0.13333333333333333,0.4,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_vision,exploratory;template=4,accuracy_exact_binomial,0.26666666666666666,0.1460407158381299,0.4194467047420177,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_vision,exploratory;template=4,macro_f1,0.10714285714285714,0.061224489795918366,0.14516129032258066,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_vision,exploratory;template=mean,accuracy,0.22666666666666666,0.12,0.34222222222222226,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_vision,exploratory;template=mean,macro_f1,0.10222368274999853,0.06090545602264064,0.13850318121535854,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_vision,exploratory;template=best,accuracy,0.26666666666666666,,,45
+cardiac,(c) group4 zero-shot (iii) ED mid slice,untrained_vision,exploratory;template=worst,accuracy,0.13333333333333333,,,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,untrained_vision,exploratory,majority_baseline_accuracy,0.8,,,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,untrained_vision,exploratory;template=0,accuracy,0.7333333333333333,0.5805532952579824,0.8539592841618702,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,untrained_vision,exploratory;template=1,accuracy,0.8,0.6540417022050523,0.9042427303088574,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,untrained_vision,exploratory;template=2,accuracy,0.8,0.6540417022050523,0.9042427303088574,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,untrained_vision,exploratory;template=3,accuracy,0.7777777777777778,0.6291124474005121,0.887954061122865,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,untrained_vision,exploratory;template=4,accuracy,0.8,0.6540417022050523,0.9042427303088574,45
+cardiac,(c) healthy_vs_disease zero-shot (iii) ED mid slice,untrained_vision,exploratory;template=mean,accuracy,0.7822222222222222,,,45
+cardiac,(a) phase probe,rawpix,slice=mid;eval=leave_one_case_out,majority_baseline_accuracy,0.5,,,90
+cardiac,(a) phase probe,rawpix,slice=mid;eval=leave_one_case_out,accuracy,0.6666666666666666,0.5594506269871953,0.7625675725594634,90
+cardiac,(a) phase probe,rawpix,slice=mid;eval=leave_one_case_out,accuracy_case_bootstrap,0.6666666666666666,0.6,0.7333333333333333,45
+cardiac,(a) phase probe,rawpix,slice=mid;eval=leave_one_case_out,balanced_accuracy,0.6666666666666667,0.6,0.7333333333333334,45
+cardiac,(a) phase probe,rawpix,slice=mid;eval=leave_one_case_out,macro_f1,0.666501976284585,0.599208312716477,0.733201581027668,45
+cardiac,(b) level probe,rawpix,phase=ED;eval=leave_one_case_out,majority_baseline_accuracy,0.3333333333333333,,,135
+cardiac,(b) level probe,rawpix,phase=ED;eval=leave_one_case_out,accuracy,0.8074074074074075,0.730681816708185,0.8701660851298928,135
+cardiac,(b) level probe,rawpix,phase=ED;eval=leave_one_case_out,accuracy_case_bootstrap,0.8074074074074075,0.7407407407407407,0.8666666666666667,45
+cardiac,(b) level probe,rawpix,phase=ED;eval=leave_one_case_out,balanced_accuracy,0.8074074074074074,0.7407407407407408,0.8666666666666667,45
+cardiac,(b) level probe,rawpix,phase=ED;eval=leave_one_case_out,macro_f1,0.8079708057236147,0.7389572006337267,0.8674156957156862,45
+cardiac,(c) group4 probe (i) ED mid slice,rawpix,eval=leave_one_case_out,majority_baseline_accuracy,0.26666666666666666,,,45
+cardiac,(c) group4 probe (i) ED mid slice,rawpix,eval=leave_one_case_out,accuracy,0.3333333333333333,0.20000568801069493,0.48950363785836143,45
+cardiac,(c) group4 probe (i) ED mid slice,rawpix,eval=leave_one_case_out,balanced_accuracy,0.3263888888888889,0.19315996503496502,0.46382955586080565,45
+cardiac,(c) group4 probe (i) ED mid slice,rawpix,eval=leave_one_case_out,macro_f1,0.3275191815856777,0.1906781263445817,0.4527508942896971,45
+cardiac,(c) group4 probe (ii) two phases,rawpix,eval=leave_one_case_out;input=concatenation,majority_baseline_accuracy,0.26666666666666666,,,45
+cardiac,(c) group4 probe (ii) two phases,rawpix,eval=leave_one_case_out;input=concatenation,accuracy,0.35555555555555557,0.2186840107355858,0.5121989948518539,45
+cardiac,(c) group4 probe (ii) two phases,rawpix,eval=leave_one_case_out;input=concatenation,balanced_accuracy,0.3472222222222222,0.20946131993006994,0.48812978687978675,45
+cardiac,(c) group4 probe (ii) two phases,rawpix,eval=leave_one_case_out;input=concatenation,macro_f1,0.3454037969702931,0.20792629300524035,0.4735019557718594,45
+cardiac,(c) group4 two phases vs one phase,rawpix,eval=leave_one_case_out,multi_view_right_one_phase_wrong,1,,,45
+cardiac,(c) group4 two phases vs one phase,rawpix,eval=leave_one_case_out,one_phase_right_multi_view_wrong,0,,,45
+cardiac,(c) group4 two phases vs one phase,rawpix,eval=leave_one_case_out,accuracy_difference_two_phase_minus_one_phase,0.022222222222222254,,,45
+cardiac,(c) group4 two phases vs one phase,rawpix,eval=leave_one_case_out,sign_test_p_two_sided,1.0,,,1
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,rawpix,eval=leave_one_case_out,majority_baseline_accuracy,0.8,,,45
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,rawpix,eval=leave_one_case_out,accuracy,0.7111111111111111,0.5568547229147682,0.8363374395543188,45
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,rawpix,eval=leave_one_case_out,balanced_accuracy,0.48611111111111116,0.38571428571428573,0.6165413533834586,45
+cardiac,(c) healthy_vs_disease probe (i) ED mid slice,rawpix,eval=leave_one_case_out,macro_f1,0.48,0.375,0.6199324324324325,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,rawpix,eval=leave_one_case_out;input=concatenation,majority_baseline_accuracy,0.8,,,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,rawpix,eval=leave_one_case_out;input=concatenation,accuracy,0.7111111111111111,0.5568547229147682,0.8363374395543188,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,rawpix,eval=leave_one_case_out;input=concatenation,balanced_accuracy,0.48611111111111116,0.38571428571428573,0.6165413533834586,45
+cardiac,(c) healthy_vs_disease probe (ii) two phases,rawpix,eval=leave_one_case_out;input=concatenation,macro_f1,0.48,0.375,0.6199324324324325,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,rawpix,eval=leave_one_case_out,multi_view_right_one_phase_wrong,0,,,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,rawpix,eval=leave_one_case_out,one_phase_right_multi_view_wrong,0,,,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,rawpix,eval=leave_one_case_out,accuracy_difference_two_phase_minus_one_phase,0.0,,,45
+cardiac,(c) healthy_vs_disease two phases vs one phase,rawpix,eval=leave_one_case_out,sign_test_p_two_sided,1.0,,,0

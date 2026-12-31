@@ -1,0 +1,31 @@
+# MR-ART subjects used in the processing-sensitivity experiment: one still (no-motion) T1-weighted scan each (acq-standard).
+# Column 1: subject ID in the public MR-ART dataset (OpenNeuro ds004173).
+# Column 2: transform index; the rigid resampling variants use seed 20261219 + this index (prepare.py, RigidParams).
+sub-000103 0
+sub-000148 1
+sub-000159 2
+sub-000175 3
+sub-000183 4
+sub-003617 5
+sub-012322 6
+sub-016504 7
+sub-107738 9
+sub-125171 10
+sub-127867 11
+sub-149050 13
+sub-153486 14
+sub-177856 15
+sub-182744 16
+sub-196711 17
+sub-212152 18
+sub-217720 19
+sub-228373 20
+sub-253493 21
+sub-257563 22
+sub-258056 23
+sub-262577 24
+sub-282628 25
+sub-292060 26
+sub-292213 27
+sub-313623 28
+sub-351288 29

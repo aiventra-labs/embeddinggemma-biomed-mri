@@ -1,0 +1,31 @@
+# Outputs of the scripts (prepared images, embeddings, logs, re-run results)
+outputs/
+
+# Raw datasets and model weights live under data/ but are never committed
+data/*
+!data/README.md
+!data/mrart_subjects.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+
+# Large or derived files
+*.npz
+*.nii
+*.nii.gz
+*.dcm
+*.safetensors
+*.pt
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
